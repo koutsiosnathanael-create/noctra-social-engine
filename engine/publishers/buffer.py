@@ -62,21 +62,29 @@ class Buffer:
     # --- découverte ------------------------------------------------------------------------------
     def discover(self) -> dict:
         """Retrouve l'organisation et la chaîne Instagram connectée (aucune donnée secrète)."""
-        if not self.org:
+        if self.org and self.channel:
+            return {"organizationId": self.org, "channelId": self.channel}
+        if self.org:
+            orgs = [{"id": self.org}]
+        else:
             d = self.gql("query { account { organizations { id name } } }")
             orgs = (d.get("account") or {}).get("organizations") or []
             if not orgs:
                 raise BufferError("Aucune organisation Buffer trouvée pour cette clé.")
-            self.org = orgs[0]["id"]
-        if not self.channel:
+        seen = []
+        for o in orgs:
             d = self.gql("query($o: OrganizationId!) { channels(input: {organizationId: $o}) "
-                         "{ id name displayName service isQueuePaused } }", {"o": self.org})
-            ig = [c for c in d.get("channels") or [] if str(c.get("service", "")).lower() == "instagram"]
-            if not ig:
-                raise BufferError("Aucune chaîne Instagram connectée dans Buffer.")
-            self.channel = ig[0]["id"]
-            self.channel_info = ig[0]
-        return {"organizationId": self.org, "channelId": self.channel}
+                         "{ id name displayName service isQueuePaused } }", {"o": o["id"]})
+            chans = d.get("channels") or []
+            seen += [f"{c.get('service')}:{c.get('displayName') or c.get('name')}" for c in chans]
+            ig = [c for c in chans if "instagram" in str(c.get("service", "")).lower()]
+            if self.channel:
+                ig = [c for c in chans if c.get("id") == self.channel] or ig
+            if ig:
+                self.org, self.channel, self.channel_info = o["id"], ig[0]["id"], ig[0]
+                return {"organizationId": self.org, "channelId": self.channel}
+        raise BufferError(f"Aucune chaîne Instagram connectée dans Buffer "
+                          f"({len(orgs)} organisation(s), chaînes vues : {', '.join(seen) or 'aucune'}).")
 
     # --- médias ----------------------------------------------------------------------------------
     def upload(self, url: str, name: str) -> str:
