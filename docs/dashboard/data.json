@@ -234,6 +234,18 @@
    "profile": 0,
    "leads": 0,
    "simulation": true
+  },
+  {
+   "date": "2026-12-14",
+   "format": "demo",
+   "title": "Concept avant / après : un site pour couvreurs",
+   "slot": "18:40",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": true
   }
  ],
  "weights": {

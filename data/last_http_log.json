@@ -1,1 +1,59 @@
-[]
+[
+  {
+    "method": "POST",
+    "url": "https://uploads.buffer.com/uploads/url",
+    "params": {
+      "url": "https://koutsiosnathanael-create.github.io/noctra-social-engine/media/2026-12-14-demo-toiture/01.jpg",
+      "name": "slide-01.jpg"
+    },
+    "dry_run": true
+  },
+  {
+    "method": "POST",
+    "url": "https://uploads.buffer.com/uploads/url",
+    "params": {
+      "url": "https://koutsiosnathanael-create.github.io/noctra-social-engine/media/2026-12-14-demo-toiture/02.jpg",
+      "name": "slide-02.jpg"
+    },
+    "dry_run": true
+  },
+  {
+    "method": "POST",
+    "url": "https://uploads.buffer.com/uploads/url",
+    "params": {
+      "url": "https://koutsiosnathanael-create.github.io/noctra-social-engine/media/2026-12-14-demo-toiture/03.jpg",
+      "name": "slide-03.jpg"
+    },
+    "dry_run": true
+  },
+  {
+    "method": "POST",
+    "url": "https://uploads.buffer.com/uploads/url",
+    "params": {
+      "url": "https://koutsiosnathanael-create.github.io/noctra-social-engine/media/2026-12-14-demo-toiture/04.jpg",
+      "name": "slide-04.jpg"
+    },
+    "dry_run": true
+  },
+  {
+    "method": "POST",
+    "url": "https://api.buffer.com",
+    "params": {},
+    "dry_run": true
+  },
+  {
+    "method": "POST",
+    "url": "https://uploads.buffer.com/uploads/url",
+    "params": {
+      "url": "https://koutsiosnathanael-create.github.io/noctra-social-engine/media/2026-12-14-demo-toiture/story/story.jpg",
+      "name": "story.jpg"
+    },
+    "dry_run": true
+  },
+  {
+    "method": "POST",
+    "url": "https://api.buffer.com",
+    "params": {},
+    "dry_run": true
+  }
+]

@@ -121,6 +121,12 @@
       "cmd": "prepare",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T19:10:54+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -196,5 +202,5 @@
       }
     }
   },
-  "_checksum": "3bd20d86ecaa60280c1eacdbe0affc1f6622fb21f4d79fc25b6bb6f2910aa2ef"
+  "_checksum": "6e7b20c320b2827348e2a2911732393304065043bffe29dcf6c72e0d63ea772d"
 }

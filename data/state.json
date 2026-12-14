@@ -47,6 +47,53 @@
       "dry_run": true,
       "metrics": {},
       "leads": 0
+    },
+    {
+      "kind": "post",
+      "key": "demo-toiture",
+      "base_key": "demo-toiture",
+      "theme": "demo",
+      "sector": "toiture",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour couvreurs",
+      "text": "Concept avant / après : un site pour couvreurs Exercice de style : nous avons imaginé « Toits Arpège », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : texte petit, difficile à lire sur téléphone. Après : une seule action principale par page.",
+      "fingerprint": "eb41644dc171756a",
+      "images": [
+        "docs/media/2026-12-14-demo-toiture/01.jpg",
+        "docs/media/2026-12-14-demo-toiture/02.jpg",
+        "docs/media/2026-12-14-demo-toiture/03.jpg",
+        "docs/media/2026-12-14-demo-toiture/04.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-14",
+      "slot": "18:40",
+      "platform": "instagram",
+      "id": "DRYRUN-1",
+      "dry_run": true,
+      "metrics": {},
+      "leads": 0
+    },
+    {
+      "kind": "story",
+      "key": "story-2026-12-14",
+      "base_key": null,
+      "theme": null,
+      "sector": null,
+      "format": "story",
+      "title": "Story (teaser)",
+      "text": null,
+      "fingerprint": null,
+      "images": [
+        "docs/media/2026-12-14-demo-toiture/story/story.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-14",
+      "slot": "18:40",
+      "platform": "instagram",
+      "id": "DRYRUN-2",
+      "dry_run": true,
+      "metrics": {},
+      "leads": 0
     }
   ],
   "runs": [
@@ -127,6 +174,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T19:11:05+00:00",
+      "cmd": "publish",
+      "calls": 7,
+      "published": 2
     }
   ],
   "doctor": {
@@ -193,14 +246,20 @@
   "days": {
     "2026-12-14": {
       "post": {
-        "id": "DRYRUN-6",
-        "container": "DRYRUN-5"
+        "id": "DRYRUN-1",
+        "dry_run": true,
+        "type": "carousel"
       },
       "story": {
-        "id": "DRYRUN-8",
-        "container": "DRYRUN-7"
+        "id": "DRYRUN-2",
+        "dry_run": true,
+        "type": "story"
       }
     }
   },
-  "_checksum": "6e7b20c320b2827348e2a2911732393304065043bffe29dcf6c72e0d63ea772d"
+  "buffer_budget": {
+    "month": "2026-12",
+    "requests": 2
+  },
+  "_checksum": "3cda04bea4965a51c5882e242aad7da788fd09b1d7ec0802eda639f664d08891"
 }
