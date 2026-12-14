@@ -190,12 +190,12 @@ def place_orb(img: Image.Image, cx: float, cy: float, d: int, alpha: float = 1.0
 
 
 def wordmark(d: ImageDraw.ImageDraw, x, y, size, color):
-    f = font(size, 700)
-    draw_tracked(d, (x, y), "noctra", f, color, -0.035)
-    w = tracked_len(f, "noctra", -0.035)
-    r = max(size * 0.11, 3)
-    cx, cy = x + w + r * 1.9, y + size * 0.93
-    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=BLUE)
+    """Logo officiel « noctra. » tel que sur agencenoctra.com : Plus Jakarta Sans 800, approche -0,05 em, point #0866FF."""
+    f = font(size, 800)
+    draw_tracked(d, (x, y), "noctra", f, color, -0.05)
+    w = tracked_len(f, "noctra", -0.05)
+    draw_tracked(d, (x + w, y), ".", f, BLUE, -0.05)
+    return w + tracked_len(f, ".", -0.05)
 
 
 def glass_card(img: Image.Image, box, radius=36, dark=True):
@@ -226,7 +226,7 @@ def arrow(d: ImageDraw.ImageDraw, x, y, size, color, width=None):
     return L
 
 
-def pill(d: ImageDraw.ImageDraw, x, y, label, size=34, filled=True, with_arrow=True, color=BLUE):
+def pill(d: ImageDraw.ImageDraw, x, y, label, size=34, filled=True, with_arrow=True, color=BLUE, text_color=WHITE):
     f = font(size, 600)
     tw = tracked_len(f, label, -0.01)
     w = tw + size * 1.7 + (size * 1.2 if with_arrow else 0)
@@ -235,9 +235,9 @@ def pill(d: ImageDraw.ImageDraw, x, y, label, size=34, filled=True, with_arrow=T
         d.rounded_rectangle((x, y, x + w, y + h), h / 2, fill=color)
     else:
         d.rounded_rectangle((x, y, x + w, y + h), h / 2, outline=(70, 80, 100), width=2)
-    draw_tracked(d, (x + size * 0.85, y + h / 2 - size * 0.66), label, f, WHITE, -0.01)
+    draw_tracked(d, (x + size * 0.85, y + h / 2 - size * 0.66), label, f, text_color, -0.01)
     if with_arrow:
-        arrow(d, x + size * 0.85 + tw + size * 0.45, y + h / 2 + 1, size, WHITE)
+        arrow(d, x + size * 0.85 + tw + size * 0.45, y + h / 2 + 1, size, text_color)
     return w, h
 
 

@@ -60,6 +60,19 @@ def daily(cfg, st, d: date) -> str:
     alerts = _alerts(cfg, st, d)
     if alerts:
         L += ["## ⚠️ À regarder"] + [f"- {a}" for a in alerts] + [""]
+    lau = (st.get("launch") or {}).get("done") or {}
+    if lau:
+        posts = [k for k in lau if k.startswith("p")]
+        sent_p = sum(1 for k in posts if lau[k].get("status") == "sent")
+        sent_s = sum(1 for k, v in lau.items() if k.startswith("bulle") and v.get("status") == "sent")
+        L += ["## Lancement", f"- Posts de lancement publiés : **{sent_p}/9** · Stories des bulles : **{sent_s}/34**"]
+        L += [f"- {k} : {v.get('status')} {v.get('link') or ''}" for k, v in sorted(lau.items()) if k.startswith("p")]
+        if sent_s == 34:
+            L.append("- 👉 À faire dans l'app : regrouper les Stories en 8 bulles à la une avec leurs couvertures (docs/launch/identite).")
+        L.append("")
+    runs = [r for r in st.get("runs", []) if r.get("at", "")[:10] == d.isoformat()]
+    if runs:
+        L += ["## Actions du moteur aujourd'hui"] + [f"- {r['at'][11:16]} UTC · {r['cmd']} · {r.get('calls', 0)} requête(s) · {r.get('published', 0)} publication(s)" for r in runs] + [""]
     L.append("## Aujourd'hui")
     day = st.get("days", {}).get(d.isoformat(), {})
     pool = st.get("simulations", []) if dry else st.get("published", [])

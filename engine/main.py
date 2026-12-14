@@ -111,8 +111,25 @@ def _render(post, cfg, folder: Path):
     return slides.render_post(post, cfg, folder), None
 
 
+def day_strategy(cfg, d) -> dict:
+    """Stratégie du jour : multiplicateurs généraux × ligne éditoriale de la semaine (lundi avant/après, etc.)."""
+    base = dict(cfg.get("strategy", {}).get("instagram") or {})
+    wd = (base.get("weekday") or {}).get(d.weekday()) or (base.get("weekday") or {}).get(str(d.weekday())) or {}
+    out = {}
+    for k in ("formats", "themes"):
+        m = dict(base.get(k) or {})
+        for key, v in (wd.get(k) or {}).items():
+            m[key] = m.get(key, 1.0) * v
+        out[k] = m
+    return out
+
+
 def cmd_prepare(cfg, st) -> dict | None:
     d = today()
+    from .kit import launch
+    if not cfg["publishing"]["dry_run"] and launch.in_progress(st):
+        print("Lancement Instagram en cours : pas de contenu quotidien aujourd'hui (la grille de lancement reste intacte).")
+        return None
     dry = cfg["publishing"]["dry_run"]
     force_fmt = os.environ.get("FORCE_FORMAT", "").strip().lower()
     if PENDING.exists():
@@ -134,7 +151,7 @@ def cmd_prepare(cfg, st) -> dict | None:
     weights = optimizer.compute_weights(st, cfg)
     rng = random.Random(f"{d.isoformat()}-{len(st['published'])}")
     try:
-        post = generator.choose(hist, cfg, d, rng, weights, cfg.get("strategy", {}).get("instagram"))
+        post = generator.choose(hist, cfg, d, rng, weights, day_strategy(cfg, d))
     except generator.StockExhausted as e:
         st.setdefault("alerts", []).append({"date": d.isoformat(), "msg": str(e)})
         print(f"Pas de publication aujourd'hui : {e}")
@@ -173,6 +190,14 @@ def _public_url(rel: str) -> str:
 
 
 def cmd_publish(cfg, st, log: list) -> list[dict]:
+    from .kit import launch
+    if not cfg["publishing"]["dry_run"] and launch.in_progress(st) and os.environ.get("BUFFER_API_KEY"):
+        if pause.is_paused():
+            print("⏸️  Arrêt d'urgence actif : lancement suspendu.")
+            cmd_stop(cfg, st, log, reason="arrêt d'urgence")
+            return []
+        cmd_launch(cfg, st, log, "advance")
+        return []
     if not PENDING.exists():
         print("Aucun contenu en attente.")
         return []
@@ -349,6 +374,33 @@ def cmd_verify(cfg, st, log: list):
         print(f"  {p['date']} {p.get('format')} « {p.get('title')} » → Buffer : {s.get('status')}  {s.get('externalLink') or ''}")
 
 
+def cmd_launch(cfg, st, log: list, part: str):
+    """Publie le kit de lancement validé (docs/launch) : « posts » puis « stories »."""
+    from .kit import launch
+    env = os.environ
+    dry = cfg["publishing"]["dry_run"]
+    if pause.is_paused():
+        print("⏸️  Arrêt d'urgence actif : lancement suspendu.")
+        return
+    if not dry and not env.get("BUFFER_API_KEY"):
+        raise RuntimeError("BUFFER_API_KEY manquant")
+    api = Buffer(Http(dry_run=dry, log=log), env.get("BUFFER_API_KEY") or "SIMULATION", env.get("BUFFER_ORG_ID") or "ORG",
+                 env.get("BUFFER_CHANNEL_ID") or "CHANNEL", st.setdefault("buffer_budget", {}))
+    http = api.h
+
+    def url(rel):
+        u = _public_url(rel)
+        if not dry:
+            http.wait_until_public(u)
+        return u
+    if part == "posts":
+        launch.schedule_posts(api, st, url, spacing=int(env.get("LAUNCH_SPACING", "45")))
+    elif part == "stories":
+        launch.run(api, st, "stories", url, dry=dry)
+    else:
+        print(launch.advance(api, st, url))
+
+
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else "local"
     cfg = load_cfg()
@@ -387,6 +439,8 @@ def main(argv):
             cmd_stop(cfg, st, log, reason="commande stop")
         if cmd == "verify":
             cmd_verify(cfg, st, log)
+        if cmd == "launch":
+            cmd_launch(cfg, st, log, argv[2] if len(argv) > 2 else "posts")
     finally:
         st.setdefault("runs", []).append({"at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                           "cmd": cmd, "calls": len(log), "published": len(done)})
