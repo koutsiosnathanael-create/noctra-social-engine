@@ -178,6 +178,7 @@ def cmd_publish(cfg, st, log: list) -> list[dict]:
     why = pause.is_paused()
     if why:
         print(f"⏸️  Publication suspendue ({why}).")
+        cmd_stop(cfg, st, log, reason=why)
         st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Publication suspendue : {why}."})
         return []
     env = os.environ
@@ -200,14 +201,17 @@ def cmd_publish(cfg, st, log: list) -> list[dict]:
     if not dry and not env.get("MEDIA_BASE_URL"):
         raise RuntimeError("MEDIA_BASE_URL manquant : les médias doivent être publics.")
     done = []
+    story_only = env.get("STORY_ONLY", "").lower() in ("1", "true", "yes")
     for key in ("post", "story"):
         job = pend.get(key)
+        if story_only and key == "post":
+            continue
         if not job or (job.get("result") or {}).get("id"):
             continue
         if job["qc"]:
             job["result"] = {"blocked": "contrôle qualité : " + "; ".join(job["qc"])}
             continue
-        if key == "story" and not (pend["post"].get("result") or {}).get("id"):
+        if key == "story" and not story_only and not (pend["post"].get("result") or {}).get("id"):
             continue                                         # la story suit toujours le post
         try:
             if key == "post":
@@ -305,6 +309,38 @@ def cmd_cleanup(keep_days=21):
             continue
 
 
+def cmd_stop(cfg, st, log: list, reason: str = "arrêt d'urgence") -> list[str]:
+    """Arrêt d'urgence : supprime de Buffer tout ce qui est encore programmé sur Instagram."""
+    if cfg.get("publisher", "buffer") != "buffer" or not os.environ.get("BUFFER_API_KEY"):
+        return []
+    env = os.environ
+    api = Buffer(Http(dry_run=cfg["publishing"]["dry_run"], log=log), env["BUFFER_API_KEY"], env.get("BUFFER_ORG_ID"),
+                 env.get("BUFFER_CHANNEL_ID"), st.setdefault("buffer_budget", {}))
+    try:
+        gone = api.cancel_scheduled()
+    except Exception as e:  # noqa: BLE001
+        print(f"Arrêt d'urgence : annulation Buffer impossible ({e}). Annulez à la main dans Buffer > Queue.")
+        st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Annulation Buffer impossible : {str(e)[:150]}"})
+        return []
+    msg = f"Arrêt d'urgence ({reason}) : {len(gone)} publication(s) programmée(s) supprimée(s) de Buffer."
+    print(msg)
+    st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": msg})
+    return gone
+
+
+def cmd_verify(cfg, st, log: list):
+    """Vérifie dans Buffer le statut réel des dernières publications (envoyée, en erreur…) et le lien Instagram."""
+    env = os.environ
+    if not env.get("BUFFER_API_KEY"):
+        return
+    api = Buffer(Http(dry_run=False, log=log), env["BUFFER_API_KEY"], env.get("BUFFER_ORG_ID"),
+                 env.get("BUFFER_CHANNEL_ID"), st.setdefault("buffer_budget", {}))
+    for p in [p for p in st["published"] if p.get("id")][-5:]:
+        s = api.post_status(p["id"])
+        p["buffer_status"], p["link"] = s.get("status"), s.get("externalLink") or p.get("link")
+        print(f"  {p['date']} {p.get('format')} « {p.get('title')} » → Buffer : {s.get('status')}  {s.get('externalLink') or ''}")
+
+
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else "local"
     cfg = load_cfg()
@@ -338,6 +374,11 @@ def main(argv):
             dashboard.build(cfg, st, today())
         if cmd == "cleanup":
             cmd_cleanup()
+        if cmd == "stop":
+            pause.FLAG.write_text("Arrêt d'urgence déclenché depuis GitHub Actions.\n", encoding="utf-8")
+            cmd_stop(cfg, st, log, reason="commande stop")
+        if cmd == "verify":
+            cmd_verify(cfg, st, log)
     finally:
         st.setdefault("runs", []).append({"at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                           "cmd": cmd, "calls": len(log), "published": len(done)})
