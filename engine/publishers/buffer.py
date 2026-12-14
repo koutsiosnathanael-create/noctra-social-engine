@@ -123,8 +123,8 @@ class Buffer:
   }
 }"""
 
-    def _create(self, text: str, assets: list[dict], post_type: str) -> dict:
-        due = (datetime.now(timezone.utc) + timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    def _create(self, text: str, assets: list[dict], post_type: str, due_in: float = 2.0) -> dict:
+        due = (datetime.now(timezone.utc) + timedelta(minutes=due_in)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         inp = {"text": text, "channelId": self.channel, "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "assets": assets, "needsApproval": False,
                "metadata": {"instagram": {"type": post_type, "shouldShareToFeed": True}}}
@@ -138,25 +138,25 @@ class Buffer:
         return {"id": post.get("id"), "status": post.get("status"), "dueAt": post.get("dueAt"), "type": post_type}
 
     def publish(self, fmt: str, caption: str, image_urls: list[str], video_url: str | None = None,
-                cover_url: str | None = None) -> dict:
+                cover_url: str | None = None, due_in: float = 2.0) -> dict:
         self.discover()
         if fmt == "reel":
             aid = self.upload(video_url, "reel.mp4")
-            return self._create(caption, [{"video": {"id": aid}}], "reel")
+            return self._create(caption, [{"video": {"id": aid}}], "reel", due_in)
         ids = [self.upload(u, f"slide-{i + 1:02d}.jpg") for i, u in enumerate(image_urls[:10])]
         assets = [{"image": {"id": i}} for i in ids]
         if len(ids) > 1:          # carrousel : type « carousel », sinon « post » avec plusieurs images
             try:
-                return self._create(caption, assets, "carousel")
+                return self._create(caption, assets, "carousel", due_in)
             except BufferError as e:
                 if "type" not in str(e).lower():
                     raise
-        return self._create(caption, assets, "post")
+        return self._create(caption, assets, "post", due_in)
 
-    def story(self, image_url: str | None = None, video_url: str | None = None) -> dict:
+    def story(self, image_url: str | None = None, video_url: str | None = None, due_in: float = 2.0) -> dict:
         self.discover()
         aid = self.upload(video_url or image_url, "story.mp4" if video_url else "story.jpg")
-        return self._create("", [{"video" if video_url else "image": {"id": aid}}], "story")
+        return self._create("", [{"video" if video_url else "image": {"id": aid}}], "story", due_in)
 
     def post_status(self, post_id: str) -> dict:
         """Statut réel d'un post Buffer (scheduled, sending, sent, error) + lien Instagram une fois publié."""
