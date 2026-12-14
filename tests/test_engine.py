@@ -258,3 +258,62 @@ def test_reel_renders_valid_video(tmp_path):
     post = [c for c in generator.all_candidates() if c.key == "sx-plombier-devis"][0]
     out = reel.render_reel(generator.as_reel(post), tmp_path)
     assert qc.check_video(out) == [] and qc.check_image(tmp_path / "cover.jpg", (1080, 1920)) == []
+
+
+# ---------------------------------------------------------------- Buffer (intermédiaire gratuit)
+def test_buffer_dry_run_flows():
+    from engine.publishers.buffer import Buffer
+    log = []
+    b = Buffer(Http(dry_run=True, log=log), "k", "ORG", "CH", {})
+    assert b.publish("reel", "c", [], "https://x.github.io/v.mp4")["type"] == "reel"
+    assert b.publish("carousel", "c", [f"https://x.github.io/{i}.jpg" for i in range(4)])["type"] == "carousel"
+    assert b.publish("single", "c", ["https://x.github.io/1.jpg"])["type"] == "post"
+    assert b.story(image_url="https://x.github.io/s.jpg")["type"] == "story"
+    assert all(e["url"].startswith(("https://api.buffer.com", "https://uploads.buffer.com")) for e in log)
+
+
+def test_buffer_blocks_other_mutations_and_respects_quota():
+    from engine.publishers.buffer import Buffer, BufferError
+    b = Buffer(Http(dry_run=True, log=[]), "k", "ORG", "CH", {})
+    with pytest.raises(BufferError):
+        b.gql("mutation { deletePost(input: {id: \"1\"}) { __typename } }", mutate=True)
+    from datetime import datetime, timezone
+    full = {"month": datetime.now(timezone.utc).strftime("%Y-%m"), "requests": 2400, "monthly_cap": 2400}
+    b2 = Buffer(Http(dry_run=True, log=[]), "k", "ORG", "CH", full)
+    with pytest.raises(BufferError):
+        b2.publish("single", "c", ["https://x.github.io/1.jpg"])
+
+
+def test_buffer_real_payloads_and_metrics():
+    import json as _j
+    from engine.publishers.buffer import Buffer
+    calls = []
+
+    class FakeHttp:
+        dry_run = False
+        log = []
+
+        def request(self, method, url, mutate=True, headers=None, data=None, **kw):
+            body = _j.loads(data)
+            calls.append((url, body))
+            if "uploads" in url:
+                return {"id": "A" + str(len(calls)), "status": "ready"}
+            q = body["query"]
+            if "account" in q:
+                return {"data": {"account": {"organizations": [{"id": "O1"}]}}}
+            if "channels" in q:
+                return {"data": {"channels": [{"id": "C9", "service": "instagram", "name": "noctra"}]}}
+            if "createPost" in q:
+                inp = body["variables"]["input"]
+                assert inp["metadata"]["instagram"]["type"] in ("reel", "carousel", "post", "story")
+                assert inp["schedulingType"] == "automatic" and inp["channelId"] == "C9"
+                return {"data": {"createPost": {"post": {"id": "P1", "status": "scheduled"}}}}
+            return {"data": {"p0": {"id": "P1", "status": "sent", "metrics": [
+                {"type": "reactions", "value": 12}, {"type": "saves", "value": 3}, {"type": "shares", "value": 2}]}}}
+    b = Buffer(FakeHttp(), "k", None, None, {})
+    r = b.publish("carousel", "légende", ["https://x.github.io/1.jpg", "https://x.github.io/2.jpg"])
+    assert r["id"] == "P1" and b.channel == "C9"
+    uploads = [c for c in calls if "uploads" in c[0]]
+    assert len(uploads) == 2 and uploads[0][1]["metadata"]["organizationId"] == "O1"
+    m = b.metrics_many(["P1"])["P1"]
+    assert m["likes"] == 12 and m["saved"] == 3 and m["shares"] == 2
