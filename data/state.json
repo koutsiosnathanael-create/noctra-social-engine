@@ -192,6 +192,12 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T19:35:59+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -238,14 +244,24 @@
         "présente"
       ],
       [
-        "BLOQUANT",
-        "Buffer",
-        "Aucune chaîne Instagram connectée dans Buffer (1 organisation(s), chaînes vues : aucune)."
+        "OK",
+        "Buffer : clé API valide",
+        "organisation 6b20401946b77f13d0026719"
+      ],
+      [
+        "OK",
+        "Buffer : chaîne Instagram",
+        "noctra.websolutions"
+      ],
+      [
+        "ATTENTION",
+        "Buffer : identifiants",
+        "ajoutez les variables BUFFER_ORG_ID=6b20401946b77f13d0026719 et BUFFER_CHANNEL_ID=6b204437b77058c040c242df (économise 2 requêtes par publication)"
       ],
       [
         "OK",
         "Buffer : quota du mois",
-        "6 requêtes utilisées (plafond moteur 2 400)"
+        "8 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -276,7 +292,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 6
+    "requests": 8
   },
-  "_checksum": "b91cb2dfe008ca97f67ecb99593e2afa53eead9aa3ab7c7ce941852531b29ae3"
+  "_checksum": "116fa624c980bb362ac6a5c638a9f4814a395559372a12fd6eecfb60eb2844ce"
 }
