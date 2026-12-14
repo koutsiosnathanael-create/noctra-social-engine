@@ -108,6 +108,18 @@ def schedule_posts(api, st: dict, url, now=None, spacing=45, log=print) -> list:
     done = st.setdefault("launch", {"done": {}}).setdefault("done", {})
     start = first_slot(now)
     planned = []
+    if not any((done.get(x["id"]) or {}).get("buffer_id") for x in man["posts"]):
+        try:                                   # reprise après une coupure : pas de doublon dans Buffer
+            existing = api.list_scheduled()
+        except Exception as e:  # noqa: BLE001
+            raise RuntimeError(f"Impossible de vérifier les posts déjà programmés dans Buffer ({e}) : "
+                               "lancement suspendu pour éviter tout doublon.") from e
+        for item in man["posts"]:
+            key = item["caption"].strip()[:60]
+            hit = next((e for e in existing if (e.get("text") or "").strip()[:60] == key), None)
+            if hit:
+                done[item["id"]] = {"buffer_id": hit["id"], "status": "scheduled", "due": hit.get("dueAt"), "recovered": True}
+                log(f"  {item['id']} : déjà programmé dans Buffer ({hit.get('dueAt')}), repris sans doublon")
     for i, item in enumerate(man["posts"]):
         if (done.get(item["id"]) or {}).get("status") in ("scheduled", "sent", "sending"):
             continue
