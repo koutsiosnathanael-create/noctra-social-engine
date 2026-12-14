@@ -259,6 +259,12 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T23:26:22+00:00",
+      "cmd": "launch",
+      "calls": 11,
+      "published": 0
     }
   ],
   "doctor": {
@@ -345,7 +351,65 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 11
+    "requests": 22
   },
-  "_checksum": "c7d18041e38acccd03de60fdb053eb7aeb9d91b73fa4791e6811c2e0bd7a892f"
+  "launch": {
+    "done": {
+      "p9-pourquoi-noctra": {
+        "buffer_id": "6b207902de170f7913b8025f",
+        "status": "scheduled",
+        "due": "2026-12-15T06:30:04.000Z",
+        "recovered": true
+      },
+      "p8-concept-entreprise": {
+        "buffer_id": "6b2079038f61f5c2da3ca1e0",
+        "status": "scheduled",
+        "due": "2026-12-15T07:15:05.000Z",
+        "recovered": true
+      },
+      "p7-concept-restaurant": {
+        "buffer_id": "6b207907ac21d036a8c4f51b",
+        "status": "scheduled",
+        "due": "2026-12-15T08:00:09.000Z",
+        "recovered": true
+      },
+      "p6-tarifs": {
+        "buffer_id": "6b20790bde170f7913b803ce",
+        "status": "scheduled",
+        "due": "2026-12-15T08:45:13.000Z",
+        "recovered": true
+      },
+      "p5-design-premium": {
+        "buffer_id": "6b20790ccc9637228437a4d6",
+        "status": "scheduled",
+        "due": "2026-12-15T09:30:14.000Z",
+        "recovered": true
+      },
+      "p4-avant-apres": {
+        "buffer_id": "6b20790d8f61f5c2da3ca40b",
+        "status": "scheduled",
+        "due": "2026-12-15T10:15:15.000Z",
+        "recovered": true
+      },
+      "p3-services": {
+        "buffer_id": "6b20791248a3319c5504764b",
+        "status": "scheduled",
+        "due": "2026-12-15T11:00:20.000Z",
+        "recovered": true
+      },
+      "p2-maquette": {
+        "buffer_id": "6b207b1cac21d036a8c594d5",
+        "status": "scheduled",
+        "due": "2026-12-15T12:45+01:00",
+        "type": "post"
+      },
+      "p1-presentation": {
+        "buffer_id": "6b207b1d48a3319c55051e46",
+        "status": "scheduled",
+        "due": "2026-12-15T13:30+01:00",
+        "type": "reel"
+      }
+    }
+  },
+  "_checksum": "e4fb8f1f1ba8d106f7fb7acfe33ed6d1d3080fbb39ed99cb460da1e6da34140b"
 }
