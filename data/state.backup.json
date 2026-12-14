@@ -20,7 +20,9 @@
       "id": "6b2048783eee9d3557c4ea52",
       "dry_run": false,
       "metrics": {},
-      "leads": 0
+      "leads": 0,
+      "buffer_status": "sent",
+      "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614"
     }
   ],
   "simulations": [
@@ -245,10 +247,22 @@
       "cmd": "publish",
       "calls": 2,
       "published": 1
+    },
+    {
+      "at": "2026-12-14T22:28:32+00:00",
+      "cmd": "verify",
+      "calls": 1,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T23:26:04+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "rows": [
       [
         "OK",
@@ -283,7 +297,7 @@
       [
         "OK",
         "État (state.json)",
-        "0 publications, somme de contrôle présente"
+        "1 publications, somme de contrôle présente"
       ],
       [
         "OK",
@@ -303,7 +317,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "8 requêtes utilisées (plafond moteur 2 400)"
+        "11 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -331,7 +345,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 10
+    "requests": 11
   },
-  "_checksum": "6d4150e7d6cd299186da89b41b754ba36ee8b4c1c1014765a24aeb7f62c71bb7"
+  "_checksum": "c7d18041e38acccd03de60fdb053eb7aeb9d91b73fa4791e6811c2e0bd7a892f"
 }
