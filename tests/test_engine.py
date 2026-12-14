@@ -317,3 +317,30 @@ def test_buffer_real_payloads_and_metrics():
     assert len(uploads) == 2 and uploads[0][1]["metadata"]["organizationId"] == "O1"
     m = b.metrics_many(["P1"])["P1"]
     assert m["likes"] == 12 and m["saved"] == 3 and m["shares"] == 2
+
+
+def test_buffer_emergency_stop_cancels_only_scheduled_posts():
+    """L'arrêt d'urgence supprime les posts programmés, jamais les posts déjà publiés."""
+    import json as _j
+    from engine.publishers.buffer import Buffer
+    calls = []
+
+    class Fake:
+        dry_run = False
+        log = []
+
+        def request(self, method, url, mutate=False, headers=None, data=None, **kw):
+            q = _j.loads(data)["query"]
+            calls.append(q)
+            if "posts(" in q:
+                return {"data": {"posts": {"edges": [{"node": {"id": "A", "status": "scheduled"}},
+                                                      {"node": {"id": "B", "status": "sent"}}]}}}
+            if "deletePost" in q:
+                pid = q.split('id: "')[1].split('"')[0]
+                return {"data": {"deletePost": {"id": pid}}}
+            return {"data": {}}
+
+    b = Buffer(Fake(), "k", "ORG", "CH", {})
+    assert b.cancel_scheduled() == ["A"]
+    assert sum("deletePost" in q for q in calls) == 1
+    assert b._cancelling is False
