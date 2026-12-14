@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "publish · publish-now · publish-reel · test-story · report · veille · doctor · verify · stop"
+        description: "publish · publish-now · publish-reel · test-story · report · veille · doctor · verify · brand · stop"
         default: publish
 
 permissions:
@@ -112,7 +112,7 @@ jobs:
           git push
 
   veille:
-    if: github.event.schedule == '7 5 * * 1' || (github.event_name == 'workflow_dispatch' && contains(fromJSON('["veille","doctor","stop","verify"]'), inputs.step))
+    if: github.event.schedule == '7 5 * * 1' || (github.event_name == 'workflow_dispatch' && contains(fromJSON('["veille","doctor","stop","verify","brand"]'), inputs.step))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -121,7 +121,7 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
       - name: Veille + nouveaux sujets
-        if: inputs.step != 'doctor' && inputs.step != 'stop' && inputs.step != 'verify'
+        if: github.event_name == 'schedule' || inputs.step == 'veille'
         run: python -m engine.main veille
       - name: Diagnostic
         if: inputs.step == 'doctor'
@@ -132,11 +132,20 @@ jobs:
       - name: Vérifier les publications dans Buffer
         if: inputs.step == 'verify'
         run: python -m engine.main verify
+      - name: Récupérer le logo officiel depuis agencenoctra.com (lecture seule)
+        if: inputs.step == 'brand'
+        run: |
+          mkdir -p assets/brand
+          for f in noctra-hero.webp noctra-dot.webp; do
+            curl -fsSL --max-time 30 "https://agencenoctra.com/assets/da4/$f" -o "assets/brand/$f"
+          done
+          ls -la assets/brand
       - name: Enregistrer
         if: always()
         run: |
           git config user.name "noctra-social-engine"
           git config user.email "actions@users.noreply.github.com"
           git add -A data
+          if [ -d assets ]; then git add -A assets; fi
           git commit -m "Veille du $(date +%F)" || echo "rien à enregistrer"
           git push
