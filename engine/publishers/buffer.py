@@ -17,7 +17,7 @@ from datetime import datetime, timedelta, timezone
 
 API = "https://api.buffer.com"
 UPLOADS = "https://uploads.buffer.com/uploads/url"
-ALLOWED_MUTATIONS = {"createPost"}
+ALLOWED_MUTATIONS = {"createPost", "deletePost"}   # deletePost : uniquement via cancel_scheduled (arrêt d'urgence)
 
 
 class BufferError(RuntimeError):
@@ -48,7 +48,7 @@ class Buffer:
     def gql(self, query: str, variables: dict | None = None, mutate: bool = False) -> dict:
         if mutate:
             name = query.split("{", 1)[1].split("(", 1)[0].strip()
-            if name not in ALLOWED_MUTATIONS:
+            if name not in ALLOWED_MUTATIONS or (name == "deletePost" and not getattr(self, "_cancelling", False)):
                 raise BufferError(f"Mutation interdite par le moteur : {name}")
         self._count()
         r = self.h.request("POST", API, mutate=mutate, headers=self._headers(),
@@ -157,6 +157,39 @@ class Buffer:
         self.discover()
         aid = self.upload(video_url or image_url, "story.mp4" if video_url else "story.jpg")
         return self._create("", [{"video" if video_url else "image": {"id": aid}}], "story")
+
+    def post_status(self, post_id: str) -> dict:
+        """Statut réel d'un post Buffer (scheduled, sending, sent, error) + lien Instagram une fois publié."""
+        d = self.gql('query($i: PostId!) { post(input: {id: $i}) { id status dueAt sentAt externalLink } }', {"i": post_id})
+        return d.get("post") or {}
+
+    def cancel_scheduled(self) -> list[str]:
+        """Arrêt d'urgence : supprime de Buffer les publications encore programmées sur la chaîne Instagram.
+        Ne touche jamais aux posts déjà publiés (status sent)."""
+        self.discover()
+        d = self.gql("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o, "
+                     "filter: {channelIds: $c, status: [scheduled, needs_approval, draft]}}) { edges { node { id status } } } }",
+                     {"o": self.org, "c": [self.channel]})
+        if d.get("dry_run"):
+            return []
+        ids = [e["node"]["id"] for e in ((d.get("posts") or {}).get("edges") or [])
+               if (e.get("node") or {}).get("status") in ("scheduled", "needs_approval", "draft")]
+        done = []
+        self._cancelling = True
+        try:
+            done = self._delete(ids)
+        finally:
+            self._cancelling = False
+        return done
+
+    def _delete(self, ids: list[str]) -> list[str]:
+        done = []
+        for pid in ids:
+            r = self.gql("mutation { deletePost(input: {id: \"%s\"}) { ... on DeletePostSuccess { id } ... on MutationError { message } } }" % pid,
+                         mutate=True)
+            if (r.get("deletePost") or {}).get("id"):
+                done.append(pid)
+        return done
 
     # --- statistiques ----------------------------------------------------------------------------
     MAP = {"reactions": "likes", "likes": "likes", "comments": "comments", "shares": "shares", "saves": "saved",
