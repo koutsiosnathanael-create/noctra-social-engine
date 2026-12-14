@@ -25,12 +25,16 @@ schedule:
   timezone: "Europe/Brussels"
   # Le cron GitHub Actions est dans .github/workflows/daily.yml (heure UTC).
 
-# Réseau unique : Instagram (Instagram API avec Instagram Login, sans Page Facebook).
+# Intermédiaire de publication : "buffer" (API GraphQL gratuite de Buffer, Instagram connecté dans Buffer)
+# ou "instagram" (API officielle Instagram Login, si une app Meta devient disponible plus tard).
+publisher: buffer
+
+# Réseau unique : Instagram.
 platforms:
   instagram: true
 
 instagram:
-  stories: true                 # une story par jour (comptes Business ; les comptes Créateur ne peuvent pas via l'API)
+  stories: true                 # une story par jour (publication automatique : compte professionnel requis)
   hashtags: 5                   # 3 à 5 hashtags précis plutôt que 30 génériques
   location_keywords: "Liège · Wallonie · Belgique"
   # Créneaux de publication (heure de Bruxelles). Le moteur apprend le meilleur créneau

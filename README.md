@@ -2,6 +2,18 @@
 
 Agent marketing Instagram autonome : un contenu haut de gamme par jour, une story, des statistiques, de l'optimisation et des rapports. Il tourne 24 h/24 sur GitHub Actions et GitHub Pages (gratuits sur un dépôt public), ordinateur éteint, avec **0 € de budget**. Il utilise l'**API Instagram avec Instagram Login** : aucune Page Facebook n'est nécessaire.
 
+## Publication via Buffer (offre gratuite)
+
+Meta refuse pour l'instant de créer une app avec un compte Facebook récent. Le moteur publie donc via l'**API GraphQL gratuite de Buffer** (`publisher: buffer` dans `config.yaml`) :
+- Instagram est connecté **dans Buffer** ;
+- le moteur importe les médias chez Buffer depuis GitHub Pages, puis crée le post (Reel, carrousel ou story) en publication automatique ;
+- offre gratuite : 3 chaînes, 10 publications programmées par chaîne, quota de requêtes mensuel. Le moteur consomme environ 20 requêtes par jour et s'arrête à 2 400 par mois ;
+- statistiques Buffer : j'aime, commentaires, partages, enregistrements, temps de visionnage des Reels (mises à jour une fois par jour). Les visites du profil et les abonnés en ligne ne sont pas fournis par Buffer.
+
+Secret GitHub : `BUFFER_API_KEY`, la clé créée dans Buffer → Paramètres → API, avec les accès posts, assets:write et assets:read. Variables facultatives : `BUFFER_ORG_ID`, `BUFFER_CHANNEL_ID` (affichées par le diagnostic).
+
+Le mode API Instagram Login reste disponible (`publisher: instagram`) si une app Meta est créée plus tard.
+
 ## Ce que fait l'agent
 
 | Quand | Quoi |
