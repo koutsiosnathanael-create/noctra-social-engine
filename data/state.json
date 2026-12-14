@@ -186,6 +186,12 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T19:21:55+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -234,12 +240,12 @@
       [
         "BLOQUANT",
         "Buffer",
-        "Aucune chaîne Instagram connectée dans Buffer."
+        "Aucune chaîne Instagram connectée dans Buffer (1 organisation(s), chaînes vues : aucune)."
       ],
       [
         "OK",
         "Buffer : quota du mois",
-        "4 requêtes utilisées (plafond moteur 2 400)"
+        "6 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -270,7 +276,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 4
+    "requests": 6
   },
-  "_checksum": "c049e259873b6983d5173fd5f4b6bc6d84dee4901cb95f289c5a0fbeb5e89853"
+  "_checksum": "b91cb2dfe008ca97f67ecb99593e2afa53eead9aa3ab7c7ce941852531b29ae3"
 }

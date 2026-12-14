@@ -180,6 +180,12 @@
       "cmd": "publish",
       "calls": 7,
       "published": 2
+    },
+    {
+      "at": "2026-12-14T19:18:33+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -226,9 +232,14 @@
         "présente"
       ],
       [
-        "ATTENTION",
+        "BLOQUANT",
         "Buffer",
-        "secret BUFFER_API_KEY absent : publication non connectée"
+        "Aucune chaîne Instagram connectée dans Buffer."
+      ],
+      [
+        "OK",
+        "Buffer : quota du mois",
+        "4 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -259,7 +270,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 2
+    "requests": 4
   },
-  "_checksum": "3cda04bea4965a51c5882e242aad7da788fd09b1d7ec0802eda639f664d08891"
+  "_checksum": "c049e259873b6983d5173fd5f4b6bc6d84dee4901cb95f289c5a0fbeb5e89853"
 }
