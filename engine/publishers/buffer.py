@@ -1,0 +1,180 @@
+"""Publication Instagram via l'API GraphQL de Buffer (offre gratuite).
+
+- Endpoint GraphQL : https://api.buffer.com · envois de médias : https://uploads.buffer.com
+- Authentification : clé API personnelle (Bearer), secret GitHub BUFFER_API_KEY.
+  Portées nécessaires à la création de la clé : posts (écriture), assets:write, assets:read.
+- Les médias sont d'abord importés chez Buffer depuis leur URL publique (GitHub Pages),
+  puis attachés au post par identifiant.
+- Offre gratuite : 3 chaînes, 10 publications programmées par chaîne, quota de requêtes limité :
+  le moteur compte ses requêtes et s'arrête bien avant la limite.
+- Seule la mutation createPost est autorisée : aucun like, abonnement, commentaire ni message.
+"""
+from __future__ import annotations
+
+import json
+import time
+from datetime import datetime, timedelta, timezone
+
+API = "https://api.buffer.com"
+UPLOADS = "https://uploads.buffer.com/uploads/url"
+ALLOWED_MUTATIONS = {"createPost"}
+
+
+class BufferError(RuntimeError):
+    pass
+
+
+class Buffer:
+    def __init__(self, http, api_key: str, organization_id: str | None = None, channel_id: str | None = None,
+                 budget: dict | None = None):
+        self.h, self.key = http, api_key
+        self.org, self.channel = organization_id, channel_id
+        self.budget = budget if budget is not None else {}
+
+    # --- bas niveau -------------------------------------------------------------------------------
+    def _count(self, n=1):
+        month = datetime.now(timezone.utc).strftime("%Y-%m")
+        b = self.budget
+        if b.get("month") != month:
+            b.clear()
+            b.update({"month": month, "requests": 0})
+        if b["requests"] + n > b.get("monthly_cap", 2400):
+            raise BufferError(f"Quota mensuel Buffer réservé atteint ({b['requests']} requêtes) : publication reportée.")
+        b["requests"] += n
+
+    def _headers(self):
+        return {"Authorization": f"Bearer {self.key}", "Content-Type": "application/json"}
+
+    def gql(self, query: str, variables: dict | None = None, mutate: bool = False) -> dict:
+        if mutate:
+            name = query.split("{", 1)[1].split("(", 1)[0].strip()
+            if name not in ALLOWED_MUTATIONS:
+                raise BufferError(f"Mutation interdite par le moteur : {name}")
+        self._count()
+        r = self.h.request("POST", API, mutate=mutate, headers=self._headers(),
+                           data=json.dumps({"query": query, "variables": variables or {}}))
+        if r.get("dry_run"):
+            return {"dry_run": True, "id": r["id"]}
+        if r.get("errors"):
+            raise BufferError("; ".join(e.get("message", "?") for e in r["errors"])[:400])
+        return r.get("data") or {}
+
+    # --- découverte ------------------------------------------------------------------------------
+    def discover(self) -> dict:
+        """Retrouve l'organisation et la chaîne Instagram connectée (aucune donnée secrète)."""
+        if not self.org:
+            d = self.gql("query { account { organizations { id name } } }")
+            orgs = (d.get("account") or {}).get("organizations") or []
+            if not orgs:
+                raise BufferError("Aucune organisation Buffer trouvée pour cette clé.")
+            self.org = orgs[0]["id"]
+        if not self.channel:
+            d = self.gql("query($o: OrganizationId!) { channels(input: {organizationId: $o}) "
+                         "{ id name displayName service isQueuePaused } }", {"o": self.org})
+            ig = [c for c in d.get("channels") or [] if str(c.get("service", "")).lower() == "instagram"]
+            if not ig:
+                raise BufferError("Aucune chaîne Instagram connectée dans Buffer.")
+            self.channel = ig[0]["id"]
+            self.channel_info = ig[0]
+        return {"organizationId": self.org, "channelId": self.channel}
+
+    # --- médias ----------------------------------------------------------------------------------
+    def upload(self, url: str, name: str) -> str:
+        if self.h.dry_run:
+            self.h.log.append({"method": "POST", "url": UPLOADS, "params": {"url": url, "name": name}, "dry_run": True})
+            return f"DRYRUN-ASSET-{name}"
+        self._count()
+        r = self.h.request("POST", UPLOADS, headers={**self._headers(), "Prefer": "wait=30"},
+                           data=json.dumps({"url": url, "metadata": {"name": name, "organizationId": self.org}}))
+        aid = r.get("id") or (r.get("asset") or {}).get("id")
+        if not aid:
+            raise BufferError(f"Import du média refusé : {str(r)[:200]}")
+        if r.get("status") not in (None, "ready"):
+            self._wait_ready(aid)
+        return aid
+
+    def _wait_ready(self, aid: str, timeout=300):
+        wait, end = 5, time.time() + timeout
+        while time.time() < end:
+            time.sleep(wait)
+            d = self.gql("query($i: [AssetId!]!, $o: OrganizationId!) { assets(input: {ids: $i, organizationId: $o}) "
+                         "{ id status } }", {"i": [aid], "o": self.org})
+            st = ((d.get("assets") or [{}])[0] or {}).get("status")
+            if st == "ready":
+                return
+            if st == "failed":
+                raise BufferError(f"Traitement du média {aid} en échec chez Buffer.")
+            wait = min(wait * 2, 60)
+        raise BufferError(f"Média {aid} toujours en traitement après {timeout} s.")
+
+    # --- publication -----------------------------------------------------------------------------
+    CREATE = """mutation CreatePost($input: CreatePostInput!) {
+  createPost(input: $input) {
+    ... on PostActionSuccess { post { id status dueAt } }
+    ... on MutationError { message }
+  }
+}"""
+
+    def _create(self, text: str, assets: list[dict], post_type: str) -> dict:
+        due = (datetime.now(timezone.utc) + timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        inp = {"text": text, "channelId": self.channel, "schedulingType": "automatic", "mode": "customScheduled",
+               "dueAt": due, "assets": assets, "needsApproval": False,
+               "metadata": {"instagram": {"type": post_type, "shouldShareToFeed": True}}}
+        d = self.gql(self.CREATE, {"input": inp}, mutate=True)
+        if d.get("dry_run"):
+            return {"id": d["id"], "dry_run": True, "type": post_type}
+        res = d.get("createPost") or {}
+        if res.get("message"):
+            raise BufferError(res["message"][:300])
+        post = res.get("post") or {}
+        return {"id": post.get("id"), "status": post.get("status"), "dueAt": post.get("dueAt"), "type": post_type}
+
+    def publish(self, fmt: str, caption: str, image_urls: list[str], video_url: str | None = None,
+                cover_url: str | None = None) -> dict:
+        self.discover()
+        if fmt == "reel":
+            aid = self.upload(video_url, "reel.mp4")
+            return self._create(caption, [{"video": {"id": aid}}], "reel")
+        ids = [self.upload(u, f"slide-{i + 1:02d}.jpg") for i, u in enumerate(image_urls[:10])]
+        assets = [{"image": {"id": i}} for i in ids]
+        if len(ids) > 1:          # carrousel : type « carousel », sinon « post » avec plusieurs images
+            try:
+                return self._create(caption, assets, "carousel")
+            except BufferError as e:
+                if "type" not in str(e).lower():
+                    raise
+        return self._create(caption, assets, "post")
+
+    def story(self, image_url: str | None = None, video_url: str | None = None) -> dict:
+        self.discover()
+        aid = self.upload(video_url or image_url, "story.mp4" if video_url else "story.jpg")
+        return self._create("", [{"video" if video_url else "image": {"id": aid}}], "story")
+
+    # --- statistiques ----------------------------------------------------------------------------
+    MAP = {"reactions": "likes", "likes": "likes", "comments": "comments", "shares": "shares", "saves": "saved",
+           "impressions": "views", "views": "views", "plays": "views", "reach": "reach",
+           "profile_visits": "profile_visits", "profileVisits": "profile_visits", "follows": "follows",
+           "averageTimeWatched": "avg_watch", "totalTimeWatched": "total_watch"}
+
+    def metrics_many(self, post_ids: list[str]) -> dict:
+        """Une seule requête pour jusqu'à 25 publications (alias GraphQL) : économise le quota."""
+        out = {}
+        for i in range(0, len(post_ids), 25):
+            chunk = post_ids[i:i + 25]
+            q = "query {\n" + "\n".join(
+                f'  p{j}: post(input: {{id: "{pid}"}}) {{ id status metrics {{ type name value unit }} metricsUpdatedAt }}'
+                for j, pid in enumerate(chunk)) + "\n}"
+            try:
+                d = self.gql(q)
+            except BufferError:
+                continue
+            for j, pid in enumerate(chunk):
+                p = d.get(f"p{j}") or {}
+                m = {}
+                for x in p.get("metrics") or []:
+                    key = self.MAP.get(x.get("type")) or self.MAP.get(x.get("name")) or x.get("type")
+                    if isinstance(x.get("value"), (int, float)) and key:
+                        m[key] = x["value"]
+                m["buffer_status"] = p.get("status")
+                out[pid] = m
+        return out
