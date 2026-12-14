@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import json
+import re
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -91,15 +92,43 @@ class Buffer:
         if self.h.dry_run:
             self.h.log.append({"method": "POST", "url": UPLOADS, "params": {"url": url, "name": name}, "dry_run": True})
             return f"DRYRUN-ASSET-{name}"
-        self._count()
-        r = self.h.request("POST", UPLOADS, headers={**self._headers(), "Prefer": "wait=30"},
-                           data=json.dumps({"url": url, "metadata": {"name": name, "organizationId": self.org}}))
+        self._throttle()
+        for attempt in range(4):
+            self._count()
+            try:
+                r = self.h.request("POST", UPLOADS, headers={**self._headers(), "Prefer": "wait=30"},
+                                   data=json.dumps({"url": url, "metadata": {"name": name, "organizationId": self.org}}))
+                break
+            except RuntimeError as e:          # 429 : « limit of 30 uploads per minute … continue in N seconds »
+                if "429" not in str(e) or attempt == 3:
+                    raise
+                m = re.search(r"in (\d+) seconds", str(e))
+                time.sleep(int(m.group(1)) + 2 if m else 30)
         aid = r.get("id") or (r.get("asset") or {}).get("id")
         if not aid:
             raise BufferError(f"Import du média refusé : {str(r)[:200]}")
         if r.get("status") not in (None, "ready"):
             self._wait_ready(aid)
         return aid
+
+    def _throttle(self, per_min: int = 24):
+        """Offre gratuite : 30 imports par minute maximum. On reste à 24 pour garder de la marge."""
+        now = time.time()
+        q = [t for t in getattr(self, "_ups", []) if now - t < 60]
+        if len(q) >= per_min:
+            time.sleep(60 - (now - q[0]) + 1)
+            now = time.time()
+            q = [t for t in q if now - t < 60]
+        q.append(now)
+        self._ups = q
+
+    def list_scheduled(self) -> list[dict]:
+        """Publications encore programmées sur la chaîne (pour reprendre un lancement interrompu sans doublon)."""
+        self.discover()
+        d = self.gql("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 50, input: {organizationId: $o, "
+                     "filter: {channelIds: $c, status: [scheduled]}}) { edges { node { id text dueAt status } } } }",
+                     {"o": self.org, "c": [self.channel]})
+        return [e["node"] for e in ((d.get("posts") or {}).get("edges") or []) if e.get("node")]
 
     def _wait_ready(self, aid: str, timeout=300):
         wait, end = 5, time.time() + timeout
