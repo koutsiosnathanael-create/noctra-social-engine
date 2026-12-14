@@ -108,6 +108,15 @@ def schedule_posts(api, st: dict, url, now=None, spacing=45, log=print) -> list:
     done = st.setdefault("launch", {"done": {}}).setdefault("done", {})
     start = first_slot(now)
     planned = []
+    for item in man["posts"]:                  # posts annulés entre-temps (arrêt d'urgence) : à reprogrammer
+        rec = done.get(item["id"]) or {}
+        if rec.get("buffer_id") and rec.get("status") == "scheduled" and hasattr(api, "post_status"):
+            try:
+                live = api.post_status(rec["buffer_id"]) or {}
+            except Exception:  # noqa: BLE001
+                live = {}
+            if live.get("status") not in ("scheduled", "sending", "sent"):
+                done.pop(item["id"], None)
     if not any((done.get(x["id"]) or {}).get("buffer_id") for x in man["posts"]):
         try:                                   # reprise après une coupure : pas de doublon dans Buffer
             existing = api.list_scheduled()

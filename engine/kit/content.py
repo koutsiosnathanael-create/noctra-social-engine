@@ -7,11 +7,11 @@ BIO_LINK = ("https://agencenoctra.com/maquette/?utm_source=instagram&utm_medium=
             "&utm_campaign=social_engine&utm_content=bio")
 
 PROFILE = {
-    "nom": "NOCTRA | Agence digitale",
-    "bio": "Création de sites web premium.\nDécouvrez votre futur site avant de payer.\nVotre maquette offerte, sans engagement ↓",
+    "nom": "NOCTRA | Création de sites web",
+    "bio": "Sites web premium, sur mesure.\nVoyez votre futur site avant de payer.\n📍 Liège · Clients worldwide\nMaquette offerte, sans engagement ↓",
     "lien": BIO_LINK,
     "categorie": "Concepteur de sites Web (ou « Service informatique » si absent)",
-    "contact": "E-mail : noctra.websolutions@gmail.com (à confirmer) · Ville : Liège, Belgique",
+    "contact": "E-mail : noctra.websolutions@gmail.com · Ville : Liège, Belgique · bouton « E-mail »",
 }
 
 CTA = "👉 Votre maquette offerte, sans engagement : lien dans la bio · agencenoctra.com"
