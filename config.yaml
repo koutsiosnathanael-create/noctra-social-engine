@@ -61,6 +61,14 @@ strategy:
     days: [0, 1, 2, 3, 4, 5, 6]
     formats: {reel: 1.0, carousel: 1.0, demo: 1.0, single: 1.0}
     themes: {demo: 1.3, maquette: 1.2, conversion: 1.1, mobile: 1.1, image: 1.1}
+    weekday:   # ligne éditoriale V4 (0 = lundi) — multiplicateurs, l'anti-répétition reste prioritaire
+      0: {formats: {demo: 3.0, reel: 1.2, carousel: 0.4, single: 0.0}, themes: {demo: 2.0}}            # avant / après
+      1: {formats: {carousel: 3.0, reel: 0.3, demo: 0.0, single: 0.0}, themes: {contenu: 1.6, structure: 1.6, image: 1.5, technique: 1.4}}  # conseils
+      2: {formats: {demo: 3.0, carousel: 1.0, reel: 0.5, single: 0.0}, themes: {demo: 2.5}}           # concept métier
+      3: {formats: {carousel: 3.0, reel: 0.5, demo: 0.0, single: 0.0}, themes: {audit: 2.2, mobile: 1.6, conversion: 1.6}}  # erreurs fréquentes
+      4: {formats: {reel: 3.0, demo: 1.5, carousel: 0.3, single: 0.0}, themes: {demo: 1.5, image: 1.3}}  # reel premium
+      5: {formats: {carousel: 2.5, reel: 0.8, demo: 0.3, single: 0.0}, themes: {offre: 2.2, process: 1.6, confiance: 1.6}}  # prestation
+      6: {formats: {reel: 2.5, carousel: 0.8, demo: 0.3, single: 0.0}, themes: {maquette: 3.0}}       # maquette
 
 # Nouveaux sujets générés chaque semaine (veille + combinatoire), validés par contrôle qualité.
 topics:
