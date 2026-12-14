@@ -64,6 +64,7 @@ jobs:
       - name: Fabriquer le contenu du jour (Reel / carrousel + story) + contrôle qualité
         env:
           FORCE_FORMAT: ${{ inputs.step == 'publish-reel' && 'reel' || '' }}
+          STORY_ONLY: ${{ inputs.step == 'test-story' }}
         run: python -m engine.main prepare
       - name: Enregistrer les médias
         run: |
