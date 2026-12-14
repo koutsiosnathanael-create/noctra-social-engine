@@ -1,0 +1,32 @@
+<!-- NOCTRA admin — section « Marketing ». À coller dans la page d'administration (déjà protégée).
+     Remplacer DASHBOARD_URL par l'adresse GitHub Pages du tableau de bord. -->
+<section id="nx-marketing" style="margin:24px 0">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <h2 style="margin:0">Marketing</h2>
+    <div>
+      <button id="nx-stop" type="button" style="background:#b3261e;color:#fff;border:0;border-radius:99px;padding:10px 18px;font-weight:600;cursor:pointer">⏸ Arrêt d'urgence des publications</button>
+      <button id="nx-go" type="button" style="background:transparent;color:inherit;border:1px solid #888;border-radius:99px;padding:10px 18px;cursor:pointer">▶ Reprendre</button>
+      <span id="nx-msg" style="margin-left:8px;opacity:.8"></span>
+    </div>
+  </div>
+  <iframe src="DASHBOARD_URL" title="Tableau de bord marketing" loading="lazy"
+          style="width:100%;height:1500px;border:0;border-radius:16px;margin-top:16px;background:#0A0A0C"></iframe>
+</section>
+<script>
+(function () {
+  function key() {
+    var k = sessionStorage.getItem("nxAdminKey");
+    if (!k) { k = prompt("Clé d'administration marketing :"); if (k) sessionStorage.setItem("nxAdminKey", k); }
+    return k;
+  }
+  function set(paused) {
+    var m = document.getElementById("nx-msg"); m.textContent = "…";
+    fetch("/api/marketing/pause", { method: "POST", headers: { "content-type": "application/json", "x-admin-key": key() || "" },
+      body: JSON.stringify({ paused: paused }) })
+      .then(function (r) { if (r.status === 401) sessionStorage.removeItem("nxAdminKey"); return r.json().catch(function () { return { ok: false }; }); })
+      .then(function (j) { m.textContent = j.ok ? (paused ? "Publications suspendues." : "Publications relancées.") : "Échec : vérifiez la clé."; });
+  }
+  document.getElementById("nx-stop").onclick = function () { if (confirm("Suspendre toutes les publications automatiques ?")) set(true); };
+  document.getElementById("nx-go").onclick = function () { set(false); };
+})();
+</script>
