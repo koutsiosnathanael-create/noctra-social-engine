@@ -114,9 +114,10 @@ def _render(post, cfg, folder: Path):
 def cmd_prepare(cfg, st) -> dict | None:
     d = today()
     dry = cfg["publishing"]["dry_run"]
+    force_fmt = os.environ.get("FORCE_FORMAT", "").strip().lower()
     if PENDING.exists():
         pend = json.loads(PENDING.read_text(encoding="utf-8"))
-        if pend["date"] == d.isoformat():
+        if pend["date"] == d.isoformat() and (not force_fmt or pend["post"].get("format") == force_fmt):
             print("Contenu du jour déjà préparé.")
             return pend
     if not dry and any(p["date"] == d.isoformat() and p.get("kind", "post") == "post" for p in st["published"]):
@@ -132,6 +133,10 @@ def cmd_prepare(cfg, st) -> dict | None:
         st.setdefault("alerts", []).append({"date": d.isoformat(), "msg": str(e)})
         print(f"Pas de publication aujourd'hui : {e}")
         return None
+    if force_fmt == "reel" and post.format != "reel":
+        post = generator.as_reel(post)
+    elif force_fmt == "carousel" and post.format not in ("carousel", "demo"):
+        post = generator.as_carousel(post)
     brand.OVERFLOWS.clear()
     folder = MEDIA / f"{d.isoformat()}-{slug(post.key)}"
     images, vid = _render(post, cfg, folder)
