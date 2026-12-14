@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "publish · publish-now · publish-reel · report · veille · doctor"
+        description: "publish · publish-now · publish-reel · test-story · report · veille · doctor · verify · stop"
         default: publish
 
 permissions:
@@ -44,8 +44,8 @@ env:
 jobs:
   publish:
     if: >-
-      contains(fromJSON('["10 7 * * *","20 11 * * *","40 17 * * *"]'), github.event.schedule) ||
-      (github.event_name == 'workflow_dispatch' && (inputs.step == 'publish' || inputs.step == 'publish-now' || inputs.step == 'publish-reel'))
+      (contains(fromJSON('["10 7 * * *","20 11 * * *","40 17 * * *"]'), github.event.schedule) && vars.AUTO_SCHEDULE == 'true') ||
+      (github.event_name == 'workflow_dispatch' && contains(fromJSON('["publish","publish-now","publish-reel","test-story"]'), inputs.step))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
@@ -81,7 +81,8 @@ jobs:
       - name: Publier sur Instagram (bon créneau, sans arrêt d'urgence)
         env:
           MEDIA_BASE_URL: ${{ steps.deployment.outputs.page_url }}
-          PUBLISH_NOW: ${{ inputs.step == 'publish-now' || inputs.step == 'publish-reel' }}
+          PUBLISH_NOW: ${{ inputs.step == 'publish-now' || inputs.step == 'publish-reel' || inputs.step == 'test-story' }}
+          STORY_ONLY: ${{ inputs.step == 'test-story' }}
         run: python -m engine.main publish
       - name: Enregistrer l'état
         if: always()
@@ -91,7 +92,7 @@ jobs:
           git pull --rebase && git push
 
   report:
-    if: github.event.schedule == '30 19 * * *' || (github.event_name == 'workflow_dispatch' && inputs.step == 'report')
+    if: (github.event.schedule == '30 19 * * *' && vars.AUTO_SCHEDULE == 'true') || (github.event_name == 'workflow_dispatch' && inputs.step == 'report')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -110,7 +111,7 @@ jobs:
           git push
 
   veille:
-    if: github.event.schedule == '7 5 * * 1' || (github.event_name == 'workflow_dispatch' && (inputs.step == 'veille' || inputs.step == 'doctor'))
+    if: github.event.schedule == '7 5 * * 1' || (github.event_name == 'workflow_dispatch' && contains(fromJSON('["veille","doctor","stop","verify"]'), inputs.step))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -119,11 +120,17 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
       - name: Veille + nouveaux sujets
-        if: inputs.step != 'doctor'
+        if: inputs.step != 'doctor' && inputs.step != 'stop' && inputs.step != 'verify'
         run: python -m engine.main veille
       - name: Diagnostic
         if: inputs.step == 'doctor'
         run: python -m engine.main doctor
+      - name: Arrêt d'urgence (pause + annulation de la file Buffer)
+        if: inputs.step == 'stop'
+        run: python -m engine.main stop
+      - name: Vérifier les publications dans Buffer
+        if: inputs.step == 'verify'
+        run: python -m engine.main verify
       - name: Enregistrer
         if: always()
         run: |
