@@ -1,0 +1,129 @@
+name: NOCTRA Social Engine (Instagram)
+
+on:
+  schedule:
+    - cron: "10 7 * * *"     # créneau 08:10 Bruxelles (hiver)
+    - cron: "20 11 * * *"    # créneau 12:20
+    - cron: "40 17 * * *"    # créneau 18:40
+    - cron: "30 19 * * *"    # 20:30 : statistiques, optimisation, jeton, rapports (bilan hebdo le lundi)
+    - cron: "7 5 * * 1"      # lundi : veille + nouveaux sujets
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "publish · publish-now · report · veille · doctor"
+        default: publish
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+  models: read
+
+concurrency:
+  group: social-engine
+  cancel-in-progress: false
+
+env:
+  DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+  PUBLISHING_PAUSED: ${{ vars.PUBLISHING_PAUSED || 'false' }}
+  USE_GITHUB_MODELS: ${{ vars.USE_GITHUB_MODELS || 'false' }}
+  IG_USER_ID: ${{ secrets.IG_USER_ID }}
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  IG_TOKEN_DATE: ${{ vars.IG_TOKEN_DATE }}
+  GH_ADMIN_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
+  LEADS_FEED_URL: ${{ vars.LEADS_FEED_URL }}
+  LEADS_FEED_TOKEN: ${{ secrets.LEADS_FEED_TOKEN }}
+  TOKEN_VAULT_URL: ${{ vars.TOKEN_VAULT_URL }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  TZ: Europe/Brussels
+
+jobs:
+  publish:
+    if: >-
+      contains(fromJSON('["10 7 * * *","20 11 * * *","40 17 * * *"]'), github.event.schedule) ||
+      (github.event_name == 'workflow_dispatch' && (inputs.step == 'publish' || inputs.step == 'publish-now'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Tests (doublons, 0 €, actions interdites, contrôle qualité)
+        run: python -m pytest -q
+      - name: Diagnostic
+        run: python -m engine.main doctor || [ "$DRY_RUN" = "true" ]
+      - name: Fabriquer le contenu du jour (Reel / carrousel + story) + contrôle qualité
+        run: python -m engine.main prepare
+      - name: Enregistrer les médias
+        run: |
+          python -m engine.main cleanup
+          git config user.name "noctra-social-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs data
+          git commit -m "Contenu du $(date +%F)" || echo "rien à enregistrer"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: docs }
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Publier sur Instagram (bon créneau, sans arrêt d'urgence)
+        env:
+          MEDIA_BASE_URL: ${{ steps.deployment.outputs.page_url }}
+          PUBLISH_NOW: ${{ inputs.step == 'publish-now' }}
+        run: python -m engine.main publish
+      - name: Enregistrer l'état
+        if: always()
+        run: |
+          git add -A data reports docs/dashboard
+          git commit -m "État du $(date +%F)" || echo "rien à enregistrer"
+          git pull --rebase && git push
+
+  report:
+    if: github.event.schedule == '30 19 * * *' || (github.event_name == 'workflow_dispatch' && inputs.step == 'report')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Statistiques, demandes de maquette, jeton, optimisation, rapports
+        run: python -m engine.main daily-report
+      - name: Enregistrer
+        run: |
+          git config user.name "noctra-social-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data reports docs/dashboard
+          git commit -m "Statistiques du $(date +%F)" || echo "rien à enregistrer"
+          git push
+
+  veille:
+    if: github.event.schedule == '7 5 * * 1' || (github.event_name == 'workflow_dispatch' && (inputs.step == 'veille' || inputs.step == 'doctor'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Veille + nouveaux sujets
+        if: inputs.step != 'doctor'
+        run: python -m engine.main veille
+      - name: Diagnostic
+        if: inputs.step == 'doctor'
+        run: python -m engine.main doctor
+      - name: Enregistrer
+        if: always()
+        run: |
+          git config user.name "noctra-social-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data
+          git commit -m "Veille du $(date +%F)" || echo "rien à enregistrer"
+          git push
