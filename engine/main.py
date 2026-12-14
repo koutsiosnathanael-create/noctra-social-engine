@@ -118,6 +118,12 @@ def cmd_prepare(cfg, st) -> dict | None:
     if PENDING.exists():
         pend = json.loads(PENDING.read_text(encoding="utf-8"))
         if pend["date"] == d.isoformat() and (not force_fmt or pend["post"].get("format") == force_fmt):
+            if os.environ.get("STORY_ONLY", "").lower() in ("1", "true", "yes") and (pend.get("story") or {}).get("variant") != "offer":
+                folder = ROOT / Path(pend["post"]["images"][0]).parent
+                sp = story.render_story(None, "offer", None, folder / "story")   # Story seule : jamais de « Nouveau post »
+                pend["story"] = {"kind": "story", "image": str(sp.relative_to(ROOT)), "variant": "offer",
+                                 "qc": qc.check_image(sp, (1080, 1920))}
+                PENDING.write_text(json.dumps(pend, ensure_ascii=False, indent=2), encoding="utf-8")
             print("Contenu du jour déjà préparé.")
             return pend
     if not dry and any(p["date"] == d.isoformat() and p.get("kind", "post") == "post" for p in st["published"]):
@@ -150,6 +156,8 @@ def cmd_prepare(cfg, st) -> dict | None:
     pend = {"date": d.isoformat(), "slot": schedule.choose_slot(st, cfg, d), "post": job}
     if cfg["instagram"].get("stories"):
         kind = "teaser" if d.toordinal() % 3 else "offer"     # 2 jours sur 3 : teaser du post, sinon l'offre
+        if os.environ.get("STORY_ONLY", "").lower() in ("1", "true", "yes"):
+            kind = "offer"
         sp = story.render_story(post, kind, ROOT / (job["cover"] or job["images"][0]), folder / "story")
         pend["story"] = {"kind": "story", "image": str(sp.relative_to(ROOT)), "variant": kind,
                          "qc": qc.check_image(sp, (1080, 1920))}
