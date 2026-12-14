@@ -1,0 +1,260 @@
+import random
+import re
+from datetime import date, timedelta
+from pathlib import Path
+
+import pytest
+import yaml
+
+from engine import generator
+from engine.http import Http, SpendGuardError
+import json
+import os
+import shutil
+import tempfile
+
+from engine import leads, optimizer, pause, qc, topic_factory, trends
+from engine.http import ForbiddenActionError
+from tests.fixtures_veille import fake_get
+from engine.publishers.instagram import Instagram
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+W = {"formats": CFG["formats"], "themes": {}}
+
+
+def test_spending_cap_is_zero():
+    assert CFG["spending_cap_eur"] == 0
+
+
+def test_no_ai_mention_no_fake_proof():
+    banned = [r"\bIA\b", r"intelligence artificielle", r"\bAI\b", r"ChatGPT", r"témoignage", r"nos clients disent",
+              r"\d+ ?% de", r"\d+ clients satisfaits", r"★"]
+    for post in generator.all_candidates():
+        caps = generator.captions(post, CFG)
+        blob = post.text() + " ".join(caps.values())
+        for b in banned:
+            assert not re.search(b, blob, re.I), (post.key, b)
+
+
+def test_one_year_without_duplicate():
+    hist = {"published": []}
+    rng = random.Random(1)
+    d0 = date(2027, 1, 1)
+    skipped = []
+    for i in range(730):
+        d = d0 + timedelta(days=i)
+        try:
+            p = generator.choose(hist, CFG, d, rng, W)
+        except generator.StockExhausted:
+            skipped.append(i)
+            continue
+        for h in hist["published"]:
+            if (d - date.fromisoformat(h["date"])).days < CFG["anti_repetition"]["identical_repost_after_days"]:
+                assert p.fingerprint() != h["fingerprint"]
+            if (d - date.fromisoformat(h["date"])).days < CFG["anti_repetition"]["recycle_after_days"]:
+                assert p.key.split("#")[0] != h["base_key"]
+            if (d - date.fromisoformat(h["date"])).days < 14:
+                assert generator._similarity(p.text(), h["text"]) <= CFG["anti_repetition"]["max_text_similarity"]
+        last = hist["published"][-2:]
+        if len(last) == 2:
+            assert not all(h["format"] == p.format for h in last)
+        same = [h for h in hist["published"] if h["base_key"] == p.key.split("#")[0]]
+        if same:
+            assert same[-1]["format"] != p.format
+        hist["published"].append({"date": d.isoformat(), "key": p.key, "base_key": p.key.split("#")[0],
+                                   "fingerprint": p.fingerprint(), "theme": p.theme, "sector": p.sector,
+                                   "format": p.format, "text": p.text()})
+
+
+    assert len(skipped) <= 15, skipped  # au plus ~2 % de jours sans publication sur 2 ans
+
+
+def test_spend_guard_blocks_unknown_hosts():
+    h = Http(dry_run=True, log=[])
+    for url in ("https://api.openai.com/v1/x", "https://graph.facebook.com/v21.0/1/feed", "https://evil.example/x",
+                "https://graph.instagram.com.evil.io/x", "https://api.linkedin.com/rest/posts"):
+        with pytest.raises(SpendGuardError):
+            h.request("POST", url)
+
+
+def test_ads_endpoints_blocked():
+    h = Http(dry_run=True, log=[])
+    with pytest.raises(SpendGuardError):
+        h.request("POST", "https://graph.instagram.com/act_123/campaigns")
+
+
+def test_optimizer_values_mockups_over_likes():
+    many_likes = {"metrics": {"likes": 40}, "leads": 0}
+    one_lead = {"metrics": {"likes": 2}, "leads": 1}
+    visits = {"metrics": {"profile_visits": 8}, "leads": 0}
+    assert optimizer.score(one_lead) > optimizer.score(visits) > optimizer.score(many_likes)
+
+
+def test_topic_factory_quality_gate():
+    bad = {"title": "Le meilleur site garanti à 100 %", "format": "carousel",
+           "slides": [["a", "Nos clients satisfaits adorent"]] * 3}
+    assert topic_factory.quality_check(bad, [])
+    good = {"title": "Coiffeurs : 3 réglages pour être contacté", "format": "carousel",
+            "slides": [list(x) for x in topic_factory.TIPS["conversion"][:3]]}
+    assert topic_factory.quality_check(good, []) == []
+    assert topic_factory.quality_check({**good, "format": "demo", "body": "x"}, [])  # démo sans « fictive » refusée
+
+
+def test_trends_skip_sensitive_news(tmp_path, monkeypatch):
+    monkeypatch.setattr(trends, "OUT", tmp_path / "trends.json")
+    d = trends.fetch({"watch": {"competitors": [{"name": "X", "feeds": ["https://agence-x.be/sitemap.xml"]}]}}, fake_get)
+    words = [k for k, _ in d["keywords"]]
+    assert "e40" not in " ".join(words) and "soldes" in words
+    assert any(h["keyword"] == "soldes" for h in d["hooks"])
+    assert d["competitor_keywords"]
+
+
+def test_leads_feed_strips_personal_data(tmp_path, monkeypatch):
+    monkeypatch.setattr(leads, "STORE", tmp_path / "leads.json")
+    monkeypatch.setenv("LEADS_FEED_URL", "https://agencenoctra.com/api/marketing/feed")
+    monkeypatch.setenv("LEADS_FEED_TOKEN", "x")
+    feed = [{"at": "2027-01-05T10:00:00Z", "type": "maquette", "utm_source": "facebook",
+             "utm_content": "sx-garage-devis-c", "email": "jean@test.be", "phone": "0470"}]
+    store = leads.sync(get=lambda u, **kw: feed)
+    assert "jean@test.be" not in json.dumps(store) and "0470" not in json.dumps(store)
+    st = {"published": [{"platform": "facebook", "key": "sx-garage-devis#c", "date": "2027-01-05"}]}
+    leads.attribute(st, store)
+    assert st["published"][0]["leads"] == 1
+
+
+def test_emergency_stop(monkeypatch, tmp_path):
+    monkeypatch.setattr(pause, "FLAG", tmp_path / "PAUSE")
+    monkeypatch.delenv("PUBLISHING_PAUSED", raising=False)
+    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+    assert pause.is_paused() is None
+    monkeypatch.setenv("PUBLISHING_PAUSED", "true")
+    assert pause.is_paused()
+    monkeypatch.delenv("PUBLISHING_PAUSED")
+    monkeypatch.setenv("GITHUB_TOKEN", "t")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "o/r")
+
+    def fake(url, **kw):
+        if url.endswith("/issues"):
+            return [{"number": 1, "title": pause.ISSUE_TITLE}]
+        return [{"body": "STOP", "author_association": "OWNER"}, {"body": "REPRENDRE", "author_association": "NONE"}]
+    assert pause.is_paused(get=fake)  # un inconnu ne peut pas relancer
+
+
+def test_visual_qc_detects_problems(tmp_path):
+    from PIL import Image
+    Image.new("RGB", (1080, 1350), (10, 10, 12)).save(tmp_path / "blank.jpg")
+    assert any("vide" in p for p in qc.check_image(tmp_path / "blank.jpg"))
+    from PIL import ImageDraw
+    from engine import brand
+    im = Image.new("RGB", (1080, 1350), (10, 10, 12))
+    dd = ImageDraw.Draw(im)
+    for y in range(0, 1350, 70):                                              # texte collé au bord gauche
+        dd.text((-6, y), "Texte trop près du bord", font=brand.font(48, 700), fill=(245, 245, 242))
+    im.save(tmp_path / "edge.jpg")
+    assert any("bord" in p for p in qc.check_image(tmp_path / "edge.jpg"))
+    assert qc.check_brand(CFG) == []
+
+
+def test_state_checksum_and_backup(tmp_path, monkeypatch):
+    from engine import main as m
+    monkeypatch.setattr(m, "STATE", tmp_path / "state.json")
+    monkeypatch.setattr(m, "BACKUP", tmp_path / "state.backup.json")
+    monkeypatch.setattr(m, "DATA", tmp_path)
+    m.save_state({"published": [{"k": 1}], "runs": []})
+    m.save_state({"published": [{"k": 1}, {"k": 2}], "runs": []})
+    (tmp_path / "state.json").write_text('{"published": [', encoding="utf-8")   # corruption
+    st = m.load_state()
+    assert st["published"] == [{"k": 1}] and "restauré" in st["alerts"][-1]["msg"]
+
+
+def test_rendered_post_passes_qc(tmp_path):
+    from engine import brand, demo, slides
+    brand.OVERFLOWS.clear()
+    post = [c for c in generator.all_candidates() if c.slides][0]
+    for img in slides.render_post(post, CFG, tmp_path / "a"):
+        assert qc.check_image(img) == [], img
+    p = topic_factory.demo_topic("garage", "garages", random.Random(2))
+    dp = generator.Post(key=p["key"], theme="demo", sector="garage", format="demo", title=p["title"], body=p["body"], demo=p["demo"])
+    for img in demo.render_demo(dp, CFG, tmp_path / "d"):
+        assert qc.check_image(img) == [], img
+    assert brand.OVERFLOWS == []
+
+
+# ---------------------------------------------------------------- v3 : Instagram uniquement
+def test_instagram_captions():
+    for post in generator.all_candidates():
+        c = generator.captions(post, CFG)
+        assert set(c) == {"instagram"}
+        cap = c["instagram"]
+        assert len(cap) <= 2200 and "Lien dans la bio" in cap and "://" not in cap
+        assert len(cap.split("\n")[0]) <= 125                       # accroche visible avant « plus »
+        assert 1 <= len(re.findall(r"#\w+", cap)) <= 5
+        assert "🔎" in cap
+        assert qc.check_captions(c, post.format == "demo") == []
+
+
+def test_forbidden_automations():
+    h = Http(dry_run=True, log=[])
+    for path in ("/123/messages", "/123/comments", "/123/likes", "/123/follow", "/123/replies"):
+        with pytest.raises(ForbiddenActionError):
+            h.request("POST", "https://graph.instagram.com" + path)
+
+
+def test_instagram_publisher_flows():
+    log = []
+    api = Instagram(Http(dry_run=True, log=log), "17841", "tok")
+    assert api.publish("reel", "c", ["https://x.github.io/c.jpg"], "https://x.github.io/v.mp4", "https://x.github.io/c.jpg")["id"]
+    assert api.publish("carousel", "c", [f"https://x.github.io/{i}.jpg" for i in range(4)])["id"]
+    assert api.story(image_url="https://x.github.io/s.jpg")["id"]
+    assert all(e["url"].startswith("https://graph.instagram.com") for e in log)
+    assert any(e["params"].get("media_type") == "STORIES" for e in log)
+    assert any(e["params"].get("media_type") == "REELS" for e in log)
+    assert all(e["params"].get("access_token") in (None, "***") for e in log)
+
+
+def test_insights_fallback_drops_unsupported_metrics():
+    class FakeHttp:
+        dry_run = False
+
+        def request(self, m, url, mutate=True, params=None, **kw):
+            if "," in params.get("metric", "") or params.get("metric") == "ig_reels_avg_watch_time":
+                raise RuntimeError("metric not supported")
+            if "insights" in url:
+                return {"data": [{"name": params["metric"], "values": [{"value": 7}]}]}
+            return {"permalink": "https://www.instagram.com/p/x"}
+    m = Instagram(FakeHttp(), "1", "t").metrics("99", "reel")
+    assert m["views"] == 7 and m["shares"] == 7 and "ig_reels_avg_watch_time" not in m
+
+
+def test_token_refresh_stores_new_token(monkeypatch):
+    from engine import ig_token
+    monkeypatch.setenv("IG_ACCESS_TOKEN", "old")
+    monkeypatch.delenv("GH_ADMIN_TOKEN", raising=False)
+    monkeypatch.delenv("TOKEN_VAULT_URL", raising=False)
+
+    class FakeHttp:
+        dry_run = False
+
+        def request(self, m, url, mutate=True, params=None, **kw):
+            assert "refresh_access_token" in url and params["grant_type"] == "ig_refresh_token"
+            return {"access_token": "new", "expires_in": 5184000}
+    st = {}
+    msg = ig_token.maybe_refresh(st, FakeHttp(), date(2027, 1, 10))
+    assert "60 jours" in msg and st["token"]["refreshed_at"] == "2027-01-10" and st["token"]["warning"]
+    assert "renouvelé" in ig_token.maybe_refresh(st, FakeHttp(), date(2027, 1, 12))   # pas avant 7 jours
+
+
+def test_slot_choice_and_window():
+    from engine import schedule
+    st = {"published": [], "account": {"online_followers": {"8": 10, "12": 40, "18": 400}}}
+    picks = [schedule.choose_slot(st, CFG, date(2027, 1, 1) + timedelta(days=i)) for i in range(50)]
+    assert picks.count("18:40") > 30                      # le créneau où les abonnés sont en ligne domine
+    assert schedule.current_slot(CFG, "19:20") == "18:40" and schedule.current_slot(CFG, "03:00") is None
+
+
+def test_reel_renders_valid_video(tmp_path):
+    from engine import reel
+    post = [c for c in generator.all_candidates() if c.key == "sx-plombier-devis"][0]
+    out = reel.render_reel(generator.as_reel(post), tmp_path)
+    assert qc.check_video(out) == [] and qc.check_image(tmp_path / "cover.jpg", (1080, 1920)) == []
