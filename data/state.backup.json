@@ -1,6 +1,54 @@
 {
   "published": [],
-  "simulations": [],
+  "simulations": [
+    {
+      "kind": "post",
+      "key": "sx-plombier-maquette#c",
+      "base_key": "sx-plombier-maquette",
+      "theme": "maquette",
+      "sector": "plombier",
+      "format": "carousel",
+      "title": "Plombiers : découvrez votre futur site avant de vous engager",
+      "text": "Plombiers : découvrez votre futur site avant de vous engager Chez NOCTRA, nous préparons une maquette personnalisée de votre site, à vos couleurs, pour que vous puissiez juger sur pièce. Gratuitement et sans engagement. Demandez la vôtre en quelques minutes sur agencenoctra.com/maquette. Le constat Chez NOCTRA, nous préparons une maquette personnalisée de votre site, à vos couleurs, pour que vous puissiez juger sur pièce. Gratuitement et sans engagement. Le conseil Demandez la vôtre en quelques minutes sur agencenoctra.com/maquette.",
+      "fingerprint": "e6d4db634219de90",
+      "images": [
+        "docs/media/2026-12-14-sx-plombier-maquette-c/01.jpg",
+        "docs/media/2026-12-14-sx-plombier-maquette-c/02.jpg",
+        "docs/media/2026-12-14-sx-plombier-maquette-c/03.jpg",
+        "docs/media/2026-12-14-sx-plombier-maquette-c/04.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-14",
+      "slot": "18:40",
+      "platform": "instagram",
+      "id": "DRYRUN-6",
+      "dry_run": true,
+      "metrics": {},
+      "leads": 0
+    },
+    {
+      "kind": "story",
+      "key": "story-2026-12-14",
+      "base_key": null,
+      "theme": null,
+      "sector": null,
+      "format": "story",
+      "title": "Story (teaser)",
+      "text": null,
+      "fingerprint": null,
+      "images": [
+        "docs/media/2026-12-14-sx-plombier-maquette-c/story/story.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-14",
+      "slot": "18:40",
+      "platform": "instagram",
+      "id": "DRYRUN-8",
+      "dry_run": true,
+      "metrics": {},
+      "leads": 0
+    }
+  ],
   "runs": [
     {
       "at": "2026-12-14T18:23:26+00:00",
@@ -35,6 +83,24 @@
     {
       "at": "2026-12-14T18:32:11+00:00",
       "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T18:32:23+00:00",
+      "cmd": "publish",
+      "calls": 8,
+      "published": 2
+    },
+    {
+      "at": "2026-12-14T19:04:37+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T19:04:39+00:00",
+      "cmd": "prepare",
       "calls": 0,
       "published": 0
     }
@@ -84,8 +150,8 @@
       ],
       [
         "ATTENTION",
-        "Instagram",
-        "IG_ACCESS_TOKEN / IG_USER_ID absents : compte non connecté"
+        "Buffer",
+        "secret BUFFER_API_KEY absent : publication non connectée"
       ],
       [
         "OK",
@@ -100,5 +166,17 @@
     ]
   },
   "alerts": [],
-  "_checksum": "56b0eb56cdaac8593bbca9433897f78c8142d1d43a54d558145caad6bea1597e"
+  "days": {
+    "2026-12-14": {
+      "post": {
+        "id": "DRYRUN-6",
+        "container": "DRYRUN-5"
+      },
+      "story": {
+        "id": "DRYRUN-8",
+        "container": "DRYRUN-7"
+      }
+    }
+  },
+  "_checksum": "61381ad2523b2bacd0fadf0129ddaa66a5b7e2b67d2b0eb854a74efd0b22e93f"
 }

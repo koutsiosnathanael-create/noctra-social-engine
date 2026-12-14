@@ -91,6 +91,24 @@
       "cmd": "publish",
       "calls": 8,
       "published": 2
+    },
+    {
+      "at": "2026-12-14T19:04:37+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T19:04:39+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T19:04:39+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -138,8 +156,8 @@
       ],
       [
         "ATTENTION",
-        "Instagram",
-        "IG_ACCESS_TOKEN / IG_USER_ID absents : compte non connecté"
+        "Buffer",
+        "secret BUFFER_API_KEY absent : publication non connectée"
       ],
       [
         "OK",
@@ -166,5 +184,5 @@
       }
     }
   },
-  "_checksum": "bab530c9feeeb7e47dbf0c1c8230bae10b18f765a4c61ed55d1a902c5954f169"
+  "_checksum": "1812c89d593bdafd4fa37703d0d0e2fed77a7b727d9cfba8d69bf0bf2cfad563"
 }
