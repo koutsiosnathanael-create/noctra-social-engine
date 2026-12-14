@@ -1,0 +1,6 @@
+pillow>=10
+numpy>=1.26
+requests>=2.31
+pyyaml>=6
+pynacl>=1.5
+pytest>=8
