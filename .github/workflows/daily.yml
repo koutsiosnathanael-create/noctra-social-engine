@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "publish · publish-now · report · veille · doctor"
+        description: "publish · publish-now · publish-reel · report · veille · doctor"
         default: publish
 
 permissions:
@@ -45,7 +45,7 @@ jobs:
   publish:
     if: >-
       contains(fromJSON('["10 7 * * *","20 11 * * *","40 17 * * *"]'), github.event.schedule) ||
-      (github.event_name == 'workflow_dispatch' && (inputs.step == 'publish' || inputs.step == 'publish-now'))
+      (github.event_name == 'workflow_dispatch' && (inputs.step == 'publish' || inputs.step == 'publish-now' || inputs.step == 'publish-reel'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
@@ -62,6 +62,8 @@ jobs:
       - name: Diagnostic
         run: python -m engine.main doctor || [ "$DRY_RUN" = "true" ]
       - name: Fabriquer le contenu du jour (Reel / carrousel + story) + contrôle qualité
+        env:
+          FORCE_FORMAT: ${{ inputs.step == 'publish-reel' && 'reel' || '' }}
         run: python -m engine.main prepare
       - name: Enregistrer les médias
         run: |
@@ -79,7 +81,7 @@ jobs:
       - name: Publier sur Instagram (bon créneau, sans arrêt d'urgence)
         env:
           MEDIA_BASE_URL: ${{ steps.deployment.outputs.page_url }}
-          PUBLISH_NOW: ${{ inputs.step == 'publish-now' }}
+          PUBLISH_NOW: ${{ inputs.step == 'publish-now' || inputs.step == 'publish-reel' }}
         run: python -m engine.main publish
       - name: Enregistrer l'état
         if: always()
