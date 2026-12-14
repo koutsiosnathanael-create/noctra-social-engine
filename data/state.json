@@ -198,6 +198,24 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T19:50:02+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T19:50:03+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T19:50:03+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -221,7 +239,7 @@
       [
         "OK",
         "Mode",
-        "simulation"
+        "production"
       ],
       [
         "OK",
@@ -251,12 +269,7 @@
       [
         "OK",
         "Buffer : chaîne Instagram",
-        "noctra.websolutions"
-      ],
-      [
-        "ATTENTION",
-        "Buffer : identifiants",
-        "ajoutez les variables BUFFER_ORG_ID=6b20401946b77f13d0026719 et BUFFER_CHANNEL_ID=6b204437b77058c040c242df (économise 2 requêtes par publication)"
+        "6b204437b77058c040c242df"
       ],
       [
         "OK",
@@ -294,5 +307,5 @@
     "month": "2026-12",
     "requests": 8
   },
-  "_checksum": "116fa624c980bb362ac6a5c638a9f4814a395559372a12fd6eecfb60eb2844ce"
+  "_checksum": "6612a9f5c78fcfe4d220ff6ea0de6a9a2f22986101af1ba4017bf8eccb8ef77e"
 }
