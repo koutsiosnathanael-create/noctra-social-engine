@@ -68,9 +68,35 @@ def run(cfg, st, http: Http | None = None) -> bool:
     c.add("OK" if (ROOT / "data" / "state.backup.json").exists() else "ATTENTION", "Sauvegarde de l'état",
           "présente" if (ROOT / "data" / "state.backup.json").exists() else "créée au premier enregistrement")
 
+    # --- Buffer (intermédiaire de publication, offre gratuite) ------------------------------------
+    use_buffer = cfg.get("publisher", "buffer") == "buffer"
+    if use_buffer:
+        from .publishers.buffer import Buffer
+        key = env.get("BUFFER_API_KEY")
+        if not key:
+            c.add(need, "Buffer", "secret BUFFER_API_KEY absent : publication non connectée")
+        else:
+            b = Buffer(http, key, env.get("BUFFER_ORG_ID"), env.get("BUFFER_CHANNEL_ID"), st.setdefault("buffer_budget", {}))
+            try:
+                ids = b.discover()
+                info = getattr(b, "channel_info", {}) or {}
+                c.add("OK", "Buffer : clé API valide", f"organisation {ids['organizationId']}")
+                c.add("OK", "Buffer : chaîne Instagram", f"{info.get('displayName') or info.get('name') or ids['channelId']}"
+                      + (" — FILE EN PAUSE" if info.get("isQueuePaused") else ""))
+                if info.get("isQueuePaused"):
+                    c.add("BLOQUANT", "Buffer : file d'attente", "la file Instagram est en pause dans Buffer")
+                if not env.get("BUFFER_CHANNEL_ID"):
+                    c.add("ATTENTION", "Buffer : identifiants", f"ajoutez les variables BUFFER_ORG_ID={ids['organizationId']} "
+                          f"et BUFFER_CHANNEL_ID={ids['channelId']} (économise 2 requêtes par publication)")
+            except Exception as e:  # noqa: BLE001
+                c.add("BLOQUANT", "Buffer", str(e)[:160])
+            used = st.get("buffer_budget", {}).get("requests", 0)
+            c.add("OK" if used < 2000 else "ATTENTION", "Buffer : quota du mois", f"{used} requêtes utilisées (plafond moteur 2 400)")
     # --- Instagram (Instagram Login) -------------------------------------------------------------
     tok, ig = env.get("IG_ACCESS_TOKEN"), env.get("IG_USER_ID")
-    if not (tok and ig):
+    if use_buffer:
+        pass
+    elif not (tok and ig):
         c.add(need, "Instagram", "IG_ACCESS_TOKEN / IG_USER_ID absents : compte non connecté")
     else:
         from .publishers.instagram import Instagram

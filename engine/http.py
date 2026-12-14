@@ -10,6 +10,8 @@ import requests
 
 # Seuls ces domaines peuvent être appelés : API officielle Instagram (Instagram Login) + GitHub.
 ALLOWED_HOSTS = (
+    "api.buffer.com",             # publication via Buffer (offre gratuite)
+    "uploads.buffer.com",
     "graph.instagram.com",
     "api.instagram.com",
     "rupload.facebook.com",       # envoi de vidéos volumineuses (API officielle)

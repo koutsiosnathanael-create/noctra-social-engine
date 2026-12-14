@@ -28,6 +28,7 @@ import yaml
 from . import (brand, dashboard, demo, generator, ig_token, leads, optimizer, pause, qc, reel, report, schedule, slides,
                story, topic_factory, trends)
 from .http import Http, SpendGuardError
+from .publishers.buffer import Buffer, BufferError
 from .publishers.instagram import Instagram
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -175,15 +176,24 @@ def cmd_publish(cfg, st, log: list) -> list[dict]:
         st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Publication suspendue : {why}."})
         return []
     env = os.environ
-    tok, ig = env.get("IG_ACCESS_TOKEN"), env.get("IG_USER_ID")
-    if not dry and not (tok and ig):
-        pend["post"]["result"] = {"skipped": "compte Instagram non connecté"}
-        PENDING.write_text(json.dumps(pend, ensure_ascii=False, indent=2), encoding="utf-8")
-        return []
-    if not dry and not env.get("MEDIA_BASE_URL"):
-        raise RuntimeError("MEDIA_BASE_URL manquant : Instagram doit pouvoir télécharger les médias.")
     http = Http(dry_run=dry, log=log)
-    api = Instagram(http, ig or "SIMULATION", tok or "SIMULATION")
+    if cfg.get("publisher", "buffer") == "buffer":
+        key = env.get("BUFFER_API_KEY")
+        if not dry and not key:
+            pend["post"]["result"] = {"skipped": "Buffer non connecté (secret BUFFER_API_KEY absent)"}
+            PENDING.write_text(json.dumps(pend, ensure_ascii=False, indent=2), encoding="utf-8")
+            return []
+        api = Buffer(http, key or "SIMULATION", env.get("BUFFER_ORG_ID") or ("ORG" if dry else None),
+                     env.get("BUFFER_CHANNEL_ID") or ("CHANNEL" if dry else None), st.setdefault("buffer_budget", {}))
+    else:
+        tok, ig = env.get("IG_ACCESS_TOKEN"), env.get("IG_USER_ID")
+        if not dry and not (tok and ig):
+            pend["post"]["result"] = {"skipped": "compte Instagram non connecté"}
+            PENDING.write_text(json.dumps(pend, ensure_ascii=False, indent=2), encoding="utf-8")
+            return []
+        api = Instagram(http, ig or "SIMULATION", tok or "SIMULATION")
+    if not dry and not env.get("MEDIA_BASE_URL"):
+        raise RuntimeError("MEDIA_BASE_URL manquant : les médias doivent être publics.")
     done = []
     for key in ("post", "story"):
         job = pend.get(key)
@@ -237,6 +247,23 @@ def cmd_publish(cfg, st, log: list) -> list[dict]:
 
 def cmd_analytics(cfg, st, log: list):
     env = os.environ
+    if cfg.get("publisher", "buffer") == "buffer":
+        if not env.get("BUFFER_API_KEY"):
+            return
+        api = Buffer(Http(dry_run=False, log=log), env["BUFFER_API_KEY"], env.get("BUFFER_ORG_ID"),
+                     env.get("BUFFER_CHANNEL_ID"), st.setdefault("buffer_budget", {}))
+        cutoff = today() - timedelta(days=30)
+        ids = [p["id"] for p in st["published"] if p.get("id") and date.fromisoformat(p["date"]) >= cutoff]
+        try:
+            res = api.metrics_many(ids)
+        except BufferError as e:
+            st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Statistiques Buffer : {e}"})
+            return
+        for p in st["published"]:
+            if p.get("id") in res:
+                p["metrics"] = res[p["id"]]
+                p["metrics_at"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+        return
     if not env.get("IG_ACCESS_TOKEN"):
         return
     api = Instagram(Http(dry_run=False, log=log), env.get("IG_USER_ID", "me"), env["IG_ACCESS_TOKEN"])
@@ -286,7 +313,8 @@ def main(argv):
             cmd_prepare(cfg, st)
         if cmd in ("publish", "local"):
             done = cmd_publish(cfg, st, log)
-        if cmd == "token" or (cmd == "daily-report" and not cfg["publishing"]["dry_run"]):
+        if cmd == "token" or (cmd == "daily-report" and not cfg["publishing"]["dry_run"]
+                              and cfg.get("publisher", "buffer") == "instagram"):
             print("Jeton Instagram :", ig_token.maybe_refresh(st, today=today()))
         if cmd in ("leads", "daily-report", "weekly-report", "local"):
             st["leads_status"] = leads.sync().get("status")
