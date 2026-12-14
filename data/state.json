@@ -1,1 +1,86 @@
-{"published": [], "simulations": [], "runs": []}
+{
+  "published": [],
+  "simulations": [],
+  "runs": [
+    {
+      "at": "2026-12-14T18:23:26+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T18:23:28+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T18:23:28+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
+    }
+  ],
+  "doctor": {
+    "date": "2026-12-14",
+    "rows": [
+      [
+        "OK",
+        "Plafond de dépenses",
+        "0 €"
+      ],
+      [
+        "OK",
+        "Points d'accès payants bloqués",
+        "publicité Meta, API payantes"
+      ],
+      [
+        "OK",
+        "Actions automatisées interdites",
+        "abonnements, likes, commentaires et messages sortants"
+      ],
+      [
+        "OK",
+        "Mode",
+        "simulation"
+      ],
+      [
+        "OK",
+        "Arrêt d'urgence",
+        "inactif (publication autorisée)"
+      ],
+      [
+        "OK",
+        "Aucun secret dans les fichiers",
+        "aucun jeton détecté"
+      ],
+      [
+        "ATTENTION",
+        "État (state.json)",
+        "0 publications, somme de contrôle absente"
+      ],
+      [
+        "ATTENTION",
+        "Sauvegarde de l'état",
+        "créée au premier enregistrement"
+      ],
+      [
+        "ATTENTION",
+        "Instagram",
+        "IG_ACCESS_TOKEN / IG_USER_ID absents : compte non connecté"
+      ],
+      [
+        "OK",
+        "Dépôt public (Actions gratuites)",
+        "public"
+      ],
+      [
+        "ATTENTION",
+        "Flux des demandes de maquette",
+        "absent : optimisation sur les clics uniquement"
+      ]
+    ]
+  },
+  "alerts": [],
+  "_checksum": "dd34af9d4ef0b7d7631ce01aee6bca4f469c1c5dffedb98ef7a98879755e85fb"
+}
