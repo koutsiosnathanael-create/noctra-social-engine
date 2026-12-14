@@ -1,0 +1,65 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Lys — concept</title>
+<style>
+:root{--bg:#f7efea;--ink:#2a1f24;--mut:#8a7a7f;--rose:#c98f8f;--plum:#4a2c3a;--line:#ead9d0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+nav{display:flex;justify-content:space-between;align-items:center;padding:30px 5vw}
+.logo{font-family:"Lora",serif;font-size:30px;font-style:italic}
+.links{display:flex;gap:36px;font-size:15px;color:var(--mut)}
+.bk{background:var(--plum);color:#fff;padding:15px 28px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:50px 5vw 110px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);margin-bottom:24px}
+h1{font-family:"Lora",serif;font-weight:400;font-size:96px;line-height:1;letter-spacing:-.02em}
+h1 i{color:var(--rose)}
+.hero p{font-size:19px;line-height:1.65;color:var(--mut);margin:30px 0 40px;max-width:500px}
+.arch{height:660px;border-radius:330px 330px 24px 24px;position:relative;overflow:hidden;background:
+ radial-gradient(60% 45% at 50% 30%,#f9dcd4,transparent 70%),
+ radial-gradient(70% 50% at 30% 90%,#d9a9a0,transparent 70%),
+ linear-gradient(180deg,#f1d3cb,#c99a94)}
+.arch .bottle{position:absolute;left:46%;bottom:20%;width:17%;height:40%;border-radius:22px 22px 14px 14px;background:linear-gradient(90deg,#f6e3dc,#fff8f5 35%,#e8c3ba 80%);box-shadow:20px 30px 50px rgba(74,44,58,.25)}
+.arch .bottle:before{content:"";position:absolute;left:28%;top:-16%;width:44%;height:17%;border-radius:8px 8px 2px 2px;background:linear-gradient(90deg,#3b2430,#6a4555 50%,#3b2430)}
+.arch .bottle:after{content:"LYS";position:absolute;left:0;right:0;top:42%;text-align:center;font-family:Lora,serif;font-style:italic;font-size:22px;color:#8a5f68;letter-spacing:.2em}
+.arch .stone{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffaf8,#e7c9c1 60%,#c59990);box-shadow:14px 22px 40px rgba(74,44,58,.22)}
+.arch .s1{left:20%;bottom:18%;width:26%;height:15%}.arch .s2{left:24%;bottom:30%;width:18%;height:10%}.arch .s3{left:66%;bottom:17%;width:16%;height:9%}
+.arch .leaf{position:absolute;left:58%;bottom:52%;width:30%;height:9%;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#9db08a,#6c8460);transform:rotate(-32deg);opacity:.9}
+.arch .floor{position:absolute;left:0;right:0;bottom:0;height:20%;background:linear-gradient(180deg,#d7aaa2,#c3918a)}
+.chipf{position:absolute;right:22px;top:44%;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px rgba(74,44,58,.15);font-size:14px}
+.chipf b{display:block;font-size:16px;margin-bottom:4px}
+.sec{padding:120px 5vw}
+h2{font-family:"Lora",serif;font-weight:400;font-size:60px;line-height:1.05}
+h2 i{color:var(--rose)}
+.list{margin-top:56px;border-top:1px solid var(--line)}
+.it{display:grid;grid-template-columns:80px 1fr auto auto;gap:30px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.it span{font-family:"Lora";font-style:italic;color:var(--rose);font-size:22px}
+.it h3{font-family:"Lora";font-weight:400;font-size:30px}
+.it p{color:var(--mut);font-size:15px}
+.it em{font-style:normal;font-weight:500}
+.band{background:var(--plum);color:#fff;border-radius:32px;margin:0 5vw;padding:90px 6vw;display:flex;justify-content:space-between;align-items:center}
+.band h2{color:#fff}.band .bk{background:#fff;color:var(--plum)}
+footer{padding:50px 5vw;display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+footer b{color:var(--plum);font-weight:500}
+@media (max-width:700px){
+ nav{padding:22px}.links{display:none}.bk{padding:12px 20px;font-size:14px}
+ .hero{grid-template-columns:1fr;padding:20px 22px 70px}h1{font-size:54px}.arch{height:440px}
+ .sec{padding:80px 22px}h2{font-size:40px}.it{grid-template-columns:44px 1fr auto;gap:14px}.it p{display:none}.it h3{font-size:22px}
+ .band{flex-direction:column;align-items:flex-start;gap:30px;margin:0 16px;padding:60px 28px}
+ footer{flex-direction:column;gap:8px}
+}
+</style></head><body>
+<nav><div class="logo">Studio Lys</div><div class="links"><span>Soins</span><span>Le studio</span><span>Tarifs</span><span>Contact</span></div><a class="bk" href="#">Prendre rendez-vous</a></nav>
+<header class="hero"><div><div class="eyebrow">Institut de beauté</div>
+<h1>Le temps d’un soin, <i>tout s’apaise.</i></h1>
+<p>Soins du visage, mise en beauté et rituels sur mesure, dans un écrin pensé pour la détente. Réservation en ligne 24 h/24.</p>
+<a class="bk" href="#">Réserver mon soin</a></div>
+<div class="arch"><i class="floor"></i><i class="leaf"></i><i class="bottle"></i><i class="stone s1"></i><i class="stone s2"></i><i class="stone s3"></i><div class="chipf"><b>Prochain créneau</b>Demain · 10 h 30</div></div></header>
+<section class="sec"><div class="eyebrow">Nos soins</div><h2>Des rituels <i>pensés pour vous.</i></h2>
+<div class="list">
+<div class="it"><span>01</span><h3>Soin éclat du visage</h3><p>Nettoyage, gommage doux, masque et modelage.</p><em>60 min</em></div>
+<div class="it"><span>02</span><h3>Rehaussement de cils</h3><p>Un regard ouvert, naturellement.</p><em>45 min</em></div>
+<div class="it"><span>03</span><h3>Mise en beauté</h3><p>Pour un événement ou un shooting.</p><em>50 min</em></div>
+<div class="it"><span>04</span><h3>Rituel détente</h3><p>Modelage relaxant aux huiles chaudes.</p><em>75 min</em></div>
+</div></section>
+<div class="band"><h2>Offrez-vous <i style="color:#f2c4c0">une pause.</i></h2><a class="bk" href="#">Prendre rendez-vous</a></div>
+<footer><span>Studio Lys — Institut de beauté</span><b>Concept NOCTRA · entreprise fictive</b></footer>
+</body></html>

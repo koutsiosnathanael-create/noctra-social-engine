@@ -1,0 +1,74 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orvane — concept</title>
+<style>
+:root{--bg:#f4f1ec;--ink:#17191c;--mut:#6b6f76;--acc:#c4572f;--line:#dcd6cc;--dark:#17191c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Inter",sans-serif;-webkit-font-smoothing:antialiased}
+nav{display:flex;justify-content:space-between;align-items:center;padding:30px 5vw}
+.logo{font-family:"Inter Display";font-weight:800;font-size:28px;letter-spacing:-.04em}
+.logo span{color:var(--acc)}
+.links{display:flex;gap:38px;font-size:15px;color:var(--mut)}
+.cta{background:var(--ink);color:#fff;padding:15px 26px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none}
+.cta.acc{background:var(--acc)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:4vw;padding:60px 5vw 90px;align-items:end}
+.tag{display:inline-flex;gap:10px;align-items:center;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.tag:before{content:"";width:28px;height:2px;background:var(--acc)}
+h1{font-family:"Inter Display";font-weight:800;font-size:104px;line-height:.94;letter-spacing:-.055em;margin:30px 0}
+.hero p{font-size:20px;line-height:1.6;color:var(--mut);max-width:520px;margin-bottom:40px}
+.row{display:flex;gap:14px;align-items:center}
+.ghost{padding:15px 24px;border-radius:999px;border:1.5px solid var(--ink);font-weight:600;font-size:15px}
+.visual{height:620px;border-radius:28px;position:relative;overflow:hidden;background:
+ linear-gradient(115deg,transparent 0 38%,rgba(255,255,255,.18) 38% 39%,transparent 39%),
+ linear-gradient(180deg,#d9cdb9 0,#c2b39b 55%,#8f806b 55.2%,#a8987f 100%)}
+.visual:before{content:"";position:absolute;left:12%;top:16%;width:34%;height:39%;background:linear-gradient(180deg,#eef3f6,#cfdbe2);box-shadow:inset 0 0 0 10px #f7f3ec}
+.visual:after{content:"";position:absolute;right:10%;bottom:45%;width:38%;height:22%;background:#5b4b3c;border-radius:6px 6px 0 0;box-shadow:0 -12px 0 -4px #6d5b49}
+.lamp{position:absolute;right:26%;top:0;width:2px;height:22%;background:#2b2b2b}
+.lamp:after{content:"";position:absolute;left:-26px;bottom:-20px;width:54px;height:30px;border-radius:54px 54px 0 0;background:#1d1d1d;box-shadow:0 30px 60px 10px rgba(255,220,160,.55)}
+.badge{position:absolute;left:24px;bottom:24px;background:rgba(255,255,255,.88);backdrop-filter:blur(8px);padding:16px 20px;border-radius:16px;font-size:14px;font-weight:600}
+.badge small{display:block;color:var(--mut);font-weight:500;margin-top:4px}
+.sec{padding:120px 5vw}
+.sec.dark{background:var(--dark);color:#fff}
+h2{font-family:"Inter Display";font-weight:800;font-size:64px;letter-spacing:-.045em;line-height:1}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:38px 34px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}
+.dark .card{background:#202327;border-color:#2e3237}
+.num{font-family:"Inter Display";font-weight:700;font-size:15px;color:var(--acc)}
+.card h3{font-family:"Inter Display";font-size:28px;letter-spacing:-.03em;margin:16px 0 12px}
+.card p{color:var(--mut);line-height:1.6}
+.dark .card p{color:#9aa0a8}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:60px;border-top:1px solid #33373c}
+.step{padding:34px 26px 0 0}
+.step b{font-family:"Inter Display";font-size:56px;color:var(--acc);letter-spacing:-.04em}
+.step h4{font-size:20px;margin:14px 0 8px}
+.step p{color:#9aa0a8;line-height:1.55;font-size:15px}
+.final{display:flex;justify-content:space-between;align-items:center;gap:40px}
+footer{padding:34px 5vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+footer b{color:var(--acc);font-weight:600}
+@media (max-width:700px){
+ nav{padding:22px}.links{display:none}.cta{padding:12px 18px;font-size:14px}
+ .hero{grid-template-columns:1fr;padding:30px 22px 60px}h1{font-size:54px}.hero p{font-size:17px}
+ .visual{height:420px}.sec{padding:80px 22px}h2{font-size:40px}
+ .services{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr;gap:10px}.final{flex-direction:column;align-items:flex-start}
+ footer{flex-direction:column;gap:8px}
+}
+</style></head><body>
+<nav><div class="logo">orvane<span>.</span></div><div class="links"><span>Réalisations</span><span>Savoir-faire</span><span>Méthode</span><span>Contact</span></div><a class="cta" href="#">Demander un devis</a></nav>
+<header class="hero"><div><div class="tag">Rénovation intérieure haut de gamme</div>
+<h1>Rénover avec exigence.</h1>
+<p>Cuisines, salles de bain et intérieurs complets : un seul interlocuteur, un planning clair et des finitions irréprochables.</p>
+<div class="row"><a class="cta acc" href="#">Estimer mon projet</a><span class="ghost">Notre méthode</span></div></div>
+<div class="visual"><i class="lamp"></i><div class="badge">Visite technique offerte<small>Réponse sous 48 h ouvrées</small></div></div></header>
+<section class="sec"><div class="tag">Savoir-faire</div><h2>Trois métiers, une même rigueur.</h2>
+<div class="services">
+<div class="card"><div><div class="num">01</div><h3>Cuisines sur mesure</h3><p>Conception, fabrication et pose, de l’implantation aux dernières finitions.</p></div></div>
+<div class="card"><div><div class="num">02</div><h3>Salles de bain</h3><p>Douches à l’italienne, faïence grand format, plomberie et électricité incluses.</p></div></div>
+<div class="card"><div><div class="num">03</div><h3>Rénovation complète</h3><p>Coordination de tous les corps de métier, un chantier propre et suivi.</p></div></div>
+</div></section>
+<section class="sec dark"><div class="tag" style="color:#9aa0a8">Méthode</div><h2>Un chantier serein, du devis à la remise des clés.</h2>
+<div class="steps"><div class="step"><b>01</b><h4>Visite</h4><p>Relevé des besoins et des contraintes sur place.</p></div>
+<div class="step"><b>02</b><h4>Projet</h4><p>Plans, matériaux et devis détaillé.</p></div>
+<div class="step"><b>03</b><h4>Chantier</h4><p>Suivi hebdomadaire et planning partagé.</p></div>
+<div class="step"><b>04</b><h4>Réception</h4><p>Contrôle point par point avant livraison.</p></div></div></section>
+<section class="sec"><div class="final"><h2>Parlons de votre projet.</h2><a class="cta acc" href="#">Demander un devis gratuit</a></div></section>
+<footer><span>orvane. — Rénovation intérieure</span><b>Concept NOCTRA · entreprise fictive</b></footer>
+</body></html>

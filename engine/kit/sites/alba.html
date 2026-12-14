@@ -1,0 +1,84 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison Alba — concept</title>
+<style>
+:root{--bg:#120f0d;--ink:#f3ede4;--mut:#a89c8c;--gold:#c9a66b;--line:rgba(243,237,228,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+.serif{font-family:"Cardo","Crimson Text",serif;font-weight:400}
+nav{display:flex;justify-content:space-between;align-items:center;padding:34px 6vw;position:absolute;inset:0 0 auto;z-index:3}
+.brand{font-family:"Cardo",serif;font-size:30px;letter-spacing:.32em;text-transform:uppercase}
+.brand small{display:block;font-family:"DM Sans";font-size:10px;letter-spacing:.5em;color:var(--gold);margin-top:4px}
+.links{display:flex;gap:40px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.btn{border:1px solid var(--gold);color:var(--ink);padding:15px 28px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;display:inline-block}
+.btn.fill{background:var(--gold);color:#1a140e}
+.hero{height:100vh;min-height:760px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:0 6vw 11vh}
+.hero:before{content:"";position:absolute;inset:0;background:
+ radial-gradient(40% 55% at 72% 46%,rgba(214,150,82,.42),transparent 70%),
+ radial-gradient(18% 22% at 64% 40%,rgba(255,214,150,.55),transparent 70%),
+ radial-gradient(60% 70% at 20% 100%,rgba(120,60,30,.35),transparent 70%),
+ linear-gradient(180deg,#0e0b09,#1a130e 60%,#120f0d)}
+.plate{position:absolute;right:8vw;top:20vh;width:46vh;height:46vh;border-radius:50%;
+ background:radial-gradient(circle at 42% 38%,#fbf6ee 0,#e9dfd0 46%,#c9bba6 47%,#efe6d8 49%,#d8ccba 70%,#a99a85 71%,#2a201a 72%,transparent 73%);
+ box-shadow:0 60px 120px rgba(0,0,0,.6)}
+.plate:after{content:"";position:absolute;left:31%;top:30%;width:38%;height:38%;border-radius:46% 54% 50% 50%;
+ background:radial-gradient(circle at 40% 35%,#d9a35c,#9b5a2a 55%,#5a2f17);box-shadow:inset -10px -14px 30px rgba(0,0,0,.35)}
+.herb{position:absolute;right:calc(8vw + 25vh);top:calc(20vh + 15vh);width:5vh;height:2vh;border-radius:50%;background:#5e7a3a;transform:rotate(-30deg);z-index:2}
+.hero .txt{position:relative;z-index:2;max-width:760px}
+.kick{font-size:12px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+h1{font-family:"Cardo",serif;font-weight:400;font-size:112px;line-height:.98;letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:19px;line-height:1.6;color:var(--mut);max-width:520px;margin:30px 0 40px}
+.sec{padding:140px 6vw;border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}
+h2{font-family:"Cardo",serif;font-weight:400;font-size:64px;line-height:1.05}
+h2 em{font-style:italic;color:var(--gold)}
+.lead{font-size:18px;line-height:1.75;color:var(--mut);margin-top:26px}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);margin-top:70px}
+.dish{padding:48px 40px;border-right:1px solid var(--line)}
+.dish:last-child{border-right:0}
+.dish .n{font-family:"Cardo";font-style:italic;color:var(--gold);font-size:20px}
+.dish h3{font-family:"Cardo";font-weight:400;font-size:32px;margin:18px 0 12px}
+.dish p{color:var(--mut);line-height:1.6;font-size:15px}
+.dish .pr{margin-top:22px;letter-spacing:.2em;font-size:13px}
+.ambi{height:520px;border-radius:2px;background:
+ radial-gradient(30% 40% at 30% 40%,rgba(255,196,120,.55),transparent 70%),
+ radial-gradient(25% 30% at 70% 60%,rgba(255,170,90,.35),transparent 70%),
+ radial-gradient(14% 14% at 52% 30%,rgba(255,236,200,.7),transparent 70%),
+ linear-gradient(160deg,#2a1c13,#0f0b09)}
+.resa{text-align:center;padding:160px 6vw;background:radial-gradient(50% 80% at 50% 0,rgba(201,166,107,.18),transparent 70%)}
+.resa h2{font-size:84px}
+.hours{display:flex;justify-content:center;gap:70px;margin:46px 0 54px;color:var(--mut);letter-spacing:.14em;font-size:14px;text-transform:uppercase}
+footer{padding:40px 6vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.concept{color:var(--gold)}
+@media (max-width:700px){
+ nav{padding:26px 24px}.links{display:none}.brand{font-size:22px}
+ .hero{padding:0 24px 70px;min-height:820px}.plate{width:300px;height:300px;right:-40px;top:150px}.herb{display:none}
+ h1{font-size:58px}.hero p{font-size:16px}
+ .sec{padding:90px 24px}.grid2{grid-template-columns:1fr;gap:50px}h2{font-size:42px}
+ .menu{grid-template-columns:1fr}.dish{border-right:0;border-bottom:1px solid var(--line);padding:36px 28px}
+ .ambi{height:300px}.resa{padding:100px 24px}.resa h2{font-size:48px}.hours{flex-direction:column;gap:12px}
+ footer{flex-direction:column;gap:10px}
+}
+</style></head><body>
+<nav><div class="brand">Maison Alba<small>Table de saison</small></div>
+<div class="links"><span>La carte</span><span>La maison</span><span>Événements</span><span>Contact</span></div>
+<a class="btn" href="#">Réserver</a></nav>
+<header class="hero"><div class="plate"></div><div class="herb"></div>
+<div class="txt"><div class="kick">Cuisine de saison · Produits locaux</div>
+<h1>L’art de recevoir, <em>assiette après assiette.</em></h1>
+<p>Une table intime où chaque menu suit le marché. Réservez en ligne en quelques secondes, confirmation immédiate.</p>
+<a class="btn fill" href="#">Réserver une table</a></div></header>
+<section class="sec"><div class="grid2"><div><div class="kick">La maison</div>
+<h2>Une cuisine sincère, <em>pensée pour le partage.</em></h2>
+<p class="lead">Des produits choisis chaque matin, une carte courte qui change avec les saisons, une salle feutrée de vingt-quatre couverts.</p></div>
+<div class="ambi"></div></div>
+<div class="menu">
+<div class="dish"><div class="n">I.</div><h3>Saint-Jacques snackées</h3><p>Beurre noisette, céleri rôti, agrumes confits.</p><div class="pr">29 €</div></div>
+<div class="dish"><div class="n">II.</div><h3>Pigeon de nos régions</h3><p>Jus corsé, betterave fumée, pommes soufflées.</p><div class="pr">38 €</div></div>
+<div class="dish"><div class="n">III.</div><h3>Chocolat grand cru</h3><p>Praliné maison, crème glacée au sarrasin.</p><div class="pr">14 €</div></div>
+</div></section>
+<section class="resa"><div class="kick">Réservation</div><h2>Votre table <em>vous attend.</em></h2>
+<div class="hours"><span>Mar — Sam · 19 h — 22 h</span><span>Déjeuner · Jeu &amp; Ven</span></div>
+<a class="btn fill" href="#">Réserver en ligne</a></section>
+<footer><span>Maison Alba</span><span class="concept">Concept NOCTRA · entreprise fictive</span></footer>
+</body></html>
