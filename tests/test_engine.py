@@ -344,3 +344,47 @@ def test_buffer_emergency_stop_cancels_only_scheduled_posts():
     assert b.cancel_scheduled() == ["A"]
     assert sum("deletePost" in q for q in calls) == 1
     assert b._cancelling is False
+
+
+def test_launch_price_guard_and_order():
+    """Le kit refuse tout prix absent du site ; l'ordre de publication donne la grille prévue (P1 en haut à gauche)."""
+    from engine.kit import launch, content
+    assert launch.price_check("Essentiel 490 € HTVA, soit 592,90 € TVAC, CARE 29 € / mois") == []
+    assert launch.price_check("Promo à 399 €") == ["prix inconnu : 399 €"]
+    for p in content.POSTS:
+        assert launch.price_check(p["legende"]) == [], p["id"]
+    assert content.PUBLISH_ORDER[0] == "p9-pourquoi-noctra" and content.PUBLISH_ORDER[-1] == "p1-presentation"
+    assert content.PIN_ORDER[-1] == "p1-presentation"
+    assert len(content.PROFILE["bio"]) <= 150
+    for p in content.POSTS:
+        tags = [w for w in p["legende"].split() if w.startswith("#")]
+        assert 3 <= len(tags) <= 5, p["id"]
+
+
+def test_launch_schedules_nine_posts_in_grid_order(tmp_path, monkeypatch):
+    """Les 9 posts sont programmés à 45 min d'intervalle, du dernier de la grille au premier, et le moteur
+    quotidien reste en attente tant que le lancement n'est pas terminé."""
+    import json as _j
+    from datetime import datetime, timezone
+    from engine.kit import launch, content
+    kit = tmp_path / "launch"; kit.mkdir()
+    man = {"posts": [{"id": i, "titre": i, "format": "carousel", "caption": "x", "images": ["docs/a.jpg"]} for i in content.PUBLISH_ORDER],
+           "stories": [{"id": "bulle-faq-01", "bulle": "faq", "image": "docs/s.jpg"}]}
+    (kit / "manifest.json").write_text(_j.dumps(man))
+    monkeypatch.setattr(launch, "KIT", kit)
+    calls = []
+
+    class Api:
+        def publish(self, fmt, cap, imgs, vid=None, due_in=2):
+            calls.append(due_in); return {"id": f"B{len(calls)}", "type": "carousel"}
+        def post_status(self, pid):
+            return {"status": "sent", "externalLink": "https://instagram.com/p/x", "sentAt": "2026-12-15T07:30:00"}
+    st = {"published": []}
+    now = datetime(2026, 12, 14, 23, 0, tzinfo=timezone.utc)      # 00:00 à Bruxelles
+    plan = launch.schedule_posts(Api(), st, lambda r: r, now=now)
+    assert [p for p, _ in plan] == content.PUBLISH_ORDER
+    assert plan[0][1].strftime("%H:%M") == "07:30" and plan[-1][1].strftime("%H:%M") == "13:30"
+    assert launch.in_progress(st)
+    launch.refresh(Api(), st, log=lambda *a: None)
+    assert launch.posts_done(st) and len(st["published"]) == 9
+    assert launch.in_progress(st)            # les Stories restent à publier
