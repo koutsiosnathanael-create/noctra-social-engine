@@ -20,7 +20,9 @@
       "id": "6b2048783eee9d3557c4ea52",
       "dry_run": false,
       "metrics": {},
-      "leads": 0
+      "leads": 0,
+      "buffer_status": "sent",
+      "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614"
     }
   ],
   "simulations": [
@@ -245,6 +247,12 @@
       "cmd": "publish",
       "calls": 2,
       "published": 1
+    },
+    {
+      "at": "2026-12-14T22:28:32+00:00",
+      "cmd": "verify",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -331,7 +339,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 10
+    "requests": 11
   },
-  "_checksum": "6d4150e7d6cd299186da89b41b754ba36ee8b4c1c1014765a24aeb7f62c71bb7"
+  "_checksum": "f17ceb5bc948527d4b1ed173dcba97b5c4a60325ff5d5a7f6b0c2e21a9d02f1b"
 }
