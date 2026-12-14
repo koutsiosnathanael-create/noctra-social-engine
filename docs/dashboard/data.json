@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-14",
- "mode": "simulation",
+ "mode": "production",
  "paused": null,
  "kpis": {
   "leads_30d": 0,
@@ -222,32 +222,7 @@
   }
  ],
  "formats": {},
- "recent": [
-  {
-   "date": "2026-12-14",
-   "format": "carousel",
-   "title": "Plombiers : découvrez votre futur site avant de vous engager",
-   "slot": "18:40",
-   "views": 0,
-   "shares": 0,
-   "saved": 0,
-   "profile": 0,
-   "leads": 0,
-   "simulation": true
-  },
-  {
-   "date": "2026-12-14",
-   "format": "demo",
-   "title": "Concept avant / après : un site pour couvreurs",
-   "slot": "18:40",
-   "views": 0,
-   "shares": 0,
-   "saved": 0,
-   "profile": 0,
-   "leads": 0,
-   "simulation": true
-  }
- ],
+ "recent": [],
  "weights": {
   "reel": 0.45,
   "carousel": 0.35,

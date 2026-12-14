@@ -1,5 +1,28 @@
 {
-  "published": [],
+  "published": [
+    {
+      "kind": "story",
+      "key": "story-2026-12-14",
+      "base_key": null,
+      "theme": null,
+      "sector": null,
+      "format": "story",
+      "title": "Story (offer)",
+      "text": null,
+      "fingerprint": null,
+      "images": [
+        "docs/media/2026-12-14-sx-plombier-maquette-c/story/story.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-14",
+      "slot": "18:40",
+      "platform": "instagram",
+      "id": "6b2048783eee9d3557c4ea52",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0
+    }
+  ],
   "simulations": [
     {
       "kind": "post",
@@ -216,6 +239,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T19:50:17+00:00",
+      "cmd": "publish",
+      "calls": 2,
+      "published": 1
     }
   ],
   "doctor": {
@@ -291,21 +320,18 @@
   "alerts": [],
   "days": {
     "2026-12-14": {
-      "post": {
-        "id": "DRYRUN-1",
-        "dry_run": true,
-        "type": "carousel"
-      },
+      "post": null,
       "story": {
-        "id": "DRYRUN-2",
-        "dry_run": true,
+        "id": "6b2048783eee9d3557c4ea52",
+        "status": "scheduled",
+        "dueAt": "2026-12-14T19:52:16.000Z",
         "type": "story"
       }
     }
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 8
+    "requests": 10
   },
-  "_checksum": "6612a9f5c78fcfe4d220ff6ea0de6a9a2f22986101af1ba4017bf8eccb8ef77e"
+  "_checksum": "6d4150e7d6cd299186da89b41b754ba36ee8b4c1c1014765a24aeb7f62c71bb7"
 }
