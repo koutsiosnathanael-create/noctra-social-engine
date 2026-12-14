@@ -13,6 +13,24 @@
       "cmd": "prepare",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T18:23:28+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T18:32:11+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-14T18:32:11+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -49,14 +67,14 @@
         "aucun jeton détecté"
       ],
       [
-        "ATTENTION",
+        "OK",
         "État (state.json)",
-        "0 publications, somme de contrôle absente"
+        "0 publications, somme de contrôle présente"
       ],
       [
-        "ATTENTION",
+        "OK",
         "Sauvegarde de l'état",
-        "créée au premier enregistrement"
+        "présente"
       ],
       [
         "ATTENTION",
@@ -76,5 +94,5 @@
     ]
   },
   "alerts": [],
-  "_checksum": "e3858b8ef8e540551aaedde58ab2e2a5ce2b33d788d3bf06c2ade64654b06d4a"
+  "_checksum": "154fb7f5c17f925e69959f64df2b8b5596954d5305de76e7e7dfaba40fe4d059"
 }
