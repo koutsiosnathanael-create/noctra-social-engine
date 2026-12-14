@@ -355,6 +355,9 @@ def cmd_stop(cfg, st, log: list, reason: str = "arrêt d'urgence") -> list[str]:
         print(f"Arrêt d'urgence : annulation Buffer impossible ({e}). Annulez à la main dans Buffer > Queue.")
         st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Annulation Buffer impossible : {str(e)[:150]}"})
         return []
+    for rec in ((st.get("launch") or {}).get("done") or {}).values():   # un post annulé redevient « à publier »
+        if rec.get("buffer_id") in gone:
+            rec.clear()
     msg = f"Arrêt d'urgence ({reason}) : {len(gone)} publication(s) programmée(s) supprimée(s) de Buffer."
     print(msg)
     st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": msg})
