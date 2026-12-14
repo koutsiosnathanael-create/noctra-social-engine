@@ -1,0 +1,4898 @@
+{
+  "topics": [
+    {
+      "key": "demo-coiffure",
+      "theme": "demo",
+      "sector": "coiffure",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour salons de coiffure",
+      "body": "Exercice de style : nous avons imaginé « Salon Lumen », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : photos d'illustration génériques. Après : zone d'intervention claire.",
+      "demo": {
+        "business": "Salon Lumen",
+        "sector": "salons de coiffure",
+        "before": [
+          "Photos d'illustration génériques",
+          "Menu chargé, informations dispersées",
+          "Horaires et zone d'intervention absents"
+        ],
+        "after": [
+          "Zone d'intervention claire",
+          "Lecture confortable sur téléphone",
+          "Demande de devis en quelques champs"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-boulangerie",
+      "theme": "demo",
+      "sector": "boulangerie",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour boulangeries",
+      "body": "Exercice de style : nous avons imaginé « Fournil des Brumes », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : numéro de téléphone caché en bas de page. Après : une seule action principale par page.",
+      "demo": {
+        "business": "Fournil des Brumes",
+        "sector": "boulangeries",
+        "before": [
+          "Numéro de téléphone caché en bas de page",
+          "Menu chargé, informations dispersées",
+          "Photos d'illustration génériques"
+        ],
+        "after": [
+          "Une seule action principale par page",
+          "Lecture confortable sur téléphone",
+          "Demande de devis en quelques champs"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-fleuriste",
+      "theme": "demo",
+      "sector": "fleuriste",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour fleuristes",
+      "body": "Exercice de style : nous avons imaginé « Atelier Pétale », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : texte petit, difficile à lire sur téléphone. Après : demande de devis en quelques champs.",
+      "demo": {
+        "business": "Atelier Pétale",
+        "sector": "fleuristes",
+        "before": [
+          "Texte petit, difficile à lire sur téléphone",
+          "Photos d'illustration génériques",
+          "Aucune demande de devis en ligne"
+        ],
+        "after": [
+          "Demande de devis en quelques champs",
+          "Bouton d'appel visible dès l'arrivée",
+          "Lecture confortable sur téléphone"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-paysagiste",
+      "theme": "demo",
+      "sector": "paysagiste",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour paysagistes",
+      "body": "Exercice de style : nous avons imaginé « Jardins Orée », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : menu chargé, informations dispersées. Après : une seule action principale par page.",
+      "demo": {
+        "business": "Jardins Orée",
+        "sector": "paysagistes",
+        "before": [
+          "Menu chargé, informations dispersées",
+          "Photos d'illustration génériques",
+          "Horaires et zone d'intervention absents"
+        ],
+        "after": [
+          "Une seule action principale par page",
+          "Lecture confortable sur téléphone",
+          "Demande de devis en quelques champs"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-peintre",
+      "theme": "demo",
+      "sector": "peintre",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour peintres en bâtiment",
+      "body": "Exercice de style : nous avons imaginé « Teintes & Murs », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : menu chargé, informations dispersées. Après : bouton d'appel visible dès l'arrivée.",
+      "demo": {
+        "business": "Teintes & Murs",
+        "sector": "peintres en bâtiment",
+        "before": [
+          "Menu chargé, informations dispersées",
+          "Texte petit, difficile à lire sur téléphone",
+          "Horaires et zone d'intervention absents"
+        ],
+        "after": [
+          "Bouton d'appel visible dès l'arrivée",
+          "Une seule action principale par page",
+          "Demande de devis en quelques champs"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-serrurier",
+      "theme": "demo",
+      "sector": "serrurier",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour serruriers",
+      "body": "Exercice de style : nous avons imaginé « Clé d'Or Services », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : numéro de téléphone caché en bas de page. Après : zone d'intervention claire.",
+      "demo": {
+        "business": "Clé d'Or Services",
+        "sector": "serruriers",
+        "before": [
+          "Numéro de téléphone caché en bas de page",
+          "Menu chargé, informations dispersées",
+          "Texte petit, difficile à lire sur téléphone"
+        ],
+        "after": [
+          "Zone d'intervention claire",
+          "Vraies réalisations mises en avant",
+          "Une seule action principale par page"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-menuiserie",
+      "theme": "demo",
+      "sector": "menuiserie",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour menuisiers",
+      "body": "Exercice de style : nous avons imaginé « Bois & Ligne », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : menu chargé, informations dispersées. Après : une seule action principale par page.",
+      "demo": {
+        "business": "Bois & Ligne",
+        "sector": "menuisiers",
+        "before": [
+          "Menu chargé, informations dispersées",
+          "Numéro de téléphone caché en bas de page",
+          "Horaires et zone d'intervention absents"
+        ],
+        "after": [
+          "Une seule action principale par page",
+          "Vraies réalisations mises en avant",
+          "Zone d'intervention claire"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "demo-toiture",
+      "theme": "demo",
+      "sector": "toiture",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour couvreurs",
+      "body": "Exercice de style : nous avons imaginé « Toits Arpège », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : texte petit, difficile à lire sur téléphone. Après : une seule action principale par page.",
+      "demo": {
+        "business": "Toits Arpège",
+        "sector": "couvreurs",
+        "before": [
+          "Texte petit, difficile à lire sur téléphone",
+          "Horaires et zone d'intervention absents",
+          "Photos d'illustration génériques"
+        ],
+        "after": [
+          "Une seule action principale par page",
+          "Vraies réalisations mises en avant",
+          "Zone d'intervention claire"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-chauffagiste",
+      "theme": "demo",
+      "sector": "chauffagiste",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour chauffagistes",
+      "body": "Exercice de style : nous avons imaginé « Calora Chauffage », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : menu chargé, informations dispersées. Après : vraies réalisations mises en avant.",
+      "demo": {
+        "business": "Calora Chauffage",
+        "sector": "chauffagistes",
+        "before": [
+          "Menu chargé, informations dispersées",
+          "Texte petit, difficile à lire sur téléphone",
+          "Aucune demande de devis en ligne"
+        ],
+        "after": [
+          "Vraies réalisations mises en avant",
+          "Demande de devis en quelques champs",
+          "Une seule action principale par page"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-electricien",
+      "theme": "demo",
+      "sector": "electricien",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour électriciens",
+      "body": "Exercice de style : nous avons imaginé « Volt Atelier », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : texte petit, difficile à lire sur téléphone. Après : zone d'intervention claire.",
+      "demo": {
+        "business": "Volt Atelier",
+        "sector": "électriciens",
+        "before": [
+          "Texte petit, difficile à lire sur téléphone",
+          "Horaires et zone d'intervention absents",
+          "Menu chargé, informations dispersées"
+        ],
+        "after": [
+          "Zone d'intervention claire",
+          "Bouton d'appel visible dès l'arrivée",
+          "Vraies réalisations mises en avant"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "demo-plombier",
+      "theme": "demo",
+      "sector": "plombier",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour plombiers",
+      "body": "Exercice de style : nous avons imaginé « Hydra Plomberie », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : photos d'illustration génériques. Après : une seule action principale par page.",
+      "demo": {
+        "business": "Hydra Plomberie",
+        "sector": "plombiers",
+        "before": [
+          "Photos d'illustration génériques",
+          "Texte petit, difficile à lire sur téléphone",
+          "Menu chargé, informations dispersées"
+        ],
+        "after": [
+          "Une seule action principale par page",
+          "Bouton d'appel visible dès l'arrivée",
+          "Demande de devis en quelques champs"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-garage",
+      "theme": "demo",
+      "sector": "garage",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour garages",
+      "body": "Exercice de style : nous avons imaginé « Garage Néon », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : numéro de téléphone caché en bas de page. Après : zone d'intervention claire.",
+      "demo": {
+        "business": "Garage Néon",
+        "sector": "garages",
+        "before": [
+          "Numéro de téléphone caché en bas de page",
+          "Texte petit, difficile à lire sur téléphone",
+          "Photos d'illustration génériques"
+        ],
+        "after": [
+          "Zone d'intervention claire",
+          "Une seule action principale par page",
+          "Lecture confortable sur téléphone"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "demo-restaurant",
+      "theme": "demo",
+      "sector": "restaurant",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour restaurants",
+      "body": "Exercice de style : nous avons imaginé « Table Opaline », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : texte petit, difficile à lire sur téléphone. Après : une seule action principale par page.",
+      "demo": {
+        "business": "Table Opaline",
+        "sector": "restaurants",
+        "before": [
+          "Texte petit, difficile à lire sur téléphone",
+          "Menu chargé, informations dispersées",
+          "Numéro de téléphone caché en bas de page"
+        ],
+        "after": [
+          "Une seule action principale par page",
+          "Vraies réalisations mises en avant",
+          "Lecture confortable sur téléphone"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "demo-institut",
+      "theme": "demo",
+      "sector": "institut",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour instituts de beauté",
+      "body": "Exercice de style : nous avons imaginé « Institut Velours », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : texte petit, difficile à lire sur téléphone. Après : bouton d'appel visible dès l'arrivée.",
+      "demo": {
+        "business": "Institut Velours",
+        "sector": "instituts de beauté",
+        "before": [
+          "Texte petit, difficile à lire sur téléphone",
+          "Aucune demande de devis en ligne",
+          "Menu chargé, informations dispersées"
+        ],
+        "after": [
+          "Bouton d'appel visible dès l'arrivée",
+          "Zone d'intervention claire",
+          "Une seule action principale par page"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "demo-photographe",
+      "theme": "demo",
+      "sector": "photographe",
+      "format": "demo",
+      "title": "Concept avant / après : un site pour photographes",
+      "body": "Exercice de style : nous avons imaginé « Studio Halo », une entreprise fictive, et montré comment son site pourrait évoluer. Avant : numéro de téléphone caché en bas de page. Après : bouton d'appel visible dès l'arrivée.",
+      "demo": {
+        "business": "Studio Halo",
+        "sector": "photographes",
+        "before": [
+          "Numéro de téléphone caché en bas de page",
+          "Horaires et zone d'intervention absents",
+          "Texte petit, difficile à lire sur téléphone"
+        ],
+        "after": [
+          "Bouton d'appel visible dès l'arrivée",
+          "Une seule action principale par page",
+          "Zone d'intervention claire"
+        ],
+        "label": "CONCEPT · entreprise fictive"
+      },
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique",
+        "#AvantAprès",
+        "#WebDesign"
+      ],
+      "origin": "démonstration",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-auto-ecole-mobile-5a6642",
+      "theme": "mobile",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des auto-écoles",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-demenagement-image-996682",
+      "theme": "image",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Déménageurs : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-peintre-contenu-7466f5",
+      "theme": "contenu",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "Peintres en bâtiment : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-coiffure-conversion-b26412",
+      "theme": "conversion",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Salons de coiffure : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-restaurant-confiance-51e630",
+      "theme": "confiance",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des restaurants",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-coiffure-contenu-4dc982",
+      "theme": "contenu",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des salons de coiffure",
+      "slides": [
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-restaurant-mobile-5a6642",
+      "theme": "mobile",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des restaurants",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-conversion-8d5133",
+      "theme": "conversion",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "3 idées pour que les coachs sportifs soient contactés plus facilement",
+      "slides": [
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-traiteur-contenu-fe8a04",
+      "theme": "contenu",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coiffure-contenu-7214a2",
+      "theme": "contenu",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "4 idées pour que les salons de coiffure soient contactés plus facilement",
+      "slides": [
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-peintre-contenu-71869b",
+      "theme": "contenu",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "3 idées pour que les peintres en bâtiment soient contactés plus facilement",
+      "slides": [
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-image-3c6af2",
+      "theme": "image",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-confiance-6e5554",
+      "theme": "confiance",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des boulangeries",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-peintre-confiance-469f80",
+      "theme": "confiance",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "3 idées pour que les peintres en bâtiment soient contactés plus facilement",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-serrurier-image-b30dc0",
+      "theme": "image",
+      "sector": "serrurier",
+      "format": "carousel",
+      "title": "Serruriers : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-14",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-demenagement-confiance-244c5c",
+      "theme": "confiance",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des déménageurs",
+      "slides": [
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-restaurant-contenu-15e8a5",
+      "theme": "contenu",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Restaurants : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-boulangerie-confiance-e38b4a",
+      "theme": "confiance",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "Boulangeries : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-boulangerie-seo-local-09393f",
+      "theme": "seo-local",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "Boulangeries : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-fleuriste-mobile-81b1d9",
+      "theme": "mobile",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fleuristes : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-mobile-12d7ee",
+      "theme": "mobile",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-photographe-image-a274dd",
+      "theme": "image",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-restaurant-conversion-407ddb",
+      "theme": "conversion",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "4 idées pour que les restaurants soient contactés plus facilement",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-demenagement-confiance-e5bf89",
+      "theme": "confiance",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Déménageurs : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-traiteur-mobile-6d115d",
+      "theme": "mobile",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-traiteur-image-8024ba",
+      "theme": "image",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-conversion-33d09f",
+      "theme": "conversion",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-image-9aedc9",
+      "theme": "image",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fleuristes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-nettoyage-conversion-6f44fb",
+      "theme": "conversion",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des entreprises de nettoyage",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-institut-conversion-40ac7a",
+      "theme": "conversion",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "Instituts de beauté : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-photographe-seo-local-d6cd57",
+      "theme": "seo-local",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des photographes",
+      "slides": [
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-serrurier-conversion-dff8dd",
+      "theme": "conversion",
+      "sector": "serrurier",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des serruriers",
+      "slides": [
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-fleuriste-conversion-8763a0",
+      "theme": "conversion",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des fleuristes",
+      "slides": [
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-traiteur-seo-local-980d11",
+      "theme": "seo-local",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ],
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-coach-mobile-2a4cdd",
+      "theme": "mobile",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "Coachs sportifs : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-nettoyage-image-80aca9",
+      "theme": "image",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des entreprises de nettoyage",
+      "slides": [
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-restaurant-mobile-6912e7",
+      "theme": "mobile",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des restaurants",
+      "slides": [
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coiffure-conversion-6f44fb",
+      "theme": "conversion",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "3 idées pour que les salons de coiffure soient contactés plus facilement",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-conversion-51b2b3",
+      "theme": "conversion",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "3 idées pour que les coachs sportifs soient contactés plus facilement",
+      "slides": [
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-contenu-c3ce1e",
+      "theme": "contenu",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-institut-mobile-8ba6ca",
+      "theme": "mobile",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "3 idées pour que les instituts de beauté soient contactés plus facilement",
+      "slides": [
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-paysagiste-conversion-e028c3",
+      "theme": "conversion",
+      "sector": "paysagiste",
+      "format": "carousel",
+      "title": "Paysagistes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-demenagement-contenu-6348c3",
+      "theme": "contenu",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "3 idées pour que les déménageurs soient contactés plus facilement",
+      "slides": [
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-traiteur-contenu-3c2de2",
+      "theme": "contenu",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-boulangerie-contenu-4dc982",
+      "theme": "contenu",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "4 idées pour que les boulangeries soient contactés plus facilement",
+      "slides": [
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-traiteur-contenu-45f6c6",
+      "theme": "contenu",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-institut-mobile-a42408",
+      "theme": "mobile",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des instituts de beauté",
+      "slides": [
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-image-4496e0",
+      "theme": "image",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fleuristes : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-demenagement-contenu-ce07f5",
+      "theme": "contenu",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Déménageurs : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-conversion-3bf143",
+      "theme": "conversion",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des coachs sportifs",
+      "slides": [
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-seo-local-89c59d",
+      "theme": "seo-local",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "3 idées pour que les auto-écoles soient contactés plus facilement",
+      "slides": [
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-15",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-traiteur-mobile-e2a318",
+      "theme": "mobile",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Traiteurs : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-coiffure-seo-local-f40cf6",
+      "theme": "seo-local",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Salons de coiffure : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ],
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-peintre-seo-local-45b241",
+      "theme": "seo-local",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des peintres en bâtiment",
+      "slides": [
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-confiance-e4c28c",
+      "theme": "confiance",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "4 idées pour que les boulangeries soient contactés plus facilement",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)",
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-contenu-2bc4ce",
+      "theme": "contenu",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des auto-écoles",
+      "slides": [
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-demenagement-mobile-a42408",
+      "theme": "mobile",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Déménageurs : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-seo-local-c96056",
+      "theme": "seo-local",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "4 idées pour que les coachs sportifs soient contactés plus facilement",
+      "slides": [
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-auto-ecole-seo-local-cc71d2",
+      "theme": "seo-local",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Auto-écoles : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-institut-image-c3eeb3",
+      "theme": "image",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "3 idées pour que les instituts de beauté soient contactés plus facilement",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-16",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-institut-contenu-e2fb50",
+      "theme": "contenu",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des instituts de beauté",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-image-6ce0b3",
+      "theme": "image",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "3 idées pour que les photographes soient contactés plus facilement",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-demenagement-mobile-08066d",
+      "theme": "mobile",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "3 idées pour que les déménageurs soient contactés plus facilement",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-auto-ecole-mobile-33a401",
+      "theme": "mobile",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Auto-écoles : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-conversion-0be320",
+      "theme": "conversion",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fleuristes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-institut-contenu-2d929a",
+      "theme": "contenu",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "Instituts de beauté : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-nettoyage-image-996682",
+      "theme": "image",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des entreprises de nettoyage",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-17",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-mobile-2da7dd",
+      "theme": "mobile",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-confiance-94670a",
+      "theme": "confiance",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-demenagement-contenu-1b6cd4",
+      "theme": "contenu",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des déménageurs",
+      "slides": [
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-nettoyage-image-f0bda8",
+      "theme": "image",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "4 idées pour que les entreprises de nettoyage soient contactés plus facilement",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coiffure-contenu-82f909",
+      "theme": "contenu",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Salons de coiffure : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-restaurant-conversion-f070ad",
+      "theme": "conversion",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Restaurants : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-nettoyage-conversion-231213",
+      "theme": "conversion",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Entreprises de nettoyage : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-serrurier-image-0d5c72",
+      "theme": "image",
+      "sector": "serrurier",
+      "format": "carousel",
+      "title": "Serruriers : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-seo-local-908618",
+      "theme": "seo-local",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "4 idées pour que les auto-écoles soient contactés plus facilement",
+      "slides": [
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-nettoyage-confiance-e836b3",
+      "theme": "confiance",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Entreprises de nettoyage : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-18",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-mobile-5a6642",
+      "theme": "mobile",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "3 idées pour que les fleuristes soient contactés plus facilement",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-restaurant-contenu-60dcdb",
+      "theme": "contenu",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des restaurants",
+      "slides": [
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-institut-mobile-2da7dd",
+      "theme": "mobile",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "4 idées pour que les instituts de beauté soient contactés plus facilement",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-conversion-7fa3e8",
+      "theme": "conversion",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "Boulangeries : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-photographe-seo-local-7251de",
+      "theme": "seo-local",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "Photographes : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-seo-local-89c59d",
+      "theme": "seo-local",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des coachs sportifs",
+      "slides": [
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-traiteur-contenu-a0ba85",
+      "theme": "contenu",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "3 idées pour que les traiteurs soient contactés plus facilement",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-restaurant-confiance-e5bf89",
+      "theme": "confiance",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Restaurants : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-peintre-image-c180ee",
+      "theme": "image",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "Peintres en bâtiment : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-confiance-229ad7",
+      "theme": "confiance",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "Boulangeries : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-contenu-fe8a04",
+      "theme": "contenu",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des fleuristes",
+      "slides": [
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-institut-conversion-971234",
+      "theme": "conversion",
+      "sector": "institut",
+      "format": "carousel",
+      "title": "4 idées pour que les instituts de beauté soient contactés plus facilement",
+      "slides": [
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-paysagiste-confiance-677c93",
+      "theme": "confiance",
+      "sector": "paysagiste",
+      "format": "carousel",
+      "title": "Paysagistes : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)",
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-photographe-contenu-e53d17",
+      "theme": "contenu",
+      "sector": "photographe",
+      "format": "carousel",
+      "title": "3 idées pour que les photographes soient contactés plus facilement",
+      "slides": [
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-19",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-demenagement-image-beae66",
+      "theme": "image",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Déménageurs : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-image-f5865e",
+      "theme": "image",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fleuristes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-image-197aa1",
+      "theme": "image",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des fleuristes",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-paysagiste-contenu-d8c08b",
+      "theme": "contenu",
+      "sector": "paysagiste",
+      "format": "carousel",
+      "title": "Paysagistes : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-demenagement-confiance-1c0463",
+      "theme": "confiance",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des déménageurs",
+      "slides": [
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-seo-local-2c5c49",
+      "theme": "seo-local",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des boulangeries",
+      "slides": [
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-traiteur-mobile-771fc2",
+      "theme": "mobile",
+      "sector": "traiteur",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des traiteurs",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coiffure-confiance-e537c9",
+      "theme": "confiance",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Salons de coiffure : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-serrurier-confiance-c5ab9f",
+      "theme": "confiance",
+      "sector": "serrurier",
+      "format": "carousel",
+      "title": "4 idées pour que les serruriers soient contactés plus facilement",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-coiffure-seo-local-6b968d",
+      "theme": "seo-local",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "3 idées pour que les salons de coiffure soient contactés plus facilement",
+      "slides": [
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-auto-ecole-confiance-72846a",
+      "theme": "confiance",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Auto-écoles : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-coiffure-seo-local-c1f60c",
+      "theme": "seo-local",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "4 idées pour que les salons de coiffure soient contactés plus facilement",
+      "slides": [
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-peintre-conversion-44b7b1",
+      "theme": "conversion",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "4 idées pour que les peintres en bâtiment soient contactés plus facilement",
+      "slides": [
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-paysagiste-image-9a17e1",
+      "theme": "image",
+      "sector": "paysagiste",
+      "format": "carousel",
+      "title": "4 idées pour que les paysagistes soient contactés plus facilement",
+      "slides": [
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-fleuriste-seo-local-73164e",
+      "theme": "seo-local",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "3 idées pour que les fleuristes soient contactés plus facilement",
+      "slides": [
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-conversion-b1e694",
+      "theme": "conversion",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "Coachs sportifs : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-20",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-peintre-image-5a4d9e",
+      "theme": "image",
+      "sector": "peintre",
+      "format": "carousel",
+      "title": "Peintres en bâtiment : 3 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coach-contenu-1c203c",
+      "theme": "contenu",
+      "sector": "coach",
+      "format": "carousel",
+      "title": "Coachs sportifs : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-restaurant-mobile-18acb5",
+      "theme": "mobile",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Restaurants : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-seo-local-a746f7",
+      "theme": "seo-local",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Auto-écoles : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des photos bien nommées",
+          "Un nom de fichier qui décrit la photo plutôt qu'une suite de chiffres."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-conversion-fc49eb",
+      "theme": "conversion",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "4 idées pour que les boulangeries soient contactés plus facilement",
+      "slides": [
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-mobile-0d2a21",
+      "theme": "mobile",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des auto-écoles",
+      "slides": [
+        [
+          "Un texte lisible",
+          "Des lignes courtes et une taille confortable."
+        ],
+        [
+          "Un menu simple",
+          "Quatre ou cinq entrées, pas plus."
+        ],
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Des images légères",
+          "Une page qui s'affiche vite sur un réseau mobile moyen."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-boulangerie-image-96c6ed",
+      "theme": "image",
+      "sector": "boulangerie",
+      "format": "carousel",
+      "title": "3 idées pour que les boulangeries soient contactés plus facilement",
+      "slides": [
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-fleuriste-conversion-1d7bd6",
+      "theme": "conversion",
+      "sector": "fleuriste",
+      "format": "carousel",
+      "title": "Fleuristes : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-conversion-407ddb",
+      "theme": "conversion",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Auto-écoles : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coiffure-seo-local-42712b",
+      "theme": "seo-local",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "4 idées pour que les salons de coiffure soient contactés plus facilement",
+      "slides": [
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ],
+        [
+          "Soignez votre fiche d'établissement",
+          "Mêmes horaires, même adresse, même numéro que sur votre site."
+        ],
+        [
+          "Des titres clairs",
+          "Le métier et la ville dans le titre de la page d'accueil."
+        ],
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-coiffure-conversion-85a3dc",
+      "theme": "conversion",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Salons de coiffure : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-nettoyage-confiance-226923",
+      "theme": "confiance",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Entreprises de nettoyage : ce que vos clients regardent en premier sur votre site",
+      "slides": [
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-nettoyage-image-f5865e",
+      "theme": "image",
+      "sector": "nettoyage",
+      "format": "carousel",
+      "title": "Entreprises de nettoyage : 4 conseils pour un site qui attire des clients",
+      "slides": [
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ],
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Une mise en page aérée",
+          "L'espace vide met vos réalisations en valeur."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-auto-ecole-confiance-e5bf89",
+      "theme": "confiance",
+      "sector": "auto-ecole",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des auto-écoles",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-demenagement-image-11ce79",
+      "theme": "image",
+      "sector": "demenagement",
+      "format": "carousel",
+      "title": "3 idées pour que les déménageurs soient contactés plus facilement",
+      "slides": [
+        [
+          "Un logo net",
+          "Lisible en petit comme en grand."
+        ],
+        [
+          "Des informations à jour",
+          "Une info périmée fait douter de toute l'entreprise."
+        ],
+        [
+          "Des couleurs cohérentes",
+          "Les mêmes sur le site, les véhicules et les cartes."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    },
+    {
+      "key": "gen-restaurant-conversion-a62ac9",
+      "theme": "conversion",
+      "sector": "restaurant",
+      "format": "carousel",
+      "title": "Fin d'année : 3 réglages simples pour le site des restaurants",
+      "slides": [
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "trop proche d'un sujet existant"
+      ]
+    }
+  ]
+}
