@@ -375,6 +375,8 @@ def test_launch_schedules_nine_posts_in_grid_order(tmp_path, monkeypatch):
     calls = []
 
     class Api:
+        def list_scheduled(self):
+            return []
         def publish(self, fmt, cap, imgs, vid=None, due_in=2):
             calls.append(due_in); return {"id": f"B{len(calls)}", "type": "carousel"}
         def post_status(self, pid):
@@ -388,3 +390,42 @@ def test_launch_schedules_nine_posts_in_grid_order(tmp_path, monkeypatch):
     launch.refresh(Api(), st, log=lambda *a: None)
     assert launch.posts_done(st) and len(st["published"]) == 9
     assert launch.in_progress(st)            # les Stories restent à publier
+
+
+def test_launch_resumes_without_duplicate(tmp_path, monkeypatch):
+    """Un post déjà programmé dans Buffer (lancement interrompu) est repris, jamais reprogrammé."""
+    import json as _j
+    from datetime import datetime, timezone
+    from engine.kit import launch, content
+    kit = tmp_path / "launch"; kit.mkdir()
+    man = {"posts": [{"id": i, "titre": i, "format": "carousel", "caption": f"Légende {i} " + "x" * 80, "images": ["docs/a.jpg"]}
+                     for i in content.PUBLISH_ORDER], "stories": []}
+    (kit / "manifest.json").write_text(_j.dumps(man))
+    monkeypatch.setattr(launch, "KIT", kit)
+    created = []
+
+    class Api:
+        def list_scheduled(self):
+            return [{"id": "OLD", "text": man["posts"][0]["caption"], "dueAt": "2026-12-15T06:30:00Z"}]
+        def publish(self, fmt, cap, imgs, vid=None, due_in=2):
+            created.append(cap); return {"id": f"N{len(created)}", "type": "post"}
+    st = {}
+    launch.schedule_posts(Api(), st, lambda r: r, now=datetime(2026, 12, 15, 0, 30, tzinfo=timezone.utc), log=lambda *a: None)
+    assert st["launch"]["done"][content.PUBLISH_ORDER[0]]["buffer_id"] == "OLD"
+    assert len(created) == 8 and man["posts"][0]["caption"] not in created
+
+
+def test_buffer_upload_retries_after_rate_limit(monkeypatch):
+    from engine.publishers import buffer as bf
+    calls = []
+
+    class H:
+        dry_run = False; log = []
+        def request(self, *a, **k):
+            calls.append(1)
+            if len(calls) == 1:
+                raise RuntimeError("POST https://uploads.buffer.com/uploads/url → 429 : limit of 30 uploads per minute. Uploads continue in 1 seconds.")
+            return {"id": "A1", "status": "ready"}
+    monkeypatch.setattr(bf.time, "sleep", lambda s: None)
+    b = bf.Buffer(H(), "k", "ORG", "CH", {})
+    assert b.upload("https://x/a.jpg", "a.jpg") == "A1" and len(calls) == 2
