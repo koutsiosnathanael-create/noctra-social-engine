@@ -81,7 +81,7 @@ jobs:
       - name: Enregistrer l'état
         if: always()
         run: |
-          git add -A data reports docs/dashboard
+          mkdir -p reports && touch reports/README.md && git add -A data reports docs
           git commit -m "État du $(date +%F)" || echo "rien à enregistrer"
           git pull --rebase && git push
 
@@ -100,7 +100,7 @@ jobs:
         run: |
           git config user.name "noctra-social-engine"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data reports docs/dashboard
+          mkdir -p reports && touch reports/README.md && git add -A data reports docs
           git commit -m "Statistiques du $(date +%F)" || echo "rien à enregistrer"
           git push
 
