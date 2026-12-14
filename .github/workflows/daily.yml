@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "publish · publish-now · publish-reel · test-story · report · veille · doctor · verify · brand · stop"
+        description: "publish · publish-now · publish-reel · test-story · launch-posts · launch-stories · report · veille · doctor · verify · brand · stop"
         default: publish
 
 permissions:
@@ -45,9 +45,9 @@ jobs:
   publish:
     if: >-
       (contains(fromJSON('["10 7 * * *","20 11 * * *","40 17 * * *"]'), github.event.schedule) && vars.AUTO_SCHEDULE == 'true') ||
-      (github.event_name == 'workflow_dispatch' && contains(fromJSON('["publish","publish-now","publish-reel","test-story"]'), inputs.step))
+      (github.event_name == 'workflow_dispatch' && contains(fromJSON('["publish","publish-now","publish-reel","test-story","launch-posts","launch-stories"]'), inputs.step))
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -62,11 +62,13 @@ jobs:
       - name: Diagnostic
         run: python -m engine.main doctor || [ "$DRY_RUN" = "true" ]
       - name: Fabriquer le contenu du jour (Reel / carrousel + story) + contrôle qualité
+        if: ${{ !startsWith(inputs.step, 'launch') }}
         env:
           FORCE_FORMAT: ${{ inputs.step == 'publish-reel' && 'reel' || '' }}
           STORY_ONLY: ${{ inputs.step == 'test-story' }}
         run: python -m engine.main prepare
       - name: Enregistrer les médias
+        if: ${{ !startsWith(inputs.step, 'launch') }}
         run: |
           python -m engine.main cleanup
           git config user.name "noctra-social-engine"
@@ -79,7 +81,13 @@ jobs:
         with: { path: docs }
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Publier le kit de lancement validé (posts puis stories)
+        if: ${{ startsWith(inputs.step, 'launch') }}
+        env:
+          MEDIA_BASE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: python -m engine.main launch ${{ inputs.step == 'launch-stories' && 'stories' || 'posts' }}
       - name: Publier sur Instagram (bon créneau, sans arrêt d'urgence)
+        if: ${{ !startsWith(inputs.step, 'launch') }}
         env:
           MEDIA_BASE_URL: ${{ steps.deployment.outputs.page_url }}
           PUBLISH_NOW: ${{ inputs.step == 'publish-now' || inputs.step == 'publish-reel' || inputs.step == 'test-story' }}
