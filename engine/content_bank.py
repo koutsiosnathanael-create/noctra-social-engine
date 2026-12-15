@@ -19,7 +19,7 @@ EDITORIAL = [
         "points": [
             ("Le copyright affiche une année ancienne", "Un détail, mais c'est souvent la première chose qu'un client remarque en bas de page."),
             ("Le site est difficile à lire sur téléphone", "Texte minuscule, zoom obligatoire : le visiteur repart vite."),
-            ("Aucun formulaire de devis", "Si demander un prix prend plus de 30 secondes, beaucoup abandonnent."),
+            ("Aucun formulaire de devis", "Si demander un devis prend plus de 30 secondes, beaucoup abandonnent."),
             ("Les photos ne montrent pas votre travail", "Vos chantiers et votre équipe rassurent mieux que n'importe quelle image d'illustration."),
             ("Vous n'osez plus donner l'adresse", "Si vous hésitez à partager votre site, c'est qu'il ne vous ressemble plus."),
         ],
@@ -70,14 +70,14 @@ EDITORIAL = [
         ],
     },
     {
-        "id": "ed-tarifs",
+        "id": "ed-maquette-avant",
         "theme": "offre",
-        "title": "Des tarifs clairs, affichés, sans surprise",
+        "title": "Voyez votre futur site avant de vous engager",
         "points": [
-            ("Essentiel — 490 € HT", "Site vitrine de 1 à 3 pages, formulaire de contact, bases du référencement."),
-            ("Business — 790 € HT", "Jusqu'à 5 pages, design personnalisé et animations."),
-            ("Premium — 1 290 € HT", "Design sur mesure, direction artistique, référencement renforcé."),
-            ("Et avant tout : la maquette", "Vous voyez votre site avant de choisir quoi que ce soit."),
+            ("Une maquette sur mesure", "Conçue pour votre activité, à vos couleurs, avec vos contenus."),
+            ("Gratuite et sans engagement", "Vous la découvrez, puis vous décidez librement."),
+            ("Un vrai premier aperçu", "Pages, typographies, images : tout ce que vos clients verront."),
+            ("Pour la demander", "Lien en bio ou message privé : agencenoctra.com"),
         ],
     },
     {
@@ -175,7 +175,7 @@ EDITORIAL = [
         "title": "Instituts et barbiers : un site à votre nom, en plus de la réservation",
         "points": [
             ("Votre univers", "Une ambiance, des photos, votre style."),
-            ("Vos prestations et vos prix", "Clairement présentés."),
+            ("Vos prestations", "Clairement présentées, avec ce qui est inclus."),
             ("Votre lien de réservation", "Le site complète votre plateforme, il ne la remplace pas."),
             ("Votre visibilité", "Un site à votre nom vous appartient, quoi qu'il arrive."),
         ],
@@ -314,14 +314,14 @@ EDITORIAL = [
         ],
     },
     {
-        "id": "ed-formules",
+        "id": "ed-sur-mesure",
         "theme": "offre",
-        "title": "Trois formules claires, sans surprise",
+        "title": "Un site pensé pour votre métier, pas un modèle",
         "points": [
-            ("Essentiel", "Un site vitrine soigné pour être présent en ligne : 490 € HT."),
-            ("Business", "Plus de pages et de quoi convaincre : 790 € HT."),
-            ("Premium", "Pour une image haut de gamme et complète : 1 290 € HT."),
-            ("Et pour commencer", "Une maquette gratuite, pour voir avant de choisir."),
+            ("Une direction artistique", "Couleurs, typographies et images propres à votre marque."),
+            ("Une structure qui convertit", "Chaque page mène vers une seule action : vous contacter."),
+            ("Rapide sur téléphone", "Là où vos clients vous découvrent en premier."),
+            ("Pour commencer", "Une maquette gratuite et sans engagement : agencenoctra.com"),
         ],
     },
     {
@@ -341,7 +341,7 @@ EDITORIAL = [
         "title": "5 questions à poser avant de choisir qui fera votre site",
         "points": [
             ("Puis-je voir le résultat avant de payer ?", "Un aperçu concret évite les mauvaises surprises."),
-            ("Le prix est-il clair ?", "Ce qui est inclus, ce qui ne l'est pas."),
+            ("L'offre est-elle claire ?", "Ce qui est inclus, ce qui ne l'est pas."),
             ("À qui appartient le site ?", "Votre nom de domaine et vos contenus doivent rester à vous."),
             ("Qui s'occupe des mises à jour ?", "Vous, l'agence, ou les deux."),
             ("Quels délais ?", "Une date de mise en ligne réaliste et annoncée."),
@@ -408,7 +408,7 @@ ANGLES = [
         "body": "Un formulaire court — nom, contact, type de projet, commune, photo facultative — permet à {client} de vous écrire en moins d'une minute.",
         "tip": "Moins de champs, plus de demandes : gardez l'essentiel.",
         "variants": [
-            ('Quand {client} prend le temps de demander un prix, il est déjà à moitié convaincu. Un formulaire qui bloque ou qui pose trop de questions casse cet élan.', 'Envoyez une confirmation automatique qui annonce quand vous répondrez.'),
+            ('Quand {client} prend le temps de demander un devis, il est déjà à moitié convaincu. Un formulaire qui bloque ou qui pose trop de questions casse cet élan.', 'Envoyez une confirmation automatique qui annonce quand vous répondrez.'),
             ('Une demande de devis claire vous fait aussi gagner du temps : vous recevez les bonnes informations dès le départ et vous rappelez {client} avec une réponse précise.', 'Proposez de joindre une photo : vous estimerez le travail plus vite.'),
         ],
     },
@@ -441,7 +441,7 @@ ANGLES = [
         "body": "Horaires, services, photos récentes : quand {client} visite votre site, chaque détail à jour lui confirme qu'il peut compter sur vous.",
         "tip": "Bloquez 15 minutes par trimestre pour relire votre site.",
         "variants": [
-            ("Une promotion terminée depuis des mois ou un service que vous ne proposez plus sèment le doute. {Client} se demande si l'entreprise est toujours là.", 'Notez dans votre agenda une relecture de votre site à chaque changement de saison.'),
+            ("Une offre terminée depuis des mois ou un service que vous ne proposez plus sèment le doute. {Client} se demande si l'entreprise est toujours là.", 'Notez dans votre agenda une relecture de votre site à chaque changement de saison.'),
             ("Un site vivant rassure : une réalisation récente, une actualité, une nouvelle photo d'équipe. Ce sont de petits signaux qui comptent pour {client}.", 'Publiez une nouvelle réalisation chaque mois, même courte.'),
         ],
     },

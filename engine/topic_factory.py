@@ -124,7 +124,10 @@ def quality_check(t: dict, existing_texts: list[str]) -> list[str]:
     text = " ".join([t["title"], t.get("body", ""), t.get("tip", "")] + [f"{a} {b}" for a, b in t.get("slides", [])])
     if BANNED.search(text):
         problems.append("mot interdit (IA, promesse, faux chiffre ou faux témoignage)")
-    digits = re.findall(r"\d+", re.sub(r"\b(?:490|790|1\s?290|29|59|129)\b", "", text))
+    from engine.guard import check_all
+    if check_all(t):
+        problems.append("prix, devise ou promotion détecté(e) — interdit sur Instagram")
+    digits = re.findall(r"\d+", text)
     if any(int(d) > 10 for d in digits):
         problems.append("chiffre non vérifiable")
     if not (12 <= len(t["title"]) <= 95):
