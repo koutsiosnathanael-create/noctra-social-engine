@@ -402,6 +402,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T12:26:07+00:00",
+      "cmd": "publish",
+      "calls": 10,
+      "published": 0
     }
   ],
   "doctor": {
@@ -501,7 +507,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 217
+    "requests": 227
   },
   "launch": {
     "done": {
@@ -604,17 +610,19 @@
       },
       "v5-trois-secondes": {
         "buffer_id": "6b212bf1c4522cd6ff04e222",
-        "status": "scheduled",
+        "status": "sending",
         "due": "2026-12-15T13:25+01:00",
-        "type": "reel"
+        "type": "reel",
+        "link": null
       },
       "v5-diagnostic": {
         "buffer_id": "6b212bf9189bd94cb90f371e",
         "status": "scheduled",
         "due": "2026-12-15T16:30+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       }
     }
   },
-  "_checksum": "4550092f06dc42db807e1cfb182a9b60eff12a1841d6c25c523db7154dee146c"
+  "_checksum": "a88a57b5e32770481796d923d5ae970e361e38a27e678c974b60c7a3b42aec4e"
 }
