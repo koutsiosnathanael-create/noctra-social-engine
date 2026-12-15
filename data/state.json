@@ -325,6 +325,24 @@
       "cmd": "launch",
       "calls": 42,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T11:52:27+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T11:52:27+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T11:52:28+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -383,7 +401,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "148 requêtes utilisées (plafond moteur 2 400)"
+        "190 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -518,5 +536,5 @@
       }
     }
   },
-  "_checksum": "86c6599051cd360e8d966cbf280a169c0a53cfd985900853a15a102e16c7a9a7"
+  "_checksum": "f7972b8b2c5304b215be0c13363df1cb31bd8c70f8aa9316b3eaa3488ecca5a6"
 }

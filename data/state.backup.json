@@ -319,6 +319,24 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T11:39:02+00:00",
+      "cmd": "launch",
+      "calls": 42,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T11:52:27+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T11:52:27+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -377,7 +395,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "148 requêtes utilisées (plafond moteur 2 400)"
+        "190 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -418,7 +436,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 148
+    "requests": 190
   },
   "launch": {
     "done": {
@@ -456,16 +474,61 @@
       "p3-services": {},
       "p2-maquette": {},
       "p1-presentation": {},
-      "v5-orvane-reel": {},
-      "v5-international": {},
-      "v5-orvane-cas": {},
-      "v5-alba-reel": {},
-      "v5-manifeste-signatures": {},
-      "v5-alba-cas": {},
-      "v5-maquette": {},
-      "v5-methode": {},
-      "v5-manifeste": {}
+      "v5-orvane-reel": {
+        "buffer_id": "6b212695f7584df732e955f4",
+        "status": "scheduled",
+        "due": "2026-12-15T11:47+00:00",
+        "type": "reel"
+      },
+      "v5-international": {
+        "buffer_id": "6b212699189bd94cb90d3dec",
+        "status": "scheduled",
+        "due": "2026-12-15T15:00+01:00",
+        "type": "post"
+      },
+      "v5-orvane-cas": {
+        "buffer_id": "6b21269ef070017933bb1eaf",
+        "status": "scheduled",
+        "due": "2026-12-15T18:15+01:00",
+        "type": "post"
+      },
+      "v5-alba-reel": {
+        "buffer_id": "6b21269ff070017933bb1ef4",
+        "status": "scheduled",
+        "due": "2026-12-15T20:45+01:00",
+        "type": "reel"
+      },
+      "v5-manifeste-signatures": {
+        "buffer_id": "6b2126a0f7584df732e959ce",
+        "status": "scheduled",
+        "due": "2026-12-16T12:15+01:00",
+        "type": "post"
+      },
+      "v5-alba-cas": {
+        "buffer_id": "6b2126a5c4522cd6ff02f5d6",
+        "status": "scheduled",
+        "due": "2026-12-16T18:15+01:00",
+        "type": "post"
+      },
+      "v5-maquette": {
+        "buffer_id": "6b2126a6189bd94cb90d44dd",
+        "status": "scheduled",
+        "due": "2026-12-16T20:45+01:00",
+        "type": "post"
+      },
+      "v5-methode": {
+        "buffer_id": "6b2126d3c4522cd6ff030294",
+        "status": "scheduled",
+        "due": "2026-12-17T12:15+01:00",
+        "type": "post"
+      },
+      "v5-manifeste": {
+        "buffer_id": "6b2126d6c4522cd6ff030297",
+        "status": "scheduled",
+        "due": "2026-12-17T18:15+01:00",
+        "type": "reel"
+      }
     }
   },
-  "_checksum": "df08aa45ba45e0b144ffedde4367219d7a0141fe8fb7ce5a91ef352366b993eb"
+  "_checksum": "084697db96287560f30204de0296f1b5220fdc258572f78bb20cc1bae29a38ac"
 }
