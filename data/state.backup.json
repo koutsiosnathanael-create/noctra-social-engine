@@ -23,6 +23,29 @@
       "leads": 0,
       "buffer_status": "sent",
       "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-orvane-reel",
+      "base_key": "launch-v5-orvane-reel",
+      "theme": "lancement",
+      "sector": null,
+      "format": "reel",
+      "title": "v5-orvane-reel",
+      "text": "Site internet pour entreprise de rénovation : montrez vos chantiers comme dans un magazine d'architecture. 🧱\n\nRéalisations mises en scène, avant/après qui convainc en un coup d'œil, demande de devis e",
+      "fingerprint": "launch-v5-orvane-reel",
+      "images": [
+        "docs/v5/posts/v5-orvane-reel-couverture.jpg"
+      ],
+      "video": "docs/v5/posts/v5-orvane-reel.mp4",
+      "date": "2026-12-15",
+      "slot": "12:48",
+      "platform": "instagram",
+      "id": "6b212695f7584df732e955f4",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/"
     }
   ],
   "simulations": [
@@ -343,6 +366,18 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T11:52:42+00:00",
+      "cmd": "publish",
+      "calls": 9,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T12:00:20+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -381,7 +416,7 @@
       [
         "OK",
         "État (state.json)",
-        "1 publications, somme de contrôle présente"
+        "2 publications, somme de contrôle présente"
       ],
       [
         "OK",
@@ -401,7 +436,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "190 requêtes utilisées (plafond moteur 2 400)"
+        "199 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -442,7 +477,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 190
+    "requests": 199
   },
   "launch": {
     "done": {
@@ -482,59 +517,68 @@
       "p1-presentation": {},
       "v5-orvane-reel": {
         "buffer_id": "6b212695f7584df732e955f4",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-15T11:47+00:00",
-        "type": "reel"
+        "type": "reel",
+        "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/"
       },
       "v5-international": {
         "buffer_id": "6b212699189bd94cb90d3dec",
         "status": "scheduled",
         "due": "2026-12-15T15:00+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       },
       "v5-orvane-cas": {
         "buffer_id": "6b21269ef070017933bb1eaf",
         "status": "scheduled",
         "due": "2026-12-15T18:15+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       },
       "v5-alba-reel": {
         "buffer_id": "6b21269ff070017933bb1ef4",
         "status": "scheduled",
         "due": "2026-12-15T20:45+01:00",
-        "type": "reel"
+        "type": "reel",
+        "link": null
       },
       "v5-manifeste-signatures": {
         "buffer_id": "6b2126a0f7584df732e959ce",
         "status": "scheduled",
         "due": "2026-12-16T12:15+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       },
       "v5-alba-cas": {
         "buffer_id": "6b2126a5c4522cd6ff02f5d6",
         "status": "scheduled",
         "due": "2026-12-16T18:15+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       },
       "v5-maquette": {
         "buffer_id": "6b2126a6189bd94cb90d44dd",
         "status": "scheduled",
         "due": "2026-12-16T20:45+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       },
       "v5-methode": {
         "buffer_id": "6b2126d3c4522cd6ff030294",
         "status": "scheduled",
         "due": "2026-12-17T12:15+01:00",
-        "type": "post"
+        "type": "post",
+        "link": null
       },
       "v5-manifeste": {
         "buffer_id": "6b2126d6c4522cd6ff030297",
         "status": "scheduled",
         "due": "2026-12-17T18:15+01:00",
-        "type": "reel"
+        "type": "reel",
+        "link": null
       }
     }
   },
-  "_checksum": "f7972b8b2c5304b215be0c13363df1cb31bd8c70f8aa9316b3eaa3488ecca5a6"
+  "_checksum": "9fda5557f6f4f801620f4442e3f4e956d9f27c27292d2e9b3fb7496cf8a4e3bb"
 }

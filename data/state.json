@@ -372,6 +372,18 @@
       "cmd": "publish",
       "calls": 9,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T12:00:20+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T12:00:57+00:00",
+      "cmd": "launch",
+      "calls": 18,
+      "published": 0
     }
   ],
   "doctor": {
@@ -410,7 +422,7 @@
       [
         "OK",
         "État (state.json)",
-        "1 publications, somme de contrôle présente"
+        "2 publications, somme de contrôle présente"
       ],
       [
         "OK",
@@ -430,7 +442,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "190 requêtes utilisées (plafond moteur 2 400)"
+        "199 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -471,7 +483,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 199
+    "requests": 217
   },
   "launch": {
     "done": {
@@ -571,8 +583,20 @@
         "due": "2026-12-17T18:15+01:00",
         "type": "reel",
         "link": null
+      },
+      "v5-trois-secondes": {
+        "buffer_id": "6b212bf1c4522cd6ff04e222",
+        "status": "scheduled",
+        "due": "2026-12-15T13:25+01:00",
+        "type": "reel"
+      },
+      "v5-diagnostic": {
+        "buffer_id": "6b212bf9189bd94cb90f371e",
+        "status": "scheduled",
+        "due": "2026-12-15T16:30+01:00",
+        "type": "post"
       }
     }
   },
-  "_checksum": "85637273b0b20291af0676d5567de2f9509e61b4217aa10098df2d16e8b8c748"
+  "_checksum": "5f2443254827055931c3d82f90722eb2c5e69a71f1d5630699633e7b8ab6c8ad"
 }
