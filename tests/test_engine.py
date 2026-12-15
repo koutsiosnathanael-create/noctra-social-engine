@@ -261,13 +261,18 @@ def test_reel_renders_valid_video(tmp_path):
 
 
 # ---------------------------------------------------------------- Buffer (intermédiaire gratuit)
+OK_CAPTION = ("Site internet professionnel pour votre entreprise : clair, rapide, premium.\n\n"
+              "👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n\n"
+              "#CreationSiteWeb #AgenceWeb #PMEBelgique")
+
+
 def test_buffer_dry_run_flows():
     from engine.publishers.buffer import Buffer
     log = []
     b = Buffer(Http(dry_run=True, log=log), "k", "ORG", "CH", {})
-    assert b.publish("reel", "c", [], "https://x.github.io/v.mp4")["type"] == "reel"
-    assert b.publish("carousel", "c", [f"https://x.github.io/{i}.jpg" for i in range(4)])["type"] == "carousel"
-    assert b.publish("single", "c", ["https://x.github.io/1.jpg"])["type"] == "post"
+    assert b.publish("reel", OK_CAPTION, [], "https://x.github.io/v.mp4")["type"] == "reel"
+    assert b.publish("carousel", OK_CAPTION, [f"https://x.github.io/{i}.jpg" for i in range(4)])["type"] == "carousel"
+    assert b.publish("single", OK_CAPTION, ["https://x.github.io/1.jpg"])["type"] == "post"
     assert b.story(image_url="https://x.github.io/s.jpg")["type"] == "story"
     assert all(e["url"].startswith(("https://api.buffer.com", "https://uploads.buffer.com")) for e in log)
 
@@ -281,7 +286,7 @@ def test_buffer_blocks_other_mutations_and_respects_quota():
     full = {"month": datetime.now(timezone.utc).strftime("%Y-%m"), "requests": 2400, "monthly_cap": 2400}
     b2 = Buffer(Http(dry_run=True, log=[]), "k", "ORG", "CH", full)
     with pytest.raises(BufferError):
-        b2.publish("single", "c", ["https://x.github.io/1.jpg"])
+        b2.publish("single", OK_CAPTION, ["https://x.github.io/1.jpg"])
 
 
 def test_buffer_real_payloads_and_metrics():
@@ -311,7 +316,7 @@ def test_buffer_real_payloads_and_metrics():
             return {"data": {"p0": {"id": "P1", "status": "sent", "metrics": [
                 {"type": "reactions", "value": 12}, {"type": "saves", "value": 3}, {"type": "shares", "value": 2}]}}}
     b = Buffer(FakeHttp(), "k", None, None, {})
-    r = b.publish("carousel", "légende", ["https://x.github.io/1.jpg", "https://x.github.io/2.jpg"])
+    r = b.publish("carousel", OK_CAPTION, ["https://x.github.io/1.jpg", "https://x.github.io/2.jpg"])
     assert r["id"] == "P1" and b.channel == "C9"
     uploads = [c for c in calls if "uploads" in c[0]]
     assert len(uploads) == 2 and uploads[0][1]["metadata"]["organizationId"] == "O1"
@@ -487,3 +492,114 @@ def test_watchdog_confirms_retries_without_duplicates():
     # une page sans la légende n'est jamais « visible »
     assert watchdog.public_check(lambda l: (200, "<html></html>"), "https://www.instagram.com/p/X/", "abc") == "inconnu"
     assert watchdog.public_check(lambda l: (404, ""), "https://www.instagram.com/p/X/", "abc") == "absent"
+
+
+def test_preflight_rules_and_manifest_conform():
+    """Contrôle automatique : légendes, hashtags, maquette offerte, agencenoctra.com, zéro prix, visuels."""
+    import json
+    from engine import preflight
+    man = json.loads((ROOT / "docs" / "v5" / "manifest.json").read_text(encoding="utf-8"))["posts"]
+    for p in man:                               # toutes les publications programmées sont conformes
+        assert preflight.post_problems(p, man) == [], p["id"]
+    assert preflight.caption_problems(OK_CAPTION) == []
+    assert any("prix" in x for x in preflight.caption_problems(OK_CAPTION + " Site dès 490 €"))
+    assert any("hashtags" in x for x in preflight.caption_problems(OK_CAPTION + " #a #b #c"))
+    assert any("agencenoctra" in x for x in preflight.caption_problems(OK_CAPTION.replace("agencenoctra.com", "")))
+    assert any("maquette" in x for x in preflight.caption_problems(OK_CAPTION.replace("maquette offerte", "démo")))
+    dup = dict(man[1], id="copie")
+    assert any("identique" in x for x in preflight.post_problems(dup, man))
+    bad = dict(man[1], images=["docs/v5/posts/absent.jpg"])
+    assert any("manquant" in x for x in preflight.post_problems(bad))
+
+
+def test_relay_never_loops():
+    """Relais de la garde : jamais plus d'un relais par 4 h, jamais deux gardes en parallèle, plafond 24 h."""
+    from datetime import datetime, timedelta, timezone
+    from engine import relay
+    now = datetime(2026, 12, 15, 20, 0, tzinfo=timezone.utc)
+    iso = lambda dt: dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    me = {"id": 1, "status": "in_progress", "created_at": iso(now - timedelta(minutes=2))}
+    act, wait = relay.handoff_decision([me], 1, now)          # échec rapide : il attend, il ne relance pas
+    assert act == "wait" and wait > 3.9 * 3600
+    me["created_at"] = iso(now - timedelta(hours=5, minutes=20))
+    assert relay.handoff_decision([me], 1, now)[0] == "dispatch"
+    other = {"id": 2, "status": "queued", "created_at": iso(now - timedelta(minutes=1))}
+    assert relay.handoff_decision([me, other], 1, now)[0] == "skip"
+    flood = [{"id": 10 + i, "status": "completed", "created_at": iso(now - timedelta(hours=2))} for i in range(9)]
+    assert relay.handoff_decision([me] + flood, 1, now)[0] == "refuse"
+    assert relay.is_duplicate([me, {"id": 0, "status": "in_progress", "created_at": iso(now - timedelta(hours=6))}], 1)
+    assert not relay.is_duplicate([me, {"id": 3, "status": "completed", "created_at": iso(now - timedelta(hours=9))}], 1)
+    # simulation sur 3 jours d'échecs immédiats en série : au plus 6 relais par jour
+    t, n, runs = now, 0, []
+    while t < now + timedelta(days=3):
+        runs.append({"id": len(runs) + 100, "status": "in_progress", "created_at": iso(t)})
+        act, wait = relay.handoff_decision(runs[-30:], runs[-1]["id"], t + timedelta(seconds=40))
+        runs[-1]["status"] = "completed"
+        t = t + timedelta(seconds=40 + (wait if act == "wait" else 0)) + timedelta(minutes=1)
+        n += 1
+    assert n <= 3 * 6 + 1
+
+
+def test_secretscan_blocks_keys(tmp_path):
+    """Dépôt public : aucune clé ne peut être enregistrée (motifs connus + valeur exacte des secrets)."""
+    import subprocess
+    from engine import secretscan
+    f = tmp_path / "state.json"
+    f.write_text('{"x": "ghp_' + "a" * 36 + '"}')
+    assert secretscan.scan([f], env={})
+    f.write_text('{"note": "clé-buffer-très-secrète-123"}')
+    assert secretscan.scan([f], env={"BUFFER_API_KEY": "clé-buffer-très-secrète-123"}) == {str(f): ["BUFFER_API_KEY"]}
+    f.write_text('{"ok": "rien"}')
+    assert secretscan.scan([f], env={"BUFFER_API_KEY": "clé-buffer-très-secrète-123"}) == {}
+    tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.split()
+    assert secretscan.scan([ROOT / t for t in tracked], env={}) == {}
+
+
+def test_watchdog_never_retries_without_real_status():
+    """Avant toute relance : contrôle qualité + statut réel ; un post non conforme ou déjà parti n'est jamais relancé."""
+    from datetime import datetime, timezone
+    from engine import watchdog
+    from engine.kit import launch
+    man = launch.manifest()["posts"]
+    now = datetime(2026, 12, 15, 14, 0, tzinfo=timezone.utc)
+    past = "2026-12-15T13:00+00:00"
+
+    class Api:
+        def __init__(self, first, second, cancel=True):
+            self.n, self.first, self.second, self.cancel, self.created = 0, first, second, cancel, []
+        def post_status(self, i):
+            self.n += 1
+            return self.first if self.n == 1 else self.second
+        def list_posts(self): return []
+        def list_scheduled(self): return []
+        def cancel_one(self, i): return self.cancel
+        def publish(self, *a, **k): self.created.append(1); return {"id": "N"}
+    quiet = dict(get=lambda l: None, log=lambda *_: None, now=now)
+    # erreur annoncée puis « sent » au second contrôle → aucune relance
+    st = {"launch": {"done": {man[1]["id"]: {"buffer_id": "B", "status": "scheduled", "due": past}}}, "audit_day": "x"}
+    api = Api({"status": "error"}, {"status": "sent", "externalLink": "https://www.instagram.com/p/Z/"})
+    watchdog.run(api, st, lambda u: u, **quiet)
+    assert api.created == [] and st["launch"]["done"][man[1]["id"]]["status"] == "sent"
+    # post bloqué qui part pendant qu'on veut le retirer → aucune relance
+    st = {"launch": {"done": {man[1]["id"]: {"buffer_id": "B", "status": "scheduled", "due": past}}}, "audit_day": "x"}
+    api = Api({"status": "scheduled"}, {"status": "scheduled"}, cancel=False)
+    watchdog.run(api, st, lambda u: u, **quiet)
+    assert api.created == []
+    # page intégrable publique : confirmation effective
+    cap = man[0]["caption"]
+    get = lambda url: (200, f"<div class='Caption'>{cap[:120]}</div>") if url.endswith("/embed/captioned/") else (200, "")
+    assert watchdog.public_check(get, "https://www.instagram.com/reel/X/", cap) == "visible"
+
+
+def test_daily_report_lists_links_and_metrics(tmp_path, monkeypatch):
+    from datetime import date
+    from engine import main as m, report
+    monkeypatch.setattr(report, "ROOT", tmp_path)            # aucun fichier ni commentaire d'issue pendant les tests
+    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+    monkeypatch.delenv("GITHUB_STEP_SUMMARY", raising=False)
+    st = {"watchdog": {"date": "2026-12-15", "confirmed": [{"id": "v5-orvane-reel", "link": "https://www.instagram.com/reel/A/",
+                                                          "how": "permalink"}], "pending": [], "failed": []},
+          "published": [{"key": "launch-v5-orvane-reel", "title": "Orvane", "format": "reel", "date": "2026-12-15",
+                         "metrics": {"views": 321, "likes": 12}}], "alerts": []}
+    md = report.daily(m.load_cfg(), st, date(2026, 12, 15))
+    assert "https://www.instagram.com/reel/A/" in md and "vues 321" in md and "1** confirmée" in md
