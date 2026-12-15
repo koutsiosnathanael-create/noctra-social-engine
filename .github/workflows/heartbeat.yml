@@ -1,0 +1,17 @@
+name: Sonde de planification
+
+# Sert uniquement à vérifier que GitHub déclenche bien les tâches planifiées sur ce dépôt.
+# Ne publie rien, ne touche à rien : elle écrit juste l'heure dans le journal.
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "Déclenchement ${{ github.event_name }} reçu à $(date -u +%FT%TZ)"
