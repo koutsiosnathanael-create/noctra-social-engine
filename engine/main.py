@@ -382,6 +382,28 @@ def cmd_verify(cfg, st, log: list):
         print(f"  {p['date']} {p.get('format')} « {p.get('title')} » → Buffer : {s.get('status')}  {s.get('externalLink') or ''}")
 
 
+def cmd_watch(cfg, st, log: list):
+    """Garde de publication permanente (règle du 15/12/2026) : confirme chaque publication sur Instagram,
+    corrige et relance sans doublon en cas d'échec."""
+    from . import watchdog
+    env = os.environ
+    if cfg["publishing"]["dry_run"] or not env.get("BUFFER_API_KEY"):
+        print("Garde de publication : simulation ou Buffer non connecté, rien à vérifier.")
+        return
+    if pause.is_paused():
+        print("⏸️  Arrêt d'urgence actif : aucune relance.")
+        watchdog.summary(st)
+        return
+    api = Buffer(Http(dry_run=False, log=log), env["BUFFER_API_KEY"], env.get("BUFFER_ORG_ID"),
+                 env.get("BUFFER_CHANNEL_ID"), st.setdefault("buffer_budget", {}))
+
+    def url(rel):
+        u = _public_url(rel)
+        api.h.wait_until_public(u)
+        return u
+    watchdog.run(api, st, url)
+
+
 def cmd_launch(cfg, st, log: list, part: str):
     """Publie le kit de lancement validé (docs/launch) : « posts » puis « stories »."""
     from .kit import launch
@@ -447,6 +469,8 @@ def main(argv):
             cmd_stop(cfg, st, log, reason="commande stop")
         if cmd == "verify":
             cmd_verify(cfg, st, log)
+        if cmd == "watch":
+            cmd_watch(cfg, st, log)
         if cmd == "launch":
             cmd_launch(cfg, st, log, argv[2] if len(argv) > 2 else "posts")
     finally:
