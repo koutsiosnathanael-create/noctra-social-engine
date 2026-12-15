@@ -401,7 +401,25 @@ def cmd_watch(cfg, st, log: list):
         u = _public_url(rel)
         api.h.wait_until_public(u)
         return u
-    watchdog.run(api, st, url)
+    day = today().isoformat()
+    if (st.get("health") or {}).get("day") != day:     # contrôle quotidien de l'accès réel à Buffer (lecture seule)
+        try:
+            n = len(api.list_posts())
+            st["health"] = {"day": day, "buffer": f"ok ({n} publications lues)"}
+        except Exception as e:  # noqa: BLE001
+            st["health"] = {"day": day, "buffer": f"erreur : {str(e)[:160]}"}
+            st.setdefault("alerts", []).append({"date": day, "msg": f"Lecture complète de la file Buffer impossible : {str(e)[:160]}"})
+        print("Santé Buffer :", st["health"]["buffer"])
+    safe = os.environ.get("TESTS_OUTCOME") == "failure"
+    if safe:
+        st.setdefault("alerts", []).append({"date": today().isoformat(),
+                                            "msg": "Tests automatiques en échec : garde en mode prudent (contrôle sans relance)."})
+    watchdog.run(api, st, url, allow_retry=not safe)
+    local = datetime.now(ZoneInfo("Europe/Brussels"))
+    if (local.hour, local.minute) >= (21, 30) and st.get("report_day") != local.date().isoformat():
+        cmd_analytics(cfg, st, log)            # statistiques Buffer des 30 derniers jours
+        report.daily(cfg, st, local.date())    # fichier reports/AAAA-MM-JJ.md + commentaire d'issue (e-mail GitHub)
+        st["report_day"] = local.date().isoformat()
 
 
 def cmd_launch(cfg, st, log: list, part: str):

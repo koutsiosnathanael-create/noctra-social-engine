@@ -31,12 +31,9 @@ def _norm(s: str) -> str:
     return re.sub(r"\W+", " ", html.unescape(s or "")).strip().lower()
 
 
-def public_check(get, link: str, caption: str) -> str:
-    """« visible » (légende trouvée sur la page publique), « absent » (404) ou « inconnu » (page non lisible)."""
-    if not link or not link.startswith("https://www.instagram.com/"):
-        return "inconnu"
+def _page_check(get, url: str, caption: str) -> str:
     try:
-        r = get(link)
+        r = get(url)
     except Exception:  # noqa: BLE001
         return "inconnu"
     if r is None:
@@ -44,10 +41,27 @@ def public_check(get, link: str, caption: str) -> str:
     code, body = r
     if code == 404:
         return "absent"
+    key = _norm(caption)[:40]
     m = re.search(r'<meta[^>]+property="og:description"[^>]+content="([^"]*)"', body or "")
-    if m and _norm(caption)[:40] and _norm(caption)[:40] in _norm(m.group(1)):
+    if key and m and key in _norm(m.group(1)):
         return "visible"
+    if key and "/embed" in url and key in _norm(re.sub(r"<[^>]+>", " ", body or "")):
+        return "visible"               # page d'intégration publique : la légende y est affichée
     return "inconnu"
+
+
+def public_check(get, link: str, caption: str) -> str:
+    """« visible » (légende trouvée sur la page publique ou sa version intégrable), « absent » (404 sur les deux)
+    ou « inconnu » (pages non lisibles depuis le serveur)."""
+    if not link or not link.startswith("https://www.instagram.com/"):
+        return "inconnu"
+    a = _page_check(get, link, caption)
+    if a == "visible":
+        return a
+    b = _page_check(get, link.rstrip("/") + "/embed/captioned/", caption)
+    if b == "visible":
+        return b
+    return "absent" if a == b == "absent" else "inconnu"
 
 
 def default_get(url: str):
@@ -75,26 +89,46 @@ def _alert(st, msg, log):
     log(f"  ⚠️ {msg}")
 
 
-def _republish(api, st, item, rec, url, now, reason, log) -> bool:
+def _republish(api, st, item, rec, url, now, reason, log, stuck=False) -> bool:
     """Reprogramme un post en échec dans 10 min, sans doublon. Retourne True si une nouvelle tentative est lancée."""
     attempts = int(rec.get("attempts") or 1)
     if attempts >= MAX_ATTEMPTS:
         _alert(st, f"« {item['titre']} » : échec définitif après {attempts} tentatives ({reason}).", log)
         rec["status"] = "failed"
         return False
-    key = item["caption"].strip()[:60]
-    try:
-        queued = api.list_scheduled()
-    except Exception as e:  # noqa: BLE001
-        _alert(st, f"« {item['titre']} » : file Buffer illisible ({e}), reprise reportée pour éviter un doublon.", log)
+    from .kit import launch
+    from .preflight import post_problems
+    probs = post_problems(item, launch.manifest()["posts"])
+    if probs:                                   # jamais de relance d'un contenu non conforme
+        _alert(st, f"« {item['titre']} » : relance bloquée par le contrôle qualité ({'; '.join(probs)[:200]}).", log)
+        rec["status"] = "blocked"
         return False
-    hit = next((q for q in queued if (q.get("text") or "").strip()[:60] == key and q.get("id") != rec.get("buffer_id")),
-               None)
+    key = item["caption"].strip()[:60]
+    try:                                        # statut réel de TOUTES les publications de la chaîne avant de relancer
+        try:
+            posts = api.list_posts()
+        except Exception:  # noqa: BLE001  (repli : file programmée + statut de chaque copie connue)
+            posts = api.list_scheduled()
+        if rec.get("status") == "error" and rec.get("buffer_id"):
+            again = api.post_status(rec["buffer_id"]) or {}
+            if again.get("status") in ("sent", "sending", "scheduled"):
+                rec["status"], rec["link"] = again["status"], again.get("externalLink") or rec.get("link")
+                log(f"  {item['id']} : statut réel « {again['status']} » au second contrôle, aucune relance")
+                return False
+    except Exception as e:  # noqa: BLE001
+        _alert(st, f"« {item['titre']} » : statut Buffer illisible ({e}), relance reportée pour éviter un doublon.", log)
+        return False
+    hit = next((q for q in posts if (q.get("text") or "").strip()[:60] == key and q.get("id") != rec.get("buffer_id")
+                and q.get("status") in ("scheduled", "sending", "sent", None)), None)
+    if stuck and not api.cancel_one(rec["buffer_id"]):
+        log(f"  {item['id']} : le post n'est plus « programmé » (publication en cours ?), aucune relance")
+        return False
     rec.setdefault("history", []).append({"buffer_id": rec.get("buffer_id"), "status": rec.get("status"),
                                           "reason": reason, "at": now.isoformat(timespec="minutes")})
-    if hit:                                     # une copie est déjà programmée : on la reprend, on n'en crée pas
-        rec.update(buffer_id=hit["id"], status="scheduled", due=hit.get("dueAt"), link=None)
-        log(f"  {item['id']} : copie déjà programmée reprise ({hit.get('dueAt')}), aucun doublon")
+    if hit:                                     # une copie existe déjà (programmée ou publiée) : on la reprend
+        rec.update(buffer_id=hit["id"], status=hit.get("status") or "scheduled", due=hit.get("dueAt") or rec.get("due"),
+                   link=hit.get("externalLink"))
+        log(f"  {item['id']} : copie existante reprise ({hit.get('status')}), aucun doublon")
         return True
     if item["format"] == "reel":
         r = api.publish("reel", item["caption"], [], url(item["video"]), due_in=10)
@@ -108,14 +142,53 @@ def _republish(api, st, item, rec, url, now, reason, log) -> bool:
     return True
 
 
-def run(api, st: dict, url, now=None, get=default_get, log=print) -> dict:
+def _record(st, item, rec, s, now):
+    """Inscrit la publication confirmée dans l'historique (statistiques, rapport, anti-doublon) — une seule fois."""
+    key = f"launch-{item['id']}"
+    pub = st.setdefault("published", [])
+    hit = next((p for p in pub if p.get("key") == key), None)
+    sent = datetime.fromisoformat((s.get("sentAt") or now.isoformat())[:19]).replace(tzinfo=timezone.utc).astimezone(TZ)
+    if hit:
+        hit.update(id=rec["buffer_id"], link=rec.get("link"))
+        return
+    pub.append({"kind": "post", "key": key, "base_key": key, "theme": "lancement", "sector": None,
+                "format": item["format"], "title": item["titre"], "text": item["caption"][:200], "fingerprint": key,
+                "images": item.get("images") or [item.get("cover")], "video": item.get("video"),
+                "date": sent.date().isoformat(), "slot": sent.strftime("%H:%M"), "platform": "instagram",
+                "id": rec["buffer_id"], "dry_run": False, "metrics": {}, "leads": 0, "link": rec.get("link")})
+
+
+def audit(st: dict, now=None, log=print) -> list[str]:
+    """Une fois par jour : contrôle qualité de toutes les publications encore à venir (sans les modifier)."""
+    from .kit import launch
+    from .preflight import post_problems
+    now = now or datetime.now(timezone.utc)
+    day = now.astimezone(TZ).date().isoformat()
+    if st.get("audit_day") == day:
+        return []
+    man = launch.manifest()["posts"]
+    done = (st.get("launch") or {}).get("done") or {}
+    found = []
+    for item in man:
+        if (done.get(item["id"]) or {}).get("status") == "sent":
+            continue
+        probs = post_problems(item, man)
+        if probs:
+            found.append(item["id"])
+            _alert(st, f"Contrôle qualité : « {item['titre']} » non conforme ({'; '.join(probs)[:200]}).", log)
+    st["audit_day"] = day
+    log(f"Audit qualité du jour : {len(man)} publication(s) contrôlée(s), {len(found)} anomalie(s)")
+    return found
+
+
+def run(api, st: dict, url, now=None, get=default_get, log=print, allow_retry=True) -> dict:
     from .kit import launch
     now = now or datetime.now(timezone.utc)
     man = launch.manifest()
     done = st.setdefault("launch", {"done": {}}).setdefault("done", {})
     for item in man["posts"]:
         rec = done.get(item["id"])
-        if not rec or not rec.get("buffer_id") or rec.get("confirmed") == "instagram" or rec.get("status") == "failed":
+        if not rec or not rec.get("buffer_id") or rec.get("confirmed") == "instagram" or rec.get("status") in ("failed", "blocked"):
             continue
         due = _due(rec)
         if due and due > now and rec.get("status") == "scheduled":
@@ -141,6 +214,7 @@ def run(api, st: dict, url, now=None, get=default_get, log=print) -> dict:
                 continue
             vis = public_check(get, rec["link"], item["caption"])
             rec["checks"] = int(rec.get("checks") or 0) + 1
+            _record(st, item, rec, s, now)
             if vis == "visible":
                 rec["confirmed"], rec["verified_at"] = "instagram", now.isoformat(timespec="minutes")
                 log(f"  ✅ {item['id']} : visible sur Instagram {rec['link']}")
@@ -150,15 +224,18 @@ def run(api, st: dict, url, now=None, get=default_get, log=print) -> dict:
             else:
                 rec["confirmed"] = "permalink"
                 log(f"  ✅ {item['id']} : lien Instagram reçu {rec['link']} (page publique non lisible depuis le serveur)")
+        elif status in ("error", "missing", "scheduled", "sending") and not allow_retry:
+            if status in ("error", "missing"):
+                _alert(st, f"« {item['titre']} » : {status} — relance suspendue (mode prudent).", log)
         elif status in ("error", "missing"):
             _republish(api, st, item, rec, url, now, "refusé par Buffer/Instagram" if status == "error"
                        else "disparu de la file Buffer", log)
         elif status == "scheduled" and due and now - due > STUCK_AFTER:
-            if api.cancel_one(rec["buffer_id"]):
-                _republish(api, st, item, rec, url, now, "bloqué dans Buffer", log)
+            _republish(api, st, item, rec, url, now, "bloqué dans Buffer", log, stuck=True)
         elif status == "sending" and due and now - due > SENDING_ALERT:
             _alert(st, f"« {item['titre']} » : toujours « en cours d'envoi » 2 h après l'heure prévue.", log)
         done[item["id"]] = rec
+    audit(st, now, log)
     return summary(st, now, log)
 
 

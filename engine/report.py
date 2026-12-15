@@ -60,8 +60,27 @@ def daily(cfg, st, d: date) -> str:
     alerts = _alerts(cfg, st, d)
     if alerts:
         L += ["## ⚠️ À regarder"] + [f"- {a}" for a in alerts] + [""]
+    wd = st.get("watchdog") or {}
+    if wd.get("date") == d.isoformat():
+        pub = {p.get("key"): p for p in st.get("published", [])}
+        conf = wd.get("confirmed", [])
+        L += ["## Publications du jour (confirmées sur Instagram)",
+              f"Objectif : au moins 3 publications réellement en ligne — **{len(conf)}** confirmée(s)"
+              + (" ✅" if len(conf) >= 3 else " ⚠️"), ""]
+        for c in conf:
+            p = pub.get(f"launch-{c['id']}") or {}
+            how = "visible sur la page publique" if c.get("how") == "instagram" else "lien renvoyé par Instagram"
+            L.append(f"- ✅ **{p.get('title', c['id'])}** ({FMT.get(p.get('format'), p.get('format') or '')}) — {c['link']} — {how}")
+            if p.get("metrics"):
+                L.append(f"  - vues {_m(p, 'views')} · j'aime {_m(p, 'likes')} · commentaires {_m(p, 'comments')} · "
+                         f"partages {_m(p, 'shares')} · enregistrements {_m(p, 'saved')} · portée {_m(p, 'reach')}")
+        for x in wd.get("pending", []):
+            L.append(f"- ⏳ {x['id']} : {x.get('status')} (prévu {str(x.get('due'))[11:16]})")
+        for x in wd.get("failed", []):
+            L.append(f"- ❌ {x['id']} : échec définitif après 3 tentatives")
+        L.append("")
     lau = (st.get("launch") or {}).get("done") or {}
-    if lau:
+    if lau and not any(k.startswith("v5-") for k in lau):
         posts = [k for k in lau if k.startswith("p")]
         sent_p = sum(1 for k in posts if lau[k].get("status") == "sent")
         sent_s = sum(1 for k, v in lau.items() if k.startswith("bulle") and v.get("status") == "sent")
