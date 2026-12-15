@@ -130,6 +130,11 @@ def cmd_prepare(cfg, st) -> dict | None:
     if not cfg["publishing"]["dry_run"] and launch.in_progress(st):
         print("Lancement Instagram en cours : pas de contenu quotidien aujourd'hui (la grille de lancement reste intacte).")
         return None
+    if not (cfg.get("strategy") or {}).get("daily_v5_ready", False):
+        # Direction artistique V5 = standard permanent : l'ancien générateur quotidien est désactivé
+        # tant que ses gabarits V5 ne sont pas livrés et validés (aucun retour aux anciens visuels).
+        print("Contenu quotidien : en attente des gabarits V5 (aucun ancien visuel n'est produit).")
+        return None
     dry = cfg["publishing"]["dry_run"]
     force_fmt = os.environ.get("FORCE_FORMAT", "").strip().lower()
     if PENDING.exists():
