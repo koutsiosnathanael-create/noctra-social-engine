@@ -271,6 +271,12 @@
       "cmd": "stop",
       "calls": 10,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T00:28:22+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -297,9 +303,9 @@
         "production"
       ],
       [
-        "OK",
+        "ATTENTION",
         "Arrêt d'urgence",
-        "inactif (publication autorisée)"
+        "fichier data/PAUSE présent"
       ],
       [
         "OK",
@@ -329,7 +335,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "11 requêtes utilisées (plafond moteur 2 400)"
+        "32 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -422,5 +428,5 @@
       }
     }
   },
-  "_checksum": "53f886f40f346627f7bec5cd500235c51260718bed65789bd554ded6fde379b8"
+  "_checksum": "0b86365905f0135678328b771c3d5df7c209188db73e62099888b85ffaa34f7d"
 }

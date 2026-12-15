@@ -265,6 +265,12 @@
       "cmd": "launch",
       "calls": 11,
       "published": 0
+    },
+    {
+      "at": "2026-12-14T23:28:11+00:00",
+      "cmd": "stop",
+      "calls": 10,
+      "published": 0
     }
   ],
   "doctor": {
@@ -337,7 +343,12 @@
       ]
     ]
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "date": "2026-12-15",
+      "msg": "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer."
+    }
+  ],
   "days": {
     "2026-12-14": {
       "post": null,
@@ -351,7 +362,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 22
+    "requests": 32
   },
   "launch": {
     "done": {
@@ -411,5 +422,5 @@
       }
     }
   },
-  "_checksum": "e4fb8f1f1ba8d106f7fb7acfe33ed6d1d3080fbb39ed99cb460da1e6da34140b"
+  "_checksum": "53f886f40f346627f7bec5cd500235c51260718bed65789bd554ded6fde379b8"
 }
