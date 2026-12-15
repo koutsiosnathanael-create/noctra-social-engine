@@ -141,6 +141,34 @@
       "metrics": {},
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-XGcpERzu/"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-orvane-cas",
+      "base_key": "launch-v5-orvane-cas",
+      "theme": "lancement",
+      "sector": null,
+      "format": "carousel",
+      "title": "v5-orvane-cas",
+      "text": "Étude de cas : création du site web d'une entreprise de rénovation et d'architecture intérieure.\n\nBéton, lumière, précision. Une grille d'architecte, une typographie affirmée et un avant/après qui rac",
+      "fingerprint": "launch-v5-orvane-cas",
+      "images": [
+        "docs/v5/posts/v5-orvane-cas-01.jpg",
+        "docs/v5/posts/v5-orvane-cas-02.jpg",
+        "docs/v5/posts/v5-orvane-cas-03.jpg",
+        "docs/v5/posts/v5-orvane-cas-04.jpg",
+        "docs/v5/posts/v5-orvane-cas-05.jpg",
+        "docs/v5/posts/v5-orvane-cas-06.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-15",
+      "slot": "18:21",
+      "platform": "instagram",
+      "id": "6b21269ef070017933bb1eaf",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/p/Dg-jWqOFIi5/"
     }
   ],
   "simulations": [
@@ -611,6 +639,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T17:31:46+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -710,7 +744,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 256
+    "requests": 257
   },
   "launch": {
     "done": {
@@ -768,10 +802,12 @@
       },
       "v5-orvane-cas": {
         "buffer_id": "6b21269ef070017933bb1eaf",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-15T18:15+01:00",
         "type": "post",
-        "link": null
+        "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-alba-reel": {
         "buffer_id": "6b21269ff070017933bb1ef4",
@@ -837,7 +873,7 @@
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T17:16+00:00",
+    "at": "2026-12-15T17:31+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
@@ -847,6 +883,11 @@
       {
         "id": "v5-international",
         "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
+        "how": "permalink"
+      },
+      {
+        "id": "v5-orvane-cas",
+        "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
         "how": "permalink"
       },
       {
@@ -862,11 +903,6 @@
     ],
     "pending": [
       {
-        "id": "v5-orvane-cas",
-        "status": "sending",
-        "due": "2026-12-15T18:15+01:00"
-      },
-      {
         "id": "v5-alba-reel",
         "status": "scheduled",
         "due": "2026-12-15T20:45+01:00"
@@ -880,5 +916,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "d857f15551f1b31021aa6741a52d965708a2150bba26a8ab7180ab63cb6738d6"
+  "_checksum": "0677a43a73dd4d3fbf2239da083a14a10019b72e9795490c270334016511456c"
 }
