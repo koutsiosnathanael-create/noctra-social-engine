@@ -115,6 +115,32 @@
    "position": 1,
    "video": "docs/v5/posts/v5-manifeste.mp4",
    "cover": "docs/v5/posts/v5-manifeste-couverture.jpg"
+  },
+  {
+   "id": "v5-trois-secondes",
+   "titre": "v5-trois-secondes",
+   "format": "reel",
+   "caption": "Votre site a quelques secondes pour convaincre. Pas une de plus. ⏱️\n\nLent, daté, illisible sur téléphone : le visiteur repart chez un concurrent. Clair, rapide et premium : il vous appelle. La création de site internet, c'est d'abord ça.\n\nFaites le test avec la maquette de votre futur site, offerte et sans engagement.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez « MAQUETTE » en message privé.\n\n#SiteInternetProfessionnel #CreationSiteWeb #PMEBelgique #DigitalAgency",
+   "due": "2026-12-15T13:25:00+01:00",
+   "extra": true,
+   "video": "docs/v5/posts/v5-trois-secondes.mp4",
+   "cover": "docs/v5/posts/v5-trois-secondes-couverture.jpg"
+  },
+  {
+   "id": "v5-diagnostic",
+   "titre": "v5-diagnostic",
+   "format": "carousel",
+   "caption": "Votre site internet vous fait-il perdre des clients ? 4 signes qui ne trompent pas 👇\n\n1. Il est difficile à lire sur téléphone\n2. On ne comprend pas votre métier en 5 secondes\n3. Aucun bouton évident pour vous contacter\n4. Il ressemble à celui de vos concurrents\n\nVous en reconnaissez au moins un ? Nous vous montrons la différence avec une maquette personnalisée de votre futur site.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez « MAQUETTE » en message privé.\n\n#AgenceWeb #IndependantBelgique #SiteInternetProfessionnel #WebDesign #Liege",
+   "due": "2026-12-15T16:30:00+01:00",
+   "extra": true,
+   "images": [
+    "docs/v5/posts/v5-diagnostic-01.jpg",
+    "docs/v5/posts/v5-diagnostic-02.jpg",
+    "docs/v5/posts/v5-diagnostic-03.jpg",
+    "docs/v5/posts/v5-diagnostic-04.jpg",
+    "docs/v5/posts/v5-diagnostic-05.jpg",
+    "docs/v5/posts/v5-diagnostic-06.jpg"
+   ]
   }
  ],
  "stories": [],
