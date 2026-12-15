@@ -153,6 +153,10 @@ class Buffer:
 }"""
 
     def _create(self, text: str, assets: list[dict], post_type: str, due_in: float = 2.0) -> dict:
+        from engine.guard import PriceBlocked, commercial_amounts
+        bad = commercial_amounts(text)
+        if bad:   # directive permanente : aucun prix sur Instagram
+            raise PriceBlocked(f"publication bloquée, prix détecté : {', '.join(bad)}")
         due = (datetime.now(timezone.utc) + timedelta(minutes=due_in)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         inp = {"text": text, "channelId": self.channel, "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "assets": assets, "needsApproval": False,
