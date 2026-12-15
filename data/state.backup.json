@@ -378,6 +378,24 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T12:00:57+00:00",
+      "cmd": "launch",
+      "calls": 18,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T12:25:54+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-15T12:25:54+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -436,7 +454,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "199 requêtes utilisées (plafond moteur 2 400)"
+        "217 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -477,7 +495,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 199
+    "requests": 217
   },
   "launch": {
     "done": {
@@ -577,8 +595,20 @@
         "due": "2026-12-17T18:15+01:00",
         "type": "reel",
         "link": null
+      },
+      "v5-trois-secondes": {
+        "buffer_id": "6b212bf1c4522cd6ff04e222",
+        "status": "scheduled",
+        "due": "2026-12-15T13:25+01:00",
+        "type": "reel"
+      },
+      "v5-diagnostic": {
+        "buffer_id": "6b212bf9189bd94cb90f371e",
+        "status": "scheduled",
+        "due": "2026-12-15T16:30+01:00",
+        "type": "post"
       }
     }
   },
-  "_checksum": "9fda5557f6f4f801620f4442e3f4e956d9f27c27292d2e9b3fb7496cf8a4e3bb"
+  "_checksum": "98ad18785a1d41a60ef66404befdf9b3d2c7f1224f434641857d6a961a8fca6e"
 }
