@@ -449,6 +449,12 @@
       "cmd": "watch",
       "calls": 2,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T14:00:26+00:00",
+      "cmd": "watch",
+      "calls": 3,
+      "published": 0
     }
   ],
   "doctor": {
@@ -548,7 +554,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 234
+    "requests": 237
   },
   "launch": {
     "done": {
@@ -592,7 +598,7 @@
         "due": "2026-12-15T11:47+00:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-        "checks": 3,
+        "checks": 4,
         "confirmed": "permalink"
       },
       "v5-international": {
@@ -657,7 +663,7 @@
         "due": "2026-12-15T13:25+01:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-        "checks": 3,
+        "checks": 4,
         "confirmed": "permalink"
       },
       "v5-diagnostic": {
@@ -671,7 +677,7 @@
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T13:45+00:00",
+    "at": "2026-12-15T14:00+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
@@ -713,5 +719,5 @@
     "buffer": "ok (17 publications lues)"
   },
   "audit_day": "2026-12-15",
-  "_checksum": "40a7770f1c93c9a9adf9f87198ed70b814854fead44b27850a398415e377756c"
+  "_checksum": "195388d4b61400a90c7f1d840f190c02638f6ba50eaf0f5cd3d48a47dc7e55e8"
 }
