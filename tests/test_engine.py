@@ -441,3 +441,49 @@ def test_buffer_upload_retries_after_rate_limit(monkeypatch):
     monkeypatch.setattr(bf.time, "sleep", lambda s: None)
     b = bf.Buffer(H(), "k", "ORG", "CH", {})
     assert b.upload("https://x/a.jpg", "a.jpg") == "A1" and len(calls) == 2
+
+
+def test_watchdog_confirms_retries_without_duplicates():
+    """Règle du 15/12/2026 : aucune publication réussie sans confirmation Instagram ; échec → relance sans doublon."""
+    from datetime import datetime, timezone
+    from engine import watchdog
+    from engine.kit import launch
+    man = launch.manifest()["posts"]
+    a, b, c = man[0], man[1], man[2]
+    now = datetime(2026, 12, 15, 14, 0, tzinfo=timezone.utc)
+    past = "2026-12-15T13:00+00:00"
+    st = {"launch": {"done": {
+        a["id"]: {"buffer_id": "A", "status": "scheduled", "due": past},
+        b["id"]: {"buffer_id": "B", "status": "scheduled", "due": past},
+        c["id"]: {"buffer_id": "C", "status": "scheduled", "due": past}}}}
+
+    class Api:
+        def __init__(self):
+            self.created, self.cancelled = [], []
+            self.s = {"A": {"status": "sent", "externalLink": "https://www.instagram.com/reel/AAA/"},
+                      "B": {"status": "error"}, "C": {"status": "scheduled"}}
+        def post_status(self, i): return self.s.get(i, {})
+        def list_scheduled(self): return []
+        def cancel_one(self, i): self.cancelled.append(i); return True
+        def publish(self, fmt, cap, imgs, video=None, due_in=0):
+            self.created.append(cap[:20]); return {"id": f"N{len(self.created)}"}
+
+    api = Api()
+    page = lambda link: (200, f'<meta property="og:description" content="0 likes - x: &quot;{a["caption"][:80]}">')
+    watchdog.run(api, st, lambda u: u, now=now, get=page, log=lambda *_: None)
+    d = st["launch"]["done"]
+    assert d[a["id"]]["confirmed"] == "instagram"
+    assert d[b["id"]]["buffer_id"] == "N1" and d[b["id"]]["attempts"] == 2      # erreur → relancé une fois
+    assert api.cancelled == ["C"] and d[c["id"]]["buffer_id"] == "N2"           # bloqué → retiré puis relancé
+    # second passage : rien de neuf à créer (pas de doublon), les relances sont encore à venir
+    watchdog.run(api, st, lambda u: u, now=now, get=page, log=lambda *_: None)
+    assert len(api.created) == 2
+    # une copie déjà dans la file Buffer est reprise au lieu d'en créer une autre
+    d[b["id"]].update(status="scheduled", due=past)
+    api.s["N1"] = {"status": "error"}
+    api.list_scheduled = lambda: [{"id": "Q", "text": b["caption"], "dueAt": "x"}]
+    watchdog.run(api, st, lambda u: u, now=now, get=page, log=lambda *_: None)
+    assert d[b["id"]]["buffer_id"] == "Q" and len(api.created) == 2
+    # une page sans la légende n'est jamais « visible »
+    assert watchdog.public_check(lambda l: (200, "<html></html>"), "https://www.instagram.com/p/X/", "abc") == "inconnu"
+    assert watchdog.public_check(lambda l: (404, ""), "https://www.instagram.com/p/X/", "abc") == "absent"
