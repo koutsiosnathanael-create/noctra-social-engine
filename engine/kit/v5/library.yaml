@@ -1,0 +1,185 @@
+# Bibliothèque d'images NOCTRA V5
+# Chaque image a un rôle dans les sites fictifs, les Reels et les carrousels.
+# source : chatgpt (généré par Nathanael) | pexels (téléchargé automatiquement, licence Pexels)
+# Les fichiers vont dans assets/library/<secteur>/<fichier>.
+
+style_commun: >-
+  Photorealistic editorial photograph, shot on a full-frame camera, natural film grain,
+  true-to-life colours, no text, no letters, no logos, no watermark, no signage, no brand names,
+  no recognisable person's face (faces out of frame, turned away or softly out of focus).
+
+secteurs:
+  alba:
+    nom: Maison Alba
+    metier: restaurant gastronomique
+    univers: "éditorial nocturne — charbon, ivoire, cuivre ; Fraunces + Inter Tight"
+    pexels: ["fine dining plating dark", "restaurant interior night warm light", "chef hands plating", "wine glass candle dark"]
+  orvane:
+    nom: Orvane
+    metier: rénovation et architecture intérieure
+    univers: "architecture brute — béton, blanc cassé, orange signal ; Archivo"
+    pexels: ["minimal concrete interior", "architecture renovation loft daylight", "oak staircase minimal", "kitchen concrete island"]
+  lys:
+    nom: Studio Lys
+    metier: institut de beauté et soins
+    univers: "luxe clair — crème, rose poudré, or doux ; Bodoni Moda + Inter Tight"
+    pexels: ["skincare products minimal beige", "spa treatment room calm", "cosmetic texture cream macro", "marble bathroom soft light"]
+  hugo:
+    nom: Hugo Delmas
+    metier: coach sportif indépendant
+    univers: "performance — noir, vert acide, gris acier ; Space Grotesk + JetBrains Mono"
+    pexels: ["athlete training gym dark dramatic", "running track night", "kettlebell gym moody", "boxing gloves dark"]
+
+images:
+  # ───────────── MAISON ALBA (restaurant) ─────────────
+  - fichier: alba/alba-hero-salle.png
+    taille: 1536x1024
+    role: hero du site, couverture de Reel
+    prompt: >-
+      Wide interior photograph of an intimate fine-dining restaurant at night, dark charcoal walls,
+      a long honed travertine bar, small brass pendant lamps casting warm pools of light, tables with
+      ivory linen and single candles, deep shadows, cinematic composition with strong leading lines,
+      empty room just before service, 24mm lens at eye level, tungsten 2700K light, rich blacks.
+  - fichier: alba/alba-plat-signature.png
+    taille: 1024x1536
+    role: carrousel, section menu
+    prompt: >-
+      Overhead close-up of a refined signature dish on a matte black ceramic plate: seared scallop,
+      beurre blanc, a few drops of herb oil, tiny edible flowers, on a dark slate table; single soft
+      side light from the left, dramatic falloff, shallow depth of field, 90mm macro lens, glossy sauce
+      highlights, generous negative space at the top.
+  - fichier: alba/alba-mains-chef.png
+    taille: 1024x1536
+    role: section savoir-faire, Reel
+    prompt: >-
+      Close-up of a chef's hands in a dark apron plating a dish with tweezers in an open kitchen,
+      face out of frame, warm rim light from behind, steam rising, stainless steel softly blurred in the
+      background, 50mm lens f/1.8, motion-frozen moment, documentary feel.
+  - fichier: alba/alba-vin.png
+    taille: 1024x1024
+    role: détail, Story
+    prompt: >-
+      Still life of a glass of red wine and a decanter on a dark walnut table, candlelight reflections,
+      deep burgundy tones, black background, subtle smoke from a just-extinguished match, 85mm lens,
+      low-key lighting, luxurious mood.
+  - fichier: alba/alba-produits.png
+    taille: 1536x1024
+    role: section produits / terroir
+    prompt: >-
+      Rustic yet elegant arrangement of raw seasonal ingredients on a dark linen cloth: heirloom
+      tomatoes, fresh herbs, a wedge of aged cheese, sea salt, olive oil in a small glass bottle,
+      soft window light from the right, dark moody palette, top-down 45 degree angle, 35mm lens.
+  - fichier: alba/alba-terrasse.png
+    taille: 1536x1024
+    role: section réservation
+    prompt: >-
+      Exterior of a small stone-fronted restaurant on a quiet European street at blue hour, warm light
+      glowing through large windows, a couple of empty bistro chairs, wet cobblestones reflecting the
+      light, no readable signage, 35mm lens, cinematic teal and amber colour contrast.
+
+  # ───────────── ORVANE (rénovation) ─────────────
+  - fichier: orvane/orvane-hero-loft.png
+    taille: 1536x1024
+    role: hero du site, couverture de Reel
+    prompt: >-
+      Architectural interior photograph of a renovated industrial loft: polished concrete floor,
+      white plaster walls, large black steel windows, a solid oak dining table, a single sculptural
+      pendant lamp, crisp morning daylight with long shadows, perfectly vertical lines, 17mm
+      tilt-shift lens, calm minimalist composition, magazine quality.
+  - fichier: orvane/orvane-cuisine.png
+    taille: 1536x1024
+    role: réalisation, carrousel
+    prompt: >-
+      Minimal renovated kitchen with a monolithic concrete island, handleless warm oak cabinetry,
+      a brushed steel faucet, a ceramic vase with one olive branch, soft diffused daylight from a
+      skylight, neutral palette with a single burnt-orange accent cushion visible on a stool,
+      24mm lens, architectural digest style.
+  - fichier: orvane/orvane-escalier.png
+    taille: 1024x1536
+    role: détail matière, Reel
+    prompt: >-
+      Vertical photograph of a floating oak staircase against a raw white wall, sharp diagonal shadows
+      from a high window, pure geometry, high contrast yet soft, 35mm lens, minimalist architecture,
+      no people.
+  - fichier: orvane/orvane-chantier.png
+    taille: 1536x1024
+    role: section méthode (avant)
+    prompt: >-
+      Interior of an apartment under renovation: exposed brick, bare concrete, a stepladder, dust in
+      a beam of sunlight, rolled architectural plans on a trestle table, honest documentary feel,
+      warm afternoon light, 28mm lens, no people, no text on the plans.
+  - fichier: orvane/orvane-matieres.png
+    taille: 1024x1024
+    role: palette matières, Story
+    prompt: >-
+      Flat lay of architectural material samples on a light grey surface: concrete tile, oak veneer,
+      brushed brass, travertine, a burnt-orange ceramic chip, linen swatch, soft overhead daylight,
+      precise grid arrangement, 50mm lens, high-end interior design studio style.
+
+  # ───────────── STUDIO LYS (beauté) ─────────────
+  - fichier: lys/lys-hero-soin.png
+    taille: 1536x1024
+    role: hero du site, couverture de Reel
+    prompt: >-
+      Serene treatment room in a high-end beauty studio: a cream upholstered treatment bed, soft linen
+      towels, a travertine side table with a small dried-flower arrangement, warm diffused daylight
+      through sheer curtains, powder pink and cream palette, 35mm lens, airy and calm, no people.
+  - fichier: lys/lys-texture.png
+    taille: 1024x1024
+    role: détail, carrousel
+    prompt: >-
+      Macro photograph of a swirl of rich cream texture and a drop of golden facial oil on a powder-pink
+      glass surface, soft studio light, luminous highlights, ultra-sharp detail, 100mm macro lens,
+      minimal luxury cosmetics aesthetic, no packaging labels.
+  - fichier: lys/lys-flacons.png
+    taille: 1024x1536
+    role: section produits
+    prompt: >-
+      Still life of three unbranded frosted glass skincare bottles and a ceramic jar on stacked
+      travertine blocks, soft morning shadows, cream and blush palette, gentle gold reflections,
+      85mm lens, editorial beauty campaign look, completely blank labels.
+  - fichier: lys/lys-mains-soin.png
+    taille: 1024x1536
+    role: section savoir-faire, Reel
+    prompt: >-
+      Close-up of a beautician's hands gently applying cream to a client's shoulder, both faces out of
+      frame, soft warm daylight, cream towels, delicate and respectful, shallow depth of field,
+      85mm lens f/2, calm luxurious atmosphere.
+  - fichier: lys/lys-accueil.png
+    taille: 1536x1024
+    role: section contact / réservation
+    prompt: >-
+      Elegant beauty studio reception area: curved plaster reception desk, a large round mirror,
+      a vase of pale pink peonies, warm brass details, soft diffused light, cream and powder pink tones,
+      24mm lens, empty space, no text or logo on the wall.
+
+  # ───────────── HUGO DELMAS (coach sportif) ─────────────
+  - fichier: hugo/hugo-hero-effort.png
+    taille: 1536x1024
+    role: hero du site, couverture de Reel
+    prompt: >-
+      Dramatic low-key photograph of an athlete performing a heavy kettlebell swing in a dark gym,
+      face turned away and in shadow, strong single rim light outlining the muscles, chalk dust in the
+      air, black background with a hint of acid-green light from the side, 35mm lens, motion blur on
+      the kettlebell, high-performance sports campaign look.
+  - fichier: hugo/hugo-piste.png
+    taille: 1536x1024
+    role: section programmes
+    prompt: >-
+      Empty athletics running track at night under stadium floodlights, wet surface reflecting the
+      lights, long perspective lines of the lanes, deep blacks, cold steel tones with a subtle acid-green
+      cast, 24mm lens low to the ground, cinematic.
+  - fichier: hugo/hugo-details.png
+    taille: 1024x1024
+    role: détail, Story
+    prompt: >-
+      Close-up still life on a dark rubber gym floor: worn leather training gloves, a chalk bag,
+      a steel stopwatch and a jump rope, single hard side light, high contrast, gritty texture,
+      50mm lens, sports editorial style, no brand logos.
+  - fichier: hugo/hugo-coaching.png
+    taille: 1024x1536
+    role: section coaching, Reel
+    prompt: >-
+      A coach's hand holding a tablet showing an abstract training chart (no readable text) next to an
+      athlete tying running shoes, faces out of frame, dark gym, cool overhead light with an acid-green
+      accent, 35mm lens, shallow depth of field, modern performance coaching mood.
