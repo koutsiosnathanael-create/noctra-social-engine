@@ -19,10 +19,18 @@
       "platform": "instagram",
       "id": "6b2048783eee9d3557c4ea52",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "views": 1,
+        "reach": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "likes": 0,
+        "buffer_status": "sent"
+      },
       "leads": 0,
       "buffer_status": "sent",
-      "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614"
+      "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614",
+      "metrics_at": "2026-12-15T14:46+00:00"
     },
     {
       "kind": "post",
@@ -43,9 +51,12 @@
       "platform": "instagram",
       "id": "6b212695f7584df732e955f4",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/"
+      "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
+      "metrics_at": "2026-12-15T14:46+00:00"
     },
     {
       "kind": "post",
@@ -66,9 +77,12 @@
       "platform": "instagram",
       "id": "6b212bf1c4522cd6ff04e222",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/"
+      "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
+      "metrics_at": "2026-12-15T14:46+00:00"
     },
     {
       "kind": "post",
@@ -93,9 +107,12 @@
       "platform": "instagram",
       "id": "6b212699189bd94cb90d3dec",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/"
+      "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
+      "metrics_at": "2026-12-15T14:46+00:00"
     }
   ],
   "simulations": [
@@ -500,6 +517,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T14:46:22+00:00",
+      "cmd": "daily-report",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -599,7 +622,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 244
+    "requests": 245
   },
   "launch": {
     "done": {
@@ -766,5 +789,6 @@
     "buffer": "ok (17 publications lues)"
   },
   "audit_day": "2026-12-15",
-  "_checksum": "1a52b6022e52a6a8fbb4489f56c03d1fd7bf058a1563bf655ce0f88f7c26ec9b"
+  "leads_status": "flux du site non configuré",
+  "_checksum": "ddf31ab0385cd11c27cd5912b8005a61a7b90e811589727941c94fa03dad3cf2"
 }
