@@ -69,6 +69,33 @@
       "metrics": {},
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-international",
+      "base_key": "launch-v5-international",
+      "theme": "lancement",
+      "sector": null,
+      "format": "carousel",
+      "title": "v5-international",
+      "text": "Agence web à Liège, création de sites internet pour la Belgique et l'international. 🌍\n\nConçu à Liège, pensé pour le monde. NOCTRA accompagne indépendants et PME, en français comme en anglais :\n• une d",
+      "fingerprint": "launch-v5-international",
+      "images": [
+        "docs/v5/posts/v5-international-01.jpg",
+        "docs/v5/posts/v5-international-02.jpg",
+        "docs/v5/posts/v5-international-03.jpg",
+        "docs/v5/posts/v5-international-04.jpg",
+        "docs/v5/posts/v5-international-05.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-15",
+      "slot": "15:11",
+      "platform": "instagram",
+      "id": "6b212699189bd94cb90d3dec",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/"
     }
   ],
   "simulations": [
@@ -455,6 +482,12 @@
       "cmd": "watch",
       "calls": 3,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T14:15:31+00:00",
+      "cmd": "watch",
+      "calls": 3,
+      "published": 0
     }
   ],
   "doctor": {
@@ -554,7 +587,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 237
+    "requests": 240
   },
   "launch": {
     "done": {
@@ -598,15 +631,17 @@
         "due": "2026-12-15T11:47+00:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-        "checks": 4,
+        "checks": 5,
         "confirmed": "permalink"
       },
       "v5-international": {
         "buffer_id": "6b212699189bd94cb90d3dec",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-15T15:00+01:00",
         "type": "post",
-        "link": null
+        "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-orvane-cas": {
         "buffer_id": "6b21269ef070017933bb1eaf",
@@ -663,7 +698,7 @@
         "due": "2026-12-15T13:25+01:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-        "checks": 4,
+        "checks": 5,
         "confirmed": "permalink"
       },
       "v5-diagnostic": {
@@ -677,11 +712,16 @@
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T14:00+00:00",
+    "at": "2026-12-15T14:15+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
         "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
+        "how": "permalink"
+      },
+      {
+        "id": "v5-international",
+        "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
         "how": "permalink"
       },
       {
@@ -691,11 +731,6 @@
       }
     ],
     "pending": [
-      {
-        "id": "v5-international",
-        "status": "scheduled",
-        "due": "2026-12-15T15:00+01:00"
-      },
       {
         "id": "v5-orvane-cas",
         "status": "scheduled",
@@ -719,5 +754,5 @@
     "buffer": "ok (17 publications lues)"
   },
   "audit_day": "2026-12-15",
-  "_checksum": "195388d4b61400a90c7f1d840f190c02638f6ba50eaf0f5cd3d48a47dc7e55e8"
+  "_checksum": "4964847814e83f7b2e1730ff2b3cec12ad7b01c11f470c8a20236941d1507ca3"
 }
