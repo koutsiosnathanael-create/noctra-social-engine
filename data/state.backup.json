@@ -283,6 +283,12 @@
       "cmd": "doctor",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T00:36:19+00:00",
+      "cmd": "launch",
+      "calls": 59,
+      "published": 0
     }
   ],
   "doctor": {
@@ -374,65 +380,65 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 32
+    "requests": 91
   },
   "launch": {
     "done": {
       "p9-pourquoi-noctra": {
-        "buffer_id": "6b207902de170f7913b8025f",
+        "buffer_id": "6b208b40de170f7913bd3d18",
         "status": "scheduled",
-        "due": "2026-12-15T06:30:04.000Z",
-        "recovered": true
+        "due": "2026-12-15T07:30+01:00",
+        "type": "post"
       },
       "p8-concept-entreprise": {
-        "buffer_id": "6b2079038f61f5c2da3ca1e0",
+        "buffer_id": "6b208b41cc963722843ce864",
         "status": "scheduled",
-        "due": "2026-12-15T07:15:05.000Z",
-        "recovered": true
+        "due": "2026-12-15T08:15+01:00",
+        "type": "reel"
       },
       "p7-concept-restaurant": {
-        "buffer_id": "6b207907ac21d036a8c4f51b",
+        "buffer_id": "6b208b468f61f5c2da41ba41",
         "status": "scheduled",
-        "due": "2026-12-15T08:00:09.000Z",
-        "recovered": true
+        "due": "2026-12-15T09:00+01:00",
+        "type": "post"
       },
       "p6-tarifs": {
-        "buffer_id": "6b20790bde170f7913b803ce",
+        "buffer_id": "6b208b4bde170f7913bd4092",
         "status": "scheduled",
-        "due": "2026-12-15T08:45:13.000Z",
-        "recovered": true
+        "due": "2026-12-15T09:45+01:00",
+        "type": "post"
       },
       "p5-design-premium": {
-        "buffer_id": "6b20790ccc9637228437a4d6",
+        "buffer_id": "6b208b4dde170f7913bd4094",
         "status": "scheduled",
-        "due": "2026-12-15T09:30:14.000Z",
-        "recovered": true
+        "due": "2026-12-15T10:30+01:00",
+        "type": "reel"
       },
       "p4-avant-apres": {
-        "buffer_id": "6b20790d8f61f5c2da3ca40b",
+        "buffer_id": "6b208b4e48a3319c5509cea6",
         "status": "scheduled",
-        "due": "2026-12-15T10:15:15.000Z",
-        "recovered": true
+        "due": "2026-12-15T11:15+01:00",
+        "type": "reel"
       },
       "p3-services": {
-        "buffer_id": "6b20791248a3319c5504764b",
+        "buffer_id": "6b208b7bf00666398b98d775",
         "status": "scheduled",
-        "due": "2026-12-15T11:00:20.000Z",
-        "recovered": true
+        "due": "2026-12-15T12:00+01:00",
+        "type": "post"
       },
       "p2-maquette": {
-        "buffer_id": "6b207b1cac21d036a8c594d5",
+        "buffer_id": "6b208b81de170f7913bd4860",
         "status": "scheduled",
         "due": "2026-12-15T12:45+01:00",
         "type": "post"
       },
       "p1-presentation": {
-        "buffer_id": "6b207b1d48a3319c55051e46",
+        "buffer_id": "6b208b83f00666398b98d8ab",
         "status": "scheduled",
         "due": "2026-12-15T13:30+01:00",
         "type": "reel"
       }
     }
   },
-  "_checksum": "97691ab6a0694dece666846a8f2ff1a551b99dafcb045ba3a847b207a2b18e3d"
+  "_checksum": "20f66131fe03158700b9b4f1f171935536aaac4d4ae1abb0d876bbbd237b0c62"
 }

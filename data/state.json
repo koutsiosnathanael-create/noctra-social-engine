@@ -289,6 +289,12 @@
       "cmd": "launch",
       "calls": 59,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T09:49:10+00:00",
+      "cmd": "stop",
+      "calls": 5,
+      "published": 0
     }
   ],
   "doctor": {
@@ -365,6 +371,10 @@
     {
       "date": "2026-12-15",
       "msg": "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer."
+    },
+    {
+      "date": "2026-12-15",
+      "msg": "Arrêt d'urgence (commande stop) : 4 publication(s) programmée(s) supprimée(s) de Buffer."
     }
   ],
   "days": {
@@ -380,7 +390,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 91
+    "requests": 96
   },
   "launch": {
     "done": {
@@ -414,31 +424,11 @@
         "due": "2026-12-15T10:30+01:00",
         "type": "reel"
       },
-      "p4-avant-apres": {
-        "buffer_id": "6b208b4e48a3319c5509cea6",
-        "status": "scheduled",
-        "due": "2026-12-15T11:15+01:00",
-        "type": "reel"
-      },
-      "p3-services": {
-        "buffer_id": "6b208b7bf00666398b98d775",
-        "status": "scheduled",
-        "due": "2026-12-15T12:00+01:00",
-        "type": "post"
-      },
-      "p2-maquette": {
-        "buffer_id": "6b208b81de170f7913bd4860",
-        "status": "scheduled",
-        "due": "2026-12-15T12:45+01:00",
-        "type": "post"
-      },
-      "p1-presentation": {
-        "buffer_id": "6b208b83f00666398b98d8ab",
-        "status": "scheduled",
-        "due": "2026-12-15T13:30+01:00",
-        "type": "reel"
-      }
+      "p4-avant-apres": {},
+      "p3-services": {},
+      "p2-maquette": {},
+      "p1-presentation": {}
     }
   },
-  "_checksum": "20f66131fe03158700b9b4f1f171935536aaac4d4ae1abb0d876bbbd237b0c62"
+  "_checksum": "ac59f8cd4f6769b0a17d25b331f498ef520b264609b6c2c9f80bef457be8202e"
 }
