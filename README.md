@@ -2,6 +2,15 @@
 
 Agent marketing Instagram autonome : un contenu haut de gamme par jour, une story, des statistiques, de l'optimisation et des rapports. Il tourne 24 h/24 sur GitHub Actions et GitHub Pages (gratuits sur un dépôt public), ordinateur éteint, avec **0 € de budget**. Il utilise l'**API Instagram avec Instagram Login** : aucune Page Facebook n'est nécessaire.
 
+## Règles permanentes NOCTRA (non négociables)
+
+1. **Zéro prix sur Instagram** (15/12/2026) : aucun montant, devise, tarif ni promotion, nulle part (posts, Reels, carrousels, Stories, couvertures, légendes, bio). Bloqué par `engine/guard.py` jusque dans l'envoi à Buffer. On parle uniquement de la **maquette offerte et sans engagement**, de **agencenoctra.com** et des messages privés.
+2. **Direction artistique V5** obligatoire (premium, photoréaliste, une identité par secteur) ; jamais de retour aux anciens visuels.
+3. **3 à 5 hashtags ciblés** par publication, orientés clients, combinaisons variées ; légendes optimisées pour la recherche Instagram ; appel à l'action vers la maquette et le site.
+4. **Aucun doublon** : un même contenu n'est jamais programmé deux fois (contrôle de la file Buffer avant toute création).
+5. **Publication confirmée ou rien** (15/12/2026) : une publication n'est réussie que lorsqu'Instagram a renvoyé son lien et, si la page publique est lisible, que la légende y apparaît. Objectif : **au moins 3 publications réellement en ligne par jour de diffusion**, idéalement toutes celles prévues. La garde `watchdog.yml` (`engine/watchdog.py`) vérifie toutes les 15 min, en continu : en cas d'échec (refus Buffer/Instagram, post disparu, post bloqué), elle corrige et reprogramme automatiquement dans 10 min, 3 tentatives au maximum, sans doublon, et alerte si l'objectif du jour n'est pas atteint à 21 h. Bilan dans `data/state.json` → `watchdog`. Arrêt : variable `WATCHDOG = off` ou arrêt d'urgence.
+6. 0 € : aucun abonnement, aucune publicité payante ; aucun abonnement/like/commentaire/message automatisé ; aucun faux client ni faux témoignage.
+
 ## Publication via Buffer (offre gratuite)
 
 Meta refuse pour l'instant de créer une app avec un compte Facebook récent. Le moteur publie donc via l'**API GraphQL gratuite de Buffer** (`publisher: buffer` dans `config.yaml`) :
