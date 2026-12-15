@@ -215,6 +215,16 @@ class Buffer:
             self._cancelling = False
         return done
 
+    def cancel_one(self, post_id: str) -> bool:
+        """Garde de publication : retire UN post bloqué, seulement s'il est encore « scheduled » (jamais un post publié)."""
+        if (self.post_status(post_id) or {}).get("status") != "scheduled":
+            return False
+        self._cancelling = True
+        try:
+            return bool(self._delete([post_id]))
+        finally:
+            self._cancelling = False
+
     def _delete(self, ids: list[str]) -> list[str]:
         done = []
         for pid in ids:
