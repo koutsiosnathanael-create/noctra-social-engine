@@ -1,0 +1,64 @@
+name: Garde de publication NOCTRA (confirmation Instagram + relance sans doublon)
+
+# Règle permanente du 15/12/2026 : aucune publication n'est considérée comme réussie sans confirmation
+# effective sur Instagram ; en cas d'échec, correction et relance automatiques, sans doublon.
+# GitHub n'exécute pas les planifications (cron) de ce dépôt : la garde tourne donc en continu par relais —
+# chaque exécution surveille ~5 h 30 (un passage toutes les 15 min) puis lance la suivante.
+# Pour l'arrêter : variable de dépôt WATCHDOG = off (ou arrêt d'urgence « stop »).
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"   # redémarrage de secours si le relais s'interrompt (quand GitHub honore le cron)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+
+env:
+  DRY_RUN: ${{ vars.DRY_RUN || 'true' }}
+  BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID }}
+  BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
+  MEDIA_BASE_URL: https://koutsiosnathanael-create.github.io/noctra-social-engine
+  TZ: Europe/Brussels
+
+jobs:
+  watch:
+    if: vars.WATCHDOG != 'off'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Tests (doublons, zéro prix, garde de publication)
+        run: python -m pytest -q
+      - name: Surveiller les publications (toutes les 15 min)
+        run: |
+          git config user.name "noctra-social-engine"
+          git config user.email "actions@users.noreply.github.com"
+          end=$(( $(date +%s) + 19200 ))
+          while :; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python -m engine.main watch || echo "passage en erreur, nouvel essai dans 15 min"
+            git add data
+            if git commit -qm "Garde de publication $(date '+%F %H:%M')"; then
+              git push -q || { git fetch -q origin main && git rebase -q origin/main && git push -q; } || echo "état non enregistré, repris au passage suivant"
+            fi
+            [ $(( $(date +%s) + 900 )) -gt "$end" ] && break
+            sleep 900
+          done
+      - name: Relais (lance la garde suivante)
+        if: always() && vars.WATCHDOG != 'off'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          waiting=$(gh run list --workflow watchdog.yml --status queued --json databaseId -q 'length')
+          if [ "${waiting:-0}" = "0" ]; then gh workflow run watchdog.yml --ref main; else echo "relais déjà en file"; fi
