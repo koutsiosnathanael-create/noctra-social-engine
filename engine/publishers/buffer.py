@@ -122,6 +122,15 @@ class Buffer:
         q.append(now)
         self._ups = q
 
+    def list_posts(self, statuses: tuple[str, ...] = ("scheduled", "sending", "sent", "error"), first: int = 50) -> list[dict]:
+        """Publications récentes de la chaîne avec leur statut réel (contrôle anti-doublon avant relance)."""
+        self.discover()
+        st = ", ".join(s for s in statuses if s.isalpha() or s.replace("_", "").isalpha())
+        d = self.gql("query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: %d, input: {organizationId: $o, "
+                     "filter: {channelIds: $c, status: [%s]}}) { edges { node { id text dueAt status externalLink } } } }"
+                     % (int(first), st), {"o": self.org, "c": [self.channel]})
+        return [e["node"] for e in ((d.get("posts") or {}).get("edges") or []) if e.get("node")]
+
     def list_scheduled(self) -> list[dict]:
         """Publications encore programmées sur la chaîne (pour reprendre un lancement interrompu sans doublon)."""
         self.discover()
@@ -157,6 +166,11 @@ class Buffer:
         bad = commercial_amounts(text)
         if bad:   # directive permanente : aucun prix sur Instagram
             raise PriceBlocked(f"publication bloquée, prix détecté : {', '.join(bad)}")
+        if post_type != "story" and getattr(self, "strict_captions", True):
+            from engine.preflight import caption_problems
+            probs = caption_problems(text)
+            if probs:   # dernier verrou : hashtags, appel à l'action, maquette offerte, agencenoctra.com
+                raise BufferError(f"publication bloquée par le contrôle qualité : {'; '.join(probs)}")
         due = (datetime.now(timezone.utc) + timedelta(minutes=due_in)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         inp = {"text": text, "channelId": self.channel, "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": due, "assets": assets, "needsApproval": False,
