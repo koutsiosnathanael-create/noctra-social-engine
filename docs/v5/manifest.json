@@ -1,0 +1,126 @@
+{
+ "version": "v5",
+ "posts": [
+  {
+   "id": "v5-orvane-reel",
+   "titre": "v5-orvane-reel",
+   "format": "reel",
+   "caption": "Rénover avec précision. 🧱\n\nUn site de rénovation doit montrer le travail : des réalisations mises en scène comme dans un magazine d'architecture, et un avant/après qui convainc en un coup d'œil.\n\nConcept NOCTRA · entreprise fictive, créée pour illustrer notre savoir-faire.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#renovation #webdesign #creationsiteweb #architecture",
+   "due": "2026-12-15T15:30:00+01:00",
+   "position": 9,
+   "video": "docs/v5/posts/v5-orvane-reel.mp4",
+   "cover": "docs/v5/posts/v5-orvane-reel-couverture.jpg"
+  },
+  {
+   "id": "v5-international",
+   "titre": "v5-international",
+   "format": "carousel",
+   "caption": "Conçu à Liège. Pensé pour le monde. 🌍\n\nNOCTRA accompagne des entreprises en Belgique et à l'international, en français comme en anglais :\n• une direction artistique sur mesure\n• des sites pensés d'abord pour le mobile\n• un seul objectif : que vos visiteurs vous contactent\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#agenceweb #webdesign #creationsiteweb #liege",
+   "due": "2026-12-15T18:15:00+01:00",
+   "position": 8,
+   "images": [
+    "docs/v5/posts/v5-international-01.jpg",
+    "docs/v5/posts/v5-international-02.jpg",
+    "docs/v5/posts/v5-international-03.jpg",
+    "docs/v5/posts/v5-international-04.jpg",
+    "docs/v5/posts/v5-international-05.jpg"
+   ]
+  },
+  {
+   "id": "v5-orvane-cas",
+   "titre": "v5-orvane-cas",
+   "format": "carousel",
+   "caption": "Étude de cas · Orvane, rénovation & architecture intérieure\n\nBéton, lumière, précision. Une grille d'architecte, une typographie affirmée, un avant/après qui raconte chaque chantier.\n\nConcept NOCTRA · entreprise fictive, créée pour illustrer notre savoir-faire.\n\nVotre entreprise mérite un site à la hauteur de vos réalisations.\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#renovation #architectureinterieure #webdesign #creationsiteweb",
+   "due": "2026-12-15T20:45:00+01:00",
+   "position": 7,
+   "images": [
+    "docs/v5/posts/v5-orvane-cas-01.jpg",
+    "docs/v5/posts/v5-orvane-cas-02.jpg",
+    "docs/v5/posts/v5-orvane-cas-03.jpg",
+    "docs/v5/posts/v5-orvane-cas-04.jpg",
+    "docs/v5/posts/v5-orvane-cas-05.jpg",
+    "docs/v5/posts/v5-orvane-cas-06.jpg"
+   ]
+  },
+  {
+   "id": "v5-alba-reel",
+   "titre": "v5-alba-reel",
+   "format": "reel",
+   "caption": "Maison Alba — une table d'auteur, une soirée à la lueur des bougies. 🕯️\n\nPour un restaurant, le site doit donner faim avant même la réservation : lumière chaude, typographie éditoriale, photographie au service du goût.\n\nConcept NOCTRA · entreprise fictive, créée pour illustrer notre savoir-faire.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#restaurant #webdesign #creationsiteweb #directionartistique",
+   "due": "2026-12-16T12:15:00+01:00",
+   "position": 6,
+   "video": "docs/v5/posts/v5-alba-reel.mp4",
+   "cover": "docs/v5/posts/v5-alba-reel-couverture.jpg"
+  },
+  {
+   "id": "v5-manifeste-signatures",
+   "titre": "v5-manifeste-signatures",
+   "format": "carousel",
+   "caption": "Pas de modèles. Des signatures.\n\nRestaurant, rénovation, beauté, sport : chaque métier a ses codes, ses clients, ses émotions. Chaque site NOCTRA a donc sa propre palette, ses typographies et ses images.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#directionartistique #webdesign #agenceweb #creationsiteweb",
+   "due": "2026-12-16T18:15:00+01:00",
+   "position": 5,
+   "images": [
+    "docs/v5/posts/v5-manifeste-signatures-01.jpg"
+   ]
+  },
+  {
+   "id": "v5-alba-cas",
+   "titre": "v5-alba-cas",
+   "format": "carousel",
+   "caption": "Étude de cas · Maison Alba\n\nGlissez pour découvrir l'univers : palette charbon, cuivre et ivoire, typographie éditoriale, page d'accueil cinématographique et version mobile pensée d'abord pour le téléphone.\n\nConcept NOCTRA · entreprise fictive, créée pour illustrer notre savoir-faire.\n\nVotre restaurant mérite le même soin.\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#restaurant #webdesign #brandidentity #creationsiteweb",
+   "due": "2026-12-16T20:45:00+01:00",
+   "position": 4,
+   "images": [
+    "docs/v5/posts/v5-alba-cas-01.jpg",
+    "docs/v5/posts/v5-alba-cas-02.jpg",
+    "docs/v5/posts/v5-alba-cas-03.jpg",
+    "docs/v5/posts/v5-alba-cas-04.jpg",
+    "docs/v5/posts/v5-alba-cas-05.jpg",
+    "docs/v5/posts/v5-alba-cas-06.jpg"
+   ]
+  },
+  {
+   "id": "v5-maquette",
+   "titre": "v5-maquette",
+   "format": "carousel",
+   "caption": "Et si vous pouviez voir votre futur site avant de vous engager ?\n\nC'est exactement ce que nous proposons : une maquette personnalisée de votre site, conçue pour votre activité. Vous la découvrez, puis vous décidez librement.\n\n✓ Offerte\n✓ Sans engagement\n✓ Pensée pour ordinateur et mobile\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#maquetteofferte #creationsiteweb #webdesign #agenceweb",
+   "due": "2026-12-17T12:15:00+01:00",
+   "position": 3,
+   "images": [
+    "docs/v5/posts/v5-maquette-01.jpg"
+   ]
+  },
+  {
+   "id": "v5-methode",
+   "titre": "v5-methode",
+   "format": "carousel",
+   "caption": "La maquette offerte, en quatre temps 👇\n\n01 — On écoute votre métier et vos clients.\n02 — On dessine une direction artistique qui vous ressemble.\n03 — On construit les vraies pages de votre futur site.\n04 — Vous décidez. Sans engagement.\n\nGlissez pour découvrir chaque étape.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#maquetteofferte #webdesign #creationsiteweb #siteinternet",
+   "due": "2026-12-17T18:15:00+01:00",
+   "position": 2,
+   "images": [
+    "docs/v5/posts/v5-methode-01.jpg",
+    "docs/v5/posts/v5-methode-02.jpg",
+    "docs/v5/posts/v5-methode-03.jpg",
+    "docs/v5/posts/v5-methode-04.jpg",
+    "docs/v5/posts/v5-methode-05.jpg",
+    "docs/v5/posts/v5-methode-06.jpg"
+   ]
+  },
+  {
+   "id": "v5-manifeste",
+   "titre": "v5-manifeste",
+   "format": "reel",
+   "caption": "Un site ne se regarde pas. Il se ressent. ✦\n\nChez NOCTRA, chaque projet commence par une page blanche : votre métier, vos clients, votre caractère. Pas de modèle recyclé, une direction artistique pensée pour vous.\n\n👉 Votre maquette offerte et sans engagement : lien en bio · agencenoctra.com\n💬 Ou écrivez-nous « MAQUETTE » en message privé.\n\n#webdesign #creationsiteweb #directionartistique #agenceweb",
+   "due": "2026-12-17T20:45:00+01:00",
+   "position": 1,
+   "video": "docs/v5/posts/v5-manifeste.mp4",
+   "cover": "docs/v5/posts/v5-manifeste-couverture.jpg"
+  }
+ ],
+ "stories": [],
+ "epingles": [
+  "v5-maquette",
+  "v5-methode",
+  "v5-manifeste"
+ ]
+}
