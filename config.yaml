@@ -57,6 +57,7 @@ formats:
   single: 0.05
 
 strategy:
+  daily_v5_ready: false     # passe à true quand les gabarits quotidiens V5 sont livrés (jamais d'anciens visuels)
   instagram:
     days: [0, 1, 2, 3, 4, 5, 6]
     formats: {reel: 1.0, carousel: 1.0, demo: 1.0, single: 1.0}
