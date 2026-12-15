@@ -587,6 +587,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T16:31:28+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -686,7 +692,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 252
+    "requests": 253
   },
   "launch": {
     "done": {
@@ -806,14 +812,14 @@
         "due": "2026-12-15T16:30+01:00",
         "type": "post",
         "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
-        "checks": 3,
+        "checks": 4,
         "confirmed": "permalink"
       }
     }
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T16:16+00:00",
+    "at": "2026-12-15T16:31+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
@@ -856,5 +862,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "20a039fcd0eab7a5fd2b9588e4542f6332eb829b56922f2105efe90b3aa8f30a"
+  "_checksum": "843a995fd07918b6e1531411ac0d0d28e9ef0b3da7b6887eddb726ccbdc6a934"
 }
