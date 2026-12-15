@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parler à NOVA — noctra.</title>
+<meta name="description" content="Parlez à NOVA, l'assistante virtuelle de NOCTRA, 24h/24 : sites web premium, tarifs et maquette offerte.">
+<meta name="theme-color" content="#0a1230">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#eef2ff;--muted:#9aa7c7;--blue:#0866FF;--line:rgba(255,255,255,.10)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#060a1a;min-height:100%}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);
+    background:radial-gradient(120% 80% at 50% 0%,#1a2f6b 0%,#0c1636 45%,#060a1a 100%) no-repeat;
+    min-height:100%;display:flex;flex-direction:column;align-items:center;-webkit-font-smoothing:antialiased}
+  header{width:100%;max-width:560px;padding:22px 24px 0;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-weight:800;letter-spacing:-.05em;font-size:26px;color:#fff;text-decoration:none}
+  .logo span{color:var(--blue)}
+  .badge{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+  main{width:100%;max-width:560px;padding:36px 24px 28px;flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+  h1{font-size:clamp(30px,8vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.08}
+  .sub{margin-top:12px;color:var(--muted);font-size:16px;line-height:1.55;max-width:420px}
+  .orb-wrap{position:relative;margin:38px 0 18px;width:200px;height:200px}
+  .orb{position:absolute;inset:0;border-radius:50%;border:0;cursor:pointer;
+    background:radial-gradient(circle at 35% 30%,#6aa2ff 0%,#1d6bff 38%,#0a3cc2 70%,#061f6e 100%);
+    box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 20px 60px rgba(8,102,255,.45);
+    transition:transform .25s ease;display:flex;align-items:center;justify-content:center;color:#fff}
+  .orb:active{transform:scale(.97)}
+  .orb svg{width:56px;height:56px}
+  .ring{position:absolute;inset:-14px;border-radius:50%;border:1px solid rgba(120,170,255,.25);opacity:0}
+  .live .ring{animation:pulse 2.2s ease-out infinite}
+  .live .ring.r2{animation-delay:1.1s}
+  .speaking .orb{transform:scale(1.04)}
+  @keyframes pulse{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+  .status{min-height:24px;font-size:15px;color:#cfd9f5;font-weight:500}
+  .stop{margin-top:14px;display:none;background:transparent;color:#fff;border:1px solid var(--line);
+    padding:11px 22px;border-radius:999px;font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+  .live~.stop,.stop.show{display:inline-block}
+  .points{margin-top:34px;width:100%;display:grid;gap:10px;text-align:left}
+  .pt{border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.5;color:#dbe3fa}
+  .pt b{color:#fff;font-weight:600}
+  .cta{margin-top:22px;display:block;width:100%;text-align:center;background:#fff;color:#0a1230;text-decoration:none;
+    font-weight:800;padding:15px 18px;border-radius:14px;font-size:15px}
+  .legal{margin-top:22px;font-size:12px;line-height:1.6;color:var(--muted);text-align:left}
+  .legal a{color:#cfd9f5}
+  footer{padding:18px 24px 28px;font-size:12px;color:#6f7ca3}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="https://agencenoctra.com/?utm_source=instagram&utm_medium=social&utm_campaign=nova&utm_content=logo">noctra<span>.</span></a>
+  <span class="badge">Disponible 24h/24 · 7j/7</span>
+</header>
+
+<main>
+  <h1>Parlez à NOVA</h1>
+  <p class="sub">L'assistante virtuelle de NOCTRA répond à vos questions sur nos sites web, nos tarifs et la maquette offerte. En français et dans plusieurs autres langues.</p>
+
+  <div class="orb-wrap" id="wrap">
+    <span class="ring"></span><span class="ring r2"></span>
+    <button class="orb" id="orb" aria-label="Démarrer la conversation avec NOVA">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+    </button>
+  </div>
+  <p class="status" id="status">Touchez le micro pour commencer</p>
+  <button class="stop" id="stop">Terminer la conversation</button>
+
+  <div class="points">
+    <div class="pt"><b>NOVA est une intelligence artificielle.</b> Elle vous informe et peut noter votre demande ; un humain de NOCTRA reprend ensuite contact avec vous.</div>
+    <div class="pt"><b>Maquette offerte, sans engagement.</b> Voyez votre futur site avant de payer.</div>
+  </div>
+  <a class="cta" href="https://agencenoctra.com/maquette/?utm_source=instagram&utm_medium=social&utm_campaign=nova&utm_content=page">Demander ma maquette gratuite</a>
+
+  <p class="legal">En démarrant, vous autorisez l'accès à votre micro. La conversation est traitée par notre prestataire vocal (ElevenLabs) et peut être transcrite et enregistrée afin de traiter votre demande et d'améliorer le service. Vos coordonnées ne sont notées qu'avec votre accord et servent uniquement à vous recontacter. Ne communiquez aucune donnée sensible. Pour consulter ou effacer vos données : <a href="mailto:noctra.websolutions@gmail.com">noctra.websolutions@gmail.com</a>.</p>
+</main>
+
+<footer>© NOCTRA · Liège, Belgique · Clients worldwide</footer>
+
+<script type="module">
+  const AGENT_ID = "agent_8801m9fca3b7epktyctyd5m0zgp9";
+  const wrap = document.getElementById("wrap"), orb = document.getElementById("orb"),
+        statusEl = document.getElementById("status"), stopBtn = document.getElementById("stop");
+  let conv = null, busy = false;
+  const say = t => statusEl.textContent = t;
+  const reset = () => { wrap.classList.remove("live","speaking"); stopBtn.classList.remove("show"); conv = null; busy = false; };
+
+  orb.addEventListener("click", async () => {
+    if (conv || busy) return;
+    busy = true; say("Connexion à NOVA…");
+    try {
+      await navigator.mediaDevices.getUserMedia({ audio: true });
+      const { Conversation } = await import("https://cdn.jsdelivr.net/npm/@elevenlabs/client/+esm");
+      conv = await Conversation.startSession({
+        agentId: AGENT_ID,
+        connectionType: "webrtc",
+        onConnect: () => { wrap.classList.add("live"); stopBtn.classList.add("show"); say("NOVA vous écoute…"); busy = false; },
+        onDisconnect: () => { say("Conversation terminée. Merci !"); reset(); },
+        onError: e => { console.error(e); say("Connexion impossible pour le moment. Réessayez ou écrivez-nous."); reset(); },
+        onModeChange: m => { const s = m && m.mode === "speaking"; wrap.classList.toggle("speaking", s); if (conv) say(s ? "NOVA parle…" : "NOVA vous écoute…"); }
+      });
+    } catch (e) {
+      console.error(e);
+      say(e && e.name === "NotAllowedError" ? "Autorisez le micro pour parler à NOVA." : "Connexion impossible pour le moment. Réessayez ou écrivez-nous.");
+      reset();
+    }
+  });
+  stopBtn.addEventListener("click", async () => { if (conv) await conv.endSession(); });
+</script>
+</body>
+</html>
