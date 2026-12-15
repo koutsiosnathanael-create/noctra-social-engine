@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("Europe/Brussels")
 
 ROOT = Path(__file__).resolve().parents[2]
-KIT = ROOT / "docs" / "launch"
+KIT = ROOT / "docs" / "v5"          # kit de lancement V5 (direction artistique premium, zéro prix)
 ALLOWED_PRICES = {"490", "790", "1 290", "592,90", "955,90", "1 560,90", "29", "59", "129"}
 
 
@@ -136,6 +136,10 @@ def schedule_posts(api, st: dict, url, now=None, spacing=45, log=print) -> list:
         if bad:
             raise RuntimeError(f"{item['id']} bloqué par le contrôle qualité : {bad}")
         due = start + timedelta(minutes=spacing * i)
+        if item.get("due"):                    # V5 : diffusion espacée sur plusieurs jours, horaire fixé dans le manifeste
+            due = datetime.fromisoformat(item["due"])
+            if due < now + timedelta(minutes=10):
+                due = now + timedelta(minutes=10 + 20 * i)
         due_in = max((due - now).total_seconds() / 60, 2)
         if item["format"] == "reel":
             r = api.publish("reel", item["caption"], [], url(item["video"]), due_in=due_in)
