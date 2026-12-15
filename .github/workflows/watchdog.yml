@@ -1,19 +1,24 @@
-name: Garde de publication NOCTRA (confirmation Instagram + relance sans doublon)
+name: Garde de publication NOCTRA
 
-# Règle permanente du 15/12/2026 : aucune publication n'est considérée comme réussie sans confirmation
-# effective sur Instagram ; en cas d'échec, correction et relance automatiques, sans doublon.
-# GitHub n'exécute pas les planifications (cron) de ce dépôt : la garde tourne donc en continu par relais —
-# chaque exécution surveille ~5 h 30 (un passage toutes les 15 min) puis lance la suivante.
-# Pour l'arrêter : variable de dépôt WATCHDOG = off (ou arrêt d'urgence « stop »).
+# Règles permanentes (15/12/2026) : aucune publication n'est réussie sans confirmation effective sur Instagram ;
+# échec → statut réel vérifié, correction et relance automatiques, sans doublon ; au moins 3 publications en ligne
+# par jour de diffusion ; bilan quotidien (liens, statistiques, erreurs) en commentaire de l'issue « Rapports ».
+#
+# Fonctionnement, sans ordinateur allumé : GitHub n'exécute pas les planifications (cron) de ce dépôt.
+# La garde tourne donc en continu par RELAIS : un relais dure ~5 h 20 et fait un passage de contrôle toutes les
+# 15 minutes (le premier dès son démarrage), puis lance le relais suivant (engine/relay.py).
+# Anti-boucle : un relais ne passe la main qu'après 4 h minimum, jamais si une autre garde existe, plafond de
+# 8 exécutions par 24 h. Un relais en double s'arrête aussitôt. Arrêt : variable de dépôt WATCHDOG = off.
 
 on:
   schedule:
-    - cron: "23 */2 * * *"   # redémarrage de secours si le relais s'interrompt (quand GitHub honore le cron)
+    - cron: "23 */2 * * *"   # filet de sécurité si GitHub honore un jour le cron (sans effet si une garde tourne)
   workflow_dispatch:
 
 permissions:
   contents: write
   actions: write
+  issues: write
 
 concurrency:
   group: watchdog
@@ -25,47 +30,56 @@ env:
   BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID }}
   BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
   MEDIA_BASE_URL: https://koutsiosnathanael-create.github.io/noctra-social-engine
+  WATCHDOG: ${{ vars.WATCHDOG }}
+  GITHUB_TOKEN: ${{ github.token }}
   TZ: Europe/Brussels
 
 jobs:
   watch:
     if: vars.WATCHDOG != 'off'
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
+      - name: Garde unique (anti-doublon d'exécution)
+        id: guard
+        run: python3 -m engine.relay guard
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.duplicate == 'false'
         with: { python-version: "3.12", cache: pip }
-      - run: pip install -r requirements.txt
-      - name: Tests (doublons, zéro prix, garde de publication)
-        run: python -m pytest -q -k "watchdog or price or buffer or launch"
-      - name: Surveiller les publications (toutes les 15 min)
-        id: loop
+      - name: Installer (ffmpeg pour le contrôle des vidéos)
+        if: steps.guard.outputs.duplicate == 'false'
+        run: |
+          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          for i in 1 2 3; do pip install -q -r requirements.txt && break; sleep 30; done
+      - name: Tests complets (doublons, zéro prix, qualité, anti-fuite, anti-boucle)
+        id: tests
+        if: steps.guard.outputs.duplicate == 'false'
+        continue-on-error: true      # un test en échec passe la garde en mode prudent (contrôle sans relance) + alerte
+        run: python -m pytest -q
+      - name: Garde (un passage toutes les 15 min pendant ~5 h 20)
+        if: steps.guard.outputs.duplicate == 'false' && !cancelled()
+        env:
+          TESTS_OUTCOME: ${{ steps.tests.outcome }}
         run: |
           git config user.name "noctra-social-engine"
           git config user.email "actions@users.noreply.github.com"
           end=$(( $(date +%s) + 19200 ))
           while :; do
             git fetch -q origin main && git reset -q --hard origin/main
-            python -m engine.main watch || echo "passage en erreur, nouvel essai dans 15 min"
-            git add data
-            if git commit -qm "Garde de publication $(date '+%F %H:%M')"; then
-              git push -q || { git fetch -q origin main && git rebase -q origin/main && git push -q; } || echo "état non enregistré, repris au passage suivant"
+            timeout 600 python -m engine.main watch || echo "passage en erreur : nouvel essai dans 15 min"
+            git add data reports
+            if python -m engine.secretscan --staged; then
+              if git commit -qm "Garde de publication $(date '+%F %H:%M')"; then
+                git push -q || { git fetch -q origin main && git rebase -q origin/main && git push -q; } || echo "état non enregistré, repris au passage suivant"
+              fi
+            else
+              git reset -q && echo "⛔ enregistrement annulé : secret détecté"
             fi
             [ $(( $(date +%s) + 900 )) -gt "$end" ] && break
             sleep 900
           done
-          echo "full=true" >> "$GITHUB_OUTPUT"
-      - name: Relais (lance la garde suivante)
-        # uniquement après un cycle complet (~5 h 20) : jamais de relance en boucle sur un échec
-        if: steps.loop.outputs.full == 'true' && vars.WATCHDOG != 'off'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          since=$(date -u -d '-3 hours' +%Y-%m-%dT%H:%M:%SZ)
-          recent=$(gh run list --workflow watchdog.yml --limit 20 --json createdAt -q "[.[] | select(.createdAt > \"$since\")] | length")
-          waiting=$(gh run list --workflow watchdog.yml --status queued --json databaseId -q 'length')
-          if [ "${waiting:-0}" != "0" ]; then echo "relais déjà en file"
-          elif [ "${recent:-0}" -gt 2 ]; then echo "trop d'exécutions récentes ($recent) : relais suspendu par sécurité"; exit 1
-          else gh workflow run watchdog.yml --ref main; fi
+      - name: Relais suivant (au plus 1 toutes les 4 h, jamais en double)
+        if: ${{ !cancelled() && steps.guard.outputs.duplicate != 'true' }}
+        run: python3 -m engine.relay handoff
