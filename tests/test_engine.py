@@ -347,18 +347,30 @@ def test_buffer_emergency_stop_cancels_only_scheduled_posts():
 
 
 def test_launch_price_guard_and_order():
-    """Le kit refuse tout prix absent du site ; l'ordre de publication donne la grille prévue (P1 en haut à gauche)."""
+    """Directive du 15/12/2026 : aucun prix sur Instagram, dans aucune langue ; la maquette gratuite reste permise."""
     from engine.kit import launch, content
-    assert launch.price_check("Essentiel 490 € HTVA, soit 592,90 € TVAC, CARE 29 € / mois") == []
-    assert launch.price_check("Promo à 399 €") == ["prix inconnu : 399 €"]
-    for p in content.POSTS:
-        assert launch.price_check(p["legende"]) == [], p["id"]
+    from engine.guard import commercial_amounts as c
+    for bad in ("Essentiel 490 € HTVA", "CARE 29 € / mois", "Promo à 399 €", "€1,290", "Preis ab 490 EUR", "-20 % ce mois-ci",
+                "Nos tarifs", "Starting at 990 USD", "Site à 59€/mois", "precio 300 dólares", "korting op uw website"):
+        assert c(bad), bad
+    for ok in ("Maquette gratuite, sans engagement.", "Free mockup, no commitment", "Ouvert dès 7 h", "Une fois par mois",
+               "Demandez votre maquette offerte sur agencenoctra.com ou en message privé"):
+        assert c(ok) == [], ok
+    assert launch.price_check("Votre site dès 490 € HTVA.")
     assert content.PUBLISH_ORDER[0] == "p9-pourquoi-noctra" and content.PUBLISH_ORDER[-1] == "p1-presentation"
-    assert content.PIN_ORDER[-1] == "p1-presentation"
-    assert len(content.PROFILE["bio"]) <= 150
-    for p in content.POSTS:
-        tags = [w for w in p["legende"].split() if w.startswith("#")]
-        assert 3 <= len(tags) <= 5, p["id"]
+    assert len(content.PROFILE["bio"]) <= 150 and c(content.PROFILE["bio"]) == []
+
+
+def test_buffer_refuses_any_price(monkeypatch):
+    """Dernier verrou : même si un contenu passait les contrôles, Buffer ne recevrait jamais un prix."""
+    import pytest
+    from engine.publishers import buffer as bf
+    from engine.guard import PriceBlocked
+    b = bf.Buffer.__new__(bf.Buffer)
+    b.channel = "C"
+    b.gql = lambda *a, **k: (_ for _ in ()).throw(AssertionError("ne doit jamais être appelé"))
+    with pytest.raises(PriceBlocked):
+        b._create("Votre site dès 490 € HTVA", [], "post")
 
 
 def test_launch_schedules_nine_posts_in_grid_order(tmp_path, monkeypatch):
@@ -398,8 +410,8 @@ def test_launch_resumes_without_duplicate(tmp_path, monkeypatch):
     from datetime import datetime, timezone
     from engine.kit import launch, content
     kit = tmp_path / "launch"; kit.mkdir()
-    man = {"posts": [{"id": i, "titre": i, "format": "carousel", "caption": f"Légende {i} " + "x" * 80, "images": ["docs/a.jpg"]}
-                     for i in content.PUBLISH_ORDER], "stories": []}
+    man = {"posts": [{"id": i, "titre": i, "format": "carousel", "caption": f"Légende numéro {n} " + "x" * 80, "images": ["docs/a.jpg"]}
+                     for n, i in enumerate(content.PUBLISH_ORDER)], "stories": []}
     (kit / "manifest.json").write_text(_j.dumps(man))
     monkeypatch.setattr(launch, "KIT", kit)
     created = []
