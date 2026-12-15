@@ -135,6 +135,11 @@ def schedule_posts(api, st: dict, url, now=None, spacing=45, log=print) -> list:
         bad = price_check(item["caption"])
         if bad:
             raise RuntimeError(f"{item['id']} bloqué par le contrôle qualité : {bad}")
+        if item["id"].startswith("v5-"):          # V5 : contrôle complet (légende, hashtags, visuels, doublons)
+            from engine.preflight import post_problems
+            probs = post_problems(item, man["posts"])
+            if probs:
+                raise RuntimeError(f"{item['id']} bloqué par le contrôle qualité : {'; '.join(probs)}")
         due = start + timedelta(minutes=spacing * i)
         if item.get("due"):                    # V5 : diffusion espacée sur plusieurs jours, horaire fixé dans le manifeste
             due = datetime.fromisoformat(item["due"])
