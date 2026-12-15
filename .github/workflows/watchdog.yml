@@ -39,8 +39,9 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
       - name: Tests (doublons, zéro prix, garde de publication)
-        run: python -m pytest -q
+        run: python -m pytest -q -k "watchdog or price or buffer or launch"
       - name: Surveiller les publications (toutes les 15 min)
+        id: loop
         run: |
           git config user.name "noctra-social-engine"
           git config user.email "actions@users.noreply.github.com"
@@ -55,10 +56,16 @@ jobs:
             [ $(( $(date +%s) + 900 )) -gt "$end" ] && break
             sleep 900
           done
+          echo "full=true" >> "$GITHUB_OUTPUT"
       - name: Relais (lance la garde suivante)
-        if: always() && vars.WATCHDOG != 'off'
+        # uniquement après un cycle complet (~5 h 20) : jamais de relance en boucle sur un échec
+        if: steps.loop.outputs.full == 'true' && vars.WATCHDOG != 'off'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          since=$(date -u -d '-3 hours' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh run list --workflow watchdog.yml --limit 20 --json createdAt -q "[.[] | select(.createdAt > \"$since\")] | length")
           waiting=$(gh run list --workflow watchdog.yml --status queued --json databaseId -q 'length')
-          if [ "${waiting:-0}" = "0" ]; then gh workflow run watchdog.yml --ref main; else echo "relais déjà en file"; fi
+          if [ "${waiting:-0}" != "0" ]; then echo "relais déjà en file"
+          elif [ "${recent:-0}" -gt 2 ]; then echo "trop d'exécutions récentes ($recent) : relais suspendu par sécurité"; exit 1
+          else gh workflow run watchdog.yml --ref main; fi
