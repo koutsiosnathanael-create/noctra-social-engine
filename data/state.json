@@ -113,6 +113,34 @@
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
       "metrics_at": "2026-12-15T14:46+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-diagnostic",
+      "base_key": "launch-v5-diagnostic",
+      "theme": "lancement",
+      "sector": null,
+      "format": "carousel",
+      "title": "v5-diagnostic",
+      "text": "Votre site internet vous fait-il perdre des clients ? 4 signes qui ne trompent pas 👇\n\n1. Il est difficile à lire sur téléphone\n2. On ne comprend pas votre métier en 5 secondes\n3. Aucun bouton évident ",
+      "fingerprint": "launch-v5-diagnostic",
+      "images": [
+        "docs/v5/posts/v5-diagnostic-01.jpg",
+        "docs/v5/posts/v5-diagnostic-02.jpg",
+        "docs/v5/posts/v5-diagnostic-03.jpg",
+        "docs/v5/posts/v5-diagnostic-04.jpg",
+        "docs/v5/posts/v5-diagnostic-05.jpg",
+        "docs/v5/posts/v5-diagnostic-06.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-15",
+      "slot": "16:34",
+      "platform": "instagram",
+      "id": "6b212bf9189bd94cb90f371e",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/p/Dg-XGcpERzu/"
     }
   ],
   "simulations": [
@@ -541,6 +569,12 @@
       "cmd": "watch",
       "calls": 2,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T15:46:15+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -640,7 +674,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 249
+    "requests": 250
   },
   "launch": {
     "done": {
@@ -756,16 +790,18 @@
       },
       "v5-diagnostic": {
         "buffer_id": "6b212bf9189bd94cb90f371e",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-15T16:30+01:00",
         "type": "post",
-        "link": null
+        "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
+        "checks": 1,
+        "confirmed": "permalink"
       }
     }
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T15:31+00:00",
+    "at": "2026-12-15T15:46+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
@@ -781,6 +817,11 @@
         "id": "v5-trois-secondes",
         "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
         "how": "permalink"
+      },
+      {
+        "id": "v5-diagnostic",
+        "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
+        "how": "permalink"
       }
     ],
     "pending": [
@@ -793,11 +834,6 @@
         "id": "v5-alba-reel",
         "status": "scheduled",
         "due": "2026-12-15T20:45+01:00"
-      },
-      {
-        "id": "v5-diagnostic",
-        "status": "scheduled",
-        "due": "2026-12-15T16:30+01:00"
       }
     ],
     "failed": []
@@ -808,5 +844,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "11b47d3d39eafb1a4347da3729cbac964c213c2a8cb894a17cc5ec6396992461"
+  "_checksum": "47bafc5c84b2f933cf039d52eb62b8dcc49ab86519eac306577510f2ec3e5be3"
 }
