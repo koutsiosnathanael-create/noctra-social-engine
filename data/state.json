@@ -46,6 +46,29 @@
       "metrics": {},
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-trois-secondes",
+      "base_key": "launch-v5-trois-secondes",
+      "theme": "lancement",
+      "sector": null,
+      "format": "reel",
+      "title": "v5-trois-secondes",
+      "text": "Votre site a quelques secondes pour convaincre. Pas une de plus. ⏱️\n\nLent, daté, illisible sur téléphone : le visiteur repart chez un concurrent. Clair, rapide et premium : il vous appelle. La créatio",
+      "fingerprint": "launch-v5-trois-secondes",
+      "images": [
+        "docs/v5/posts/v5-trois-secondes-couverture.jpg"
+      ],
+      "video": "docs/v5/posts/v5-trois-secondes.mp4",
+      "date": "2026-12-15",
+      "slot": "13:26",
+      "platform": "instagram",
+      "id": "6b212bf1c4522cd6ff04e222",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/"
     }
   ],
   "simulations": [
@@ -414,6 +437,12 @@
       "cmd": "watch",
       "calls": 2,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T13:43:14+00:00",
+      "cmd": "watch",
+      "calls": 3,
+      "published": 0
     }
   ],
   "doctor": {
@@ -513,7 +542,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 229
+    "requests": 232
   },
   "launch": {
     "done": {
@@ -557,7 +586,7 @@
         "due": "2026-12-15T11:47+00:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-        "checks": 1,
+        "checks": 2,
         "confirmed": "permalink"
       },
       "v5-international": {
@@ -622,7 +651,7 @@
         "due": "2026-12-15T13:25+01:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-        "checks": 1,
+        "checks": 2,
         "confirmed": "permalink"
       },
       "v5-diagnostic": {
@@ -636,7 +665,7 @@
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T13:28+00:00",
+    "at": "2026-12-15T13:43+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
@@ -673,5 +702,10 @@
     ],
     "failed": []
   },
-  "_checksum": "c82c49e86b6c0b8e4689ef3867878ff13ca79b3e18209de24b09097518ebc6cd"
+  "health": {
+    "day": "2026-12-15",
+    "buffer": "ok (17 publications lues)"
+  },
+  "audit_day": "2026-12-15",
+  "_checksum": "1e65343aa7f155b4ebb77869737e3ad2b964b00624ee5abf7c3affc936f35e53"
 }

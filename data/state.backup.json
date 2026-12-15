@@ -408,6 +408,12 @@
       "cmd": "publish",
       "calls": 10,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T13:28:09+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -507,7 +513,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 227
+    "requests": 229
   },
   "launch": {
     "done": {
@@ -550,7 +556,9 @@
         "status": "sent",
         "due": "2026-12-15T11:47+00:00",
         "type": "reel",
-        "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/"
+        "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-international": {
         "buffer_id": "6b212699189bd94cb90d3dec",
@@ -610,10 +618,12 @@
       },
       "v5-trois-secondes": {
         "buffer_id": "6b212bf1c4522cd6ff04e222",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-15T13:25+01:00",
         "type": "reel",
-        "link": null
+        "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-diagnostic": {
         "buffer_id": "6b212bf9189bd94cb90f371e",
@@ -624,5 +634,44 @@
       }
     }
   },
-  "_checksum": "a88a57b5e32770481796d923d5ae970e361e38a27e678c974b60c7a3b42aec4e"
+  "watchdog": {
+    "date": "2026-12-15",
+    "at": "2026-12-15T13:28+00:00",
+    "confirmed": [
+      {
+        "id": "v5-orvane-reel",
+        "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
+        "how": "permalink"
+      },
+      {
+        "id": "v5-trois-secondes",
+        "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
+        "how": "permalink"
+      }
+    ],
+    "pending": [
+      {
+        "id": "v5-international",
+        "status": "scheduled",
+        "due": "2026-12-15T15:00+01:00"
+      },
+      {
+        "id": "v5-orvane-cas",
+        "status": "scheduled",
+        "due": "2026-12-15T18:15+01:00"
+      },
+      {
+        "id": "v5-alba-reel",
+        "status": "scheduled",
+        "due": "2026-12-15T20:45+01:00"
+      },
+      {
+        "id": "v5-diagnostic",
+        "status": "scheduled",
+        "due": "2026-12-15T16:30+01:00"
+      }
+    ],
+    "failed": []
+  },
+  "_checksum": "c82c49e86b6c0b8e4689ef3867878ff13ca79b3e18209de24b09097518ebc6cd"
 }
