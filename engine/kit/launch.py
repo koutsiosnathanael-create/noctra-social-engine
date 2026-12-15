@@ -21,9 +21,9 @@ def manifest() -> dict:
 
 
 def price_check(text: str) -> list[str]:
-    """Tout montant en euros cité doit exister sur agencenoctra.com/tarifs."""
-    found = re.findall(r"(\d{1,3}(?: \d{3})*(?:,\d{2})?)\s?€", text.replace(" ", " ").replace(" ", " "))
-    return [f"prix inconnu : {p} €" for p in found if p not in ALLOWED_PRICES]
+    """Directive du 15/12/2026 : aucun prix sur Instagram (bloque tout montant, devise ou promotion)."""
+    from engine.guard import commercial_amounts
+    return [f"prix interdit : {p}" for p in commercial_amounts(text)]
 
 
 def _wait_sent(api, pid: str, timeout=900) -> dict:
