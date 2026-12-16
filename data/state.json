@@ -728,6 +728,24 @@
       "cmd": "publish",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T05:07:05+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-16T05:07:06+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-16T05:07:06+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -766,7 +784,7 @@
       [
         "OK",
         "État (state.json)",
-        "6 publications, somme de contrôle présente"
+        "7 publications, somme de contrôle présente"
       ],
       [
         "OK",
@@ -786,7 +804,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "262 requêtes utilisées (plafond moteur 2 400)"
+        "268 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -999,5 +1017,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "05f6adfaf41a17954d687a02342bd5da825150d247b867076678aa107fc838cb"
+  "_checksum": "da4b097a92855f703a6bcfa5a2fc47effdae029192bb3f837221e33d23a68144"
 }
