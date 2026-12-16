@@ -746,6 +746,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T05:07:27+00:00",
+      "cmd": "publish",
+      "calls": 5,
+      "published": 0
     }
   ],
   "doctor": {
@@ -845,7 +851,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 268
+    "requests": 273
   },
   "launch": {
     "done": {
@@ -1017,5 +1023,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "da4b097a92855f703a6bcfa5a2fc47effdae029192bb3f837221e33d23a68144"
+  "_checksum": "3ec3d1b7d526629b16defdca5ccf4e0db37ddad472e35df04a68adb2869ed63a"
 }
