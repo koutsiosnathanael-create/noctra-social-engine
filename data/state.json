@@ -169,6 +169,29 @@
       "metrics": {},
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-jWqOFIi5/"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-alba-reel",
+      "base_key": "launch-v5-alba-reel",
+      "theme": "lancement",
+      "sector": null,
+      "format": "reel",
+      "title": "v5-alba-reel",
+      "text": "Site internet pour restaurant : donnez faim avant même la réservation. 🕯️\n\nMaison Alba, table d'auteur. Lumière chaude, typographie éditoriale, photographie au service du goût et réservation simple su",
+      "fingerprint": "launch-v5-alba-reel",
+      "images": [
+        "docs/v5/posts/v5-alba-reel-couverture.jpg"
+      ],
+      "video": "docs/v5/posts/v5-alba-reel.mp4",
+      "date": "2026-12-15",
+      "slot": "20:45",
+      "platform": "instagram",
+      "id": "6b21269ff070017933bb1ef4",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/"
     }
   ],
   "simulations": [
@@ -699,6 +722,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T02:56:08+00:00",
+      "cmd": "publish",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -798,7 +827,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 262
+    "requests": 268
   },
   "launch": {
     "done": {
@@ -865,10 +894,10 @@
       },
       "v5-alba-reel": {
         "buffer_id": "6b21269ff070017933bb1ef4",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-15T20:45+01:00",
         "type": "reel",
-        "link": null
+        "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/"
       },
       "v5-manifeste-signatures": {
         "buffer_id": "6b2126a0f7584df732e959ce",
@@ -970,5 +999,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "0f84a1d3831f81798ce2bc4a7cc2e5e79840bf67d2f10c8b9e02a8cd96d6ad74"
+  "_checksum": "05f6adfaf41a17954d687a02342bd5da825150d247b867076678aa107fc838cb"
 }

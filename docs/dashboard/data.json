@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "mode": "production",
  "paused": null,
  "kpis": {
@@ -7,16 +7,9 @@
   "profile_30d": 0,
   "clicks_30d": 0,
   "views_30d": 0,
-  "posts_30d": 3
+  "posts_30d": 6
  },
  "series": [
-  {
-   "date": "2026-11-16",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-11-17",
    "posts": 0,
@@ -215,7 +208,14 @@
   },
   {
    "date": "2026-12-15",
-   "posts": 3,
+   "posts": 6,
+   "leads": 0,
+   "profile": 0,
+   "views": 0
+  },
+  {
+   "date": "2026-12-16",
+   "posts": 0,
    "leads": 0,
    "profile": 0,
    "views": 0
@@ -223,7 +223,7 @@
  ],
  "formats": {
   "reel": {
-   "posts": 2,
+   "posts": 3,
    "views": 0,
    "shares": 0,
    "saved": 0,
@@ -231,7 +231,7 @@
    "score": 0.0
   },
   "carousel": {
-   "posts": 1,
+   "posts": 3,
    "views": 0,
    "shares": 0,
    "saved": 0,
@@ -269,6 +269,42 @@
    "format": "carousel",
    "title": "v5-international",
    "slot": "15:11",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
+   "date": "2026-12-15",
+   "format": "carousel",
+   "title": "v5-diagnostic",
+   "slot": "16:34",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
+   "date": "2026-12-15",
+   "format": "carousel",
+   "title": "v5-orvane-cas",
+   "slot": "18:21",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
+   "date": "2026-12-15",
+   "format": "reel",
+   "title": "v5-alba-reel",
+   "slot": "20:45",
    "views": 0,
    "shares": 0,
    "saved": 0,
