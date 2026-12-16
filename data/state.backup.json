@@ -675,10 +675,28 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-15T19:02:05+00:00",
+      "cmd": "watch",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-16T02:55:52+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-16T02:55:52+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "rows": [
       [
         "OK",
@@ -713,7 +731,7 @@
       [
         "OK",
         "État (state.json)",
-        "2 publications, somme de contrôle présente"
+        "6 publications, somme de contrôle présente"
       ],
       [
         "OK",
@@ -733,7 +751,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "217 requêtes utilisées (plafond moteur 2 400)"
+        "262 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -903,7 +921,7 @@
   },
   "watchdog": {
     "date": "2026-12-15",
-    "at": "2026-12-15T18:47+00:00",
+    "at": "2026-12-15T19:02+00:00",
     "confirmed": [
       {
         "id": "v5-orvane-reel",
@@ -946,5 +964,5 @@
   },
   "audit_day": "2026-12-15",
   "leads_status": "flux du site non configuré",
-  "_checksum": "c86f3c9fcac49949c1db7cf0417af676caf6e86ce3a4a62a596ad5fdaab368f3"
+  "_checksum": "c44d8ad834f53dedc4e8eeaa57892d40a853e02f402e56af45e551fc14a52b22"
 }
