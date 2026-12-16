@@ -1081,6 +1081,12 @@
       "cmd": "watch",
       "calls": 2,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T20:01:38+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1180,7 +1186,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 296
+    "requests": 298
   },
   "launch": {
     "done": {
@@ -1269,7 +1275,7 @@
         "due": "2026-12-16T18:15+01:00",
         "type": "post",
         "link": "https://www.instagram.com/p/DhBIub7mwq6/",
-        "checks": 4,
+        "checks": 5,
         "confirmed": "permalink"
       },
       "v5-maquette": {
@@ -1278,7 +1284,7 @@
         "due": "2026-12-16T20:45+01:00",
         "type": "post",
         "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
-        "checks": 1,
+        "checks": 2,
         "confirmed": "permalink"
       },
       "v5-methode": {
@@ -1317,7 +1323,7 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T19:46+00:00",
+    "at": "2026-12-16T20:01+00:00",
     "confirmed": [
       {
         "id": "v5-manifeste-signatures",
@@ -1344,5 +1350,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "6cbe37f7b3515210fdbaf348df42697a1123b65d636151f6ed23d4b5cb67d88c"
+  "_checksum": "cdc55a178cabe6a15987c4f43120e17fb3dd8f030c21e3c4516a120e310e6467"
 }
