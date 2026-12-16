@@ -994,6 +994,12 @@
       "cmd": "prepare",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T17:56:32+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1254,5 +1260,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "76af6cb07180aa9209b2635b3fc19de8b67b8c70b9da9f0e5b6437cad6572930"
+  "_checksum": "e878f2b3ba16c340092d2afe2c6429f89e570a1097d15fe288fd510b89dea8ea"
 }
