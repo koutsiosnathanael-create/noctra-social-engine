@@ -1134,6 +1134,12 @@
       "cmd": "watch",
       "calls": 2,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T20:46:52+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1233,7 +1239,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 302
+    "requests": 303
   },
   "launch": {
     "done": {
@@ -1331,7 +1337,7 @@
         "due": "2026-12-16T20:45+01:00",
         "type": "post",
         "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
-        "checks": 4,
+        "checks": 5,
         "confirmed": "permalink"
       },
       "v5-methode": {
@@ -1370,7 +1376,7 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T20:31+00:00",
+    "at": "2026-12-16T20:46+00:00",
     "confirmed": [
       {
         "id": "v5-manifeste-signatures",
@@ -1398,5 +1404,5 @@
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "b7e03073988ac134b50c3ebda493f1b284c323456dad199727aa4acae5e8218d"
+  "_checksum": "ab64c7a2dd9c07d349aa0d12b544517810ce190f69145d84f44f537a7bf5e2dd"
 }
