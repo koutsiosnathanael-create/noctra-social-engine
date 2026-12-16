@@ -875,6 +875,12 @@
       "cmd": "daily-report",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T09:04:38+00:00",
+      "cmd": "watch",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1105,7 +1111,7 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T08:49+00:00",
+    "at": "2026-12-16T09:04+00:00",
     "confirmed": [],
     "pending": [
       {
@@ -1132,5 +1138,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "50742f993b895ef84b999e00df787ce6046acd9915bb4fa8cb8790b77654413f"
+  "_checksum": "ae816a1a3f8f80c67f2c09046013e64dbd5a181afa1a07e9c547fd9176099dea"
 }

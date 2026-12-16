@@ -30,7 +30,7 @@
       "leads": 0,
       "buffer_status": "sent",
       "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614",
-      "metrics_at": "2026-12-15T14:46+00:00"
+      "metrics_at": "2026-12-16T08:58+00:00"
     },
     {
       "kind": "post",
@@ -52,11 +52,20 @@
       "id": "6b212695f7584df732e955f4",
       "dry_run": false,
       "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "engagementRate": 33.33,
+        "views": 4,
+        "shares": 0,
+        "saved": 0,
+        "total_watch": 0.93,
+        "avg_watch": 11.16,
+        "reach": 3,
         "buffer_status": "sent"
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-      "metrics_at": "2026-12-15T14:46+00:00"
+      "metrics_at": "2026-12-16T08:58+00:00"
     },
     {
       "kind": "post",
@@ -78,11 +87,20 @@
       "id": "6b212bf1c4522cd6ff04e222",
       "dry_run": false,
       "metrics": {
+        "likes": 1,
+        "comments": 0,
+        "engagementRate": 25,
+        "views": 4,
+        "shares": 0,
+        "saved": 0,
+        "total_watch": 0.75,
+        "avg_watch": 7.49,
+        "reach": 4,
         "buffer_status": "sent"
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-      "metrics_at": "2026-12-15T14:46+00:00"
+      "metrics_at": "2026-12-16T08:58+00:00"
     },
     {
       "kind": "post",
@@ -108,11 +126,19 @@
       "id": "6b212699189bd94cb90d3dec",
       "dry_run": false,
       "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2,
+        "shares": 0,
+        "saved": 0,
+        "follows": 0,
+        "reach": 1,
         "buffer_status": "sent"
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
-      "metrics_at": "2026-12-15T14:46+00:00"
+      "metrics_at": "2026-12-16T08:58+00:00"
     },
     {
       "kind": "post",
@@ -138,9 +164,20 @@
       "platform": "instagram",
       "id": "6b212bf9189bd94cb90f371e",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 2,
+        "shares": 0,
+        "saved": 0,
+        "follows": 0,
+        "reach": 1,
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/p/Dg-XGcpERzu/"
+      "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
+      "metrics_at": "2026-12-16T08:58+00:00"
     },
     {
       "kind": "post",
@@ -166,9 +203,20 @@
       "platform": "instagram",
       "id": "6b21269ef070017933bb1eaf",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "saved": 0,
+        "follows": 0,
+        "reach": 0,
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/p/Dg-jWqOFIi5/"
+      "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
+      "metrics_at": "2026-12-16T08:58+00:00"
     },
     {
       "kind": "post",
@@ -189,9 +237,12 @@
       "platform": "instagram",
       "id": "6b21269ff070017933bb1ef4",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/"
+      "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/",
+      "metrics_at": "2026-12-16T08:58+00:00"
     }
   ],
   "simulations": [
@@ -818,6 +869,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T08:58:10+00:00",
+      "cmd": "daily-report",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -917,7 +974,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 280
+    "requests": 281
   },
   "launch": {
     "done": {
@@ -1075,5 +1132,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "eb00c58b455cb2083af43549f86624a9e78f8d4e5908e48dc1741f9a3bccdde9"
+  "_checksum": "50742f993b895ef84b999e00df787ce6046acd9915bb4fa8cb8790b77654413f"
 }
