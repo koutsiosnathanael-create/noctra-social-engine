@@ -434,12 +434,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-14T18:23:28+00:00",
-      "cmd": "cleanup",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-14T18:32:11+00:00",
       "cmd": "doctor",
       "calls": 0,
@@ -1152,6 +1146,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T22:02:07+00:00",
+      "cmd": "watch",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1388,7 +1388,7 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T21:47+00:00",
+    "at": "2026-12-16T22:02+00:00",
     "confirmed": [
       {
         "id": "v5-manifeste-signatures",
@@ -1416,5 +1416,5 @@
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "eb4ea6d7c8a866173fd6e2d138f4c9f7c0550959eca18d4e0d4a48964411a04c"
+  "_checksum": "88c2d3cb53061ad3bf7dc1c83e1c3cbdec3f72daa3c35a1b834a022917cf536b"
 }
