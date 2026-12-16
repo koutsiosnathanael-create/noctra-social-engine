@@ -243,6 +243,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/",
       "metrics_at": "2026-12-16T08:58+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-manifeste-signatures",
+      "base_key": "launch-v5-manifeste-signatures",
+      "theme": "lancement",
+      "sector": null,
+      "format": "carousel",
+      "title": "v5-manifeste-signatures",
+      "text": "Création de site web sur mesure : pas de modèles, des signatures. ✦\n\nRestaurant, rénovation, beauté, sport : chaque métier a ses codes, ses clients et ses émotions. Chaque site NOCTRA a donc sa propre",
+      "fingerprint": "launch-v5-manifeste-signatures",
+      "images": [
+        "docs/v5/posts/v5-manifeste-signatures-01.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-16",
+      "slot": "12:16",
+      "platform": "instagram",
+      "id": "6b2126a0f7584df732e959ce",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/p/DhAeWtBEUSg/"
     }
   ],
   "simulations": [
@@ -929,6 +952,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T11:20:01+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1028,7 +1057,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 281
+    "requests": 282
   },
   "launch": {
     "done": {
@@ -1104,10 +1133,12 @@
       },
       "v5-manifeste-signatures": {
         "buffer_id": "6b2126a0f7584df732e959ce",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-16T12:15+01:00",
         "type": "post",
-        "link": null
+        "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-alba-cas": {
         "buffer_id": "6b2126a5c4522cd6ff02f5d6",
@@ -1159,14 +1190,15 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T11:04+00:00",
-    "confirmed": [],
-    "pending": [
+    "at": "2026-12-16T11:20+00:00",
+    "confirmed": [
       {
         "id": "v5-manifeste-signatures",
-        "status": "scheduled",
-        "due": "2026-12-16T12:15+01:00"
-      },
+        "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
+        "how": "permalink"
+      }
+    ],
+    "pending": [
       {
         "id": "v5-alba-cas",
         "status": "scheduled",
@@ -1186,5 +1218,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "818dabc1c7d13a0140953878d24a100ec5b729abd1b37a28538c19ebc44cf8bb"
+  "_checksum": "084a7f6e3c8fee7f22e5280af604a513e151592ce01a636151363ad455e2fe8f"
 }
