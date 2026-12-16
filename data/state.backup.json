@@ -752,6 +752,12 @@
       "cmd": "publish",
       "calls": 5,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T07:04:15+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -851,7 +857,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 273
+    "requests": 275
   },
   "launch": {
     "done": {
@@ -921,7 +927,9 @@
         "status": "sent",
         "due": "2026-12-15T20:45+01:00",
         "type": "reel",
-        "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/"
+        "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-manifeste-signatures": {
         "buffer_id": "6b2126a0f7584df732e959ce",
@@ -979,49 +987,33 @@
     }
   },
   "watchdog": {
-    "date": "2026-12-15",
-    "at": "2026-12-15T19:02+00:00",
-    "confirmed": [
-      {
-        "id": "v5-orvane-reel",
-        "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-        "how": "permalink"
-      },
-      {
-        "id": "v5-international",
-        "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
-        "how": "permalink"
-      },
-      {
-        "id": "v5-orvane-cas",
-        "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
-        "how": "permalink"
-      },
-      {
-        "id": "v5-trois-secondes",
-        "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-        "how": "permalink"
-      },
-      {
-        "id": "v5-diagnostic",
-        "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
-        "how": "permalink"
-      }
-    ],
+    "date": "2026-12-16",
+    "at": "2026-12-16T07:04+00:00",
+    "confirmed": [],
     "pending": [
       {
-        "id": "v5-alba-reel",
+        "id": "v5-manifeste-signatures",
         "status": "scheduled",
-        "due": "2026-12-15T20:45+01:00"
+        "due": "2026-12-16T12:15+01:00"
+      },
+      {
+        "id": "v5-alba-cas",
+        "status": "scheduled",
+        "due": "2026-12-16T18:15+01:00"
+      },
+      {
+        "id": "v5-maquette",
+        "status": "scheduled",
+        "due": "2026-12-16T20:45+01:00"
       }
     ],
     "failed": []
   },
   "health": {
-    "day": "2026-12-15",
+    "day": "2026-12-16",
     "buffer": "ok (17 publications lues)"
   },
-  "audit_day": "2026-12-15",
+  "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "3ec3d1b7d526629b16defdca5ccf4e0db37ddad472e35df04a68adb2869ed63a"
+  "_checksum": "2123c018cf58fe06a5dba940739524f684d64f64576ff90563f54858cc4df466"
 }
