@@ -6,7 +6,7 @@
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 0,
+  "views_30d": 12,
   "posts_30d": 6
  },
  "series": [
@@ -211,7 +211,7 @@
    "posts": 6,
    "leads": 0,
    "profile": 0,
-   "views": 0
+   "views": 12
   },
   {
    "date": "2026-12-16",
@@ -224,19 +224,19 @@
  "formats": {
   "reel": {
    "posts": 3,
-   "views": 0,
+   "views": 8,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 0.0
+   "score": 1.16
   },
   "carousel": {
    "posts": 3,
-   "views": 0,
+   "views": 4,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 0.0
+   "score": 0.08
   }
  },
  "recent": [
@@ -245,7 +245,7 @@
    "format": "reel",
    "title": "v5-orvane-reel",
    "slot": "12:48",
-   "views": 0,
+   "views": 4,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -257,7 +257,7 @@
    "format": "reel",
    "title": "v5-trois-secondes",
    "slot": "13:26",
-   "views": 0,
+   "views": 4,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -269,7 +269,7 @@
    "format": "carousel",
    "title": "v5-international",
    "slot": "15:11",
-   "views": 0,
+   "views": 2,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -281,7 +281,7 @@
    "format": "carousel",
    "title": "v5-diagnostic",
    "slot": "16:34",
-   "views": 0,
+   "views": 2,
    "shares": 0,
    "saved": 0,
    "profile": 0,
