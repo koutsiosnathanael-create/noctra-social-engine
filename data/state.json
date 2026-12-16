@@ -434,12 +434,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-14T18:32:23+00:00",
-      "cmd": "publish",
-      "calls": 8,
-      "published": 2
-    },
-    {
       "at": "2026-12-14T19:04:37+00:00",
       "cmd": "doctor",
       "calls": 0,
@@ -1152,6 +1146,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T23:02:18+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1251,7 +1251,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 304
+    "requests": 305
   },
   "launch": {
     "done": {
@@ -1387,34 +1387,29 @@
     }
   },
   "watchdog": {
-    "date": "2026-12-16",
-    "at": "2026-12-16T22:47+00:00",
-    "confirmed": [
+    "date": "2026-12-17",
+    "at": "2026-12-16T23:02+00:00",
+    "confirmed": [],
+    "pending": [
       {
-        "id": "v5-manifeste-signatures",
-        "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
-        "how": "permalink"
+        "id": "v5-methode",
+        "status": "scheduled",
+        "due": "2026-12-17T12:15+01:00"
       },
       {
-        "id": "v5-alba-cas",
-        "link": "https://www.instagram.com/p/DhBIub7mwq6/",
-        "how": "permalink"
-      },
-      {
-        "id": "v5-maquette",
-        "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
-        "how": "permalink"
+        "id": "v5-manifeste",
+        "status": "scheduled",
+        "due": "2026-12-17T18:15+01:00"
       }
     ],
-    "pending": [],
     "failed": []
   },
   "health": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "buffer": "ok (17 publications lues)"
   },
-  "audit_day": "2026-12-16",
+  "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "96f14fede5bdd7ad6efdf9f33f0916752800d29425f14614e51da0afc23095b8"
+  "_checksum": "55499bffef7692265eb1c0be41c0d1d9732eee22a563cdde1347071a4c1f49e4"
 }
