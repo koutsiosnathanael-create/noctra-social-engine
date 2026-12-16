@@ -1,22 +1,15 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "mode": "production",
  "paused": null,
  "kpis": {
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 12,
-  "posts_30d": 8
+  "views_30d": 23,
+  "posts_30d": 9
  },
  "series": [
-  {
-   "date": "2026-11-17",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-11-18",
    "posts": 0,
@@ -211,11 +204,18 @@
    "posts": 6,
    "leads": 0,
    "profile": 0,
-   "views": 12
+   "views": 23
   },
   {
    "date": "2026-12-16",
-   "posts": 2,
+   "posts": 3,
+   "leads": 0,
+   "profile": 0,
+   "views": 0
+  },
+  {
+   "date": "2026-12-17",
+   "posts": 0,
    "leads": 0,
    "profile": 0,
    "views": 0
@@ -231,12 +231,12 @@
    "score": 1.16
   },
   "carousel": {
-   "posts": 5,
-   "views": 4,
+   "posts": 6,
+   "views": 15,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 0.08
+   "score": 0.30000000000000004
   }
  },
  "recent": [
@@ -257,6 +257,18 @@
    "format": "carousel",
    "title": "v5-alba-cas",
    "slot": "18:27",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
+   "date": "2026-12-16",
+   "format": "carousel",
+   "title": "v5-maquette",
+   "slot": "20:45",
    "views": 0,
    "shares": 0,
    "saved": 0,
@@ -305,7 +317,7 @@
    "format": "carousel",
    "title": "v5-diagnostic",
    "slot": "16:34",
-   "views": 2,
+   "views": 5,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -317,7 +329,7 @@
    "format": "carousel",
    "title": "v5-orvane-cas",
    "slot": "18:21",
-   "views": 0,
+   "views": 8,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -338,8 +350,8 @@
   }
  ],
  "weights": {
-  "reel": 0.954,
-  "carousel": 0.166,
+  "reel": 0.917,
+  "carousel": 0.168,
   "demo": 0.15,
   "single": 0.05
  },
