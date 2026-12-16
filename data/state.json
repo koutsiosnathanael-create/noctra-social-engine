@@ -30,7 +30,7 @@
       "leads": 0,
       "buffer_status": "sent",
       "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -65,7 +65,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -100,7 +100,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -138,7 +138,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -168,16 +168,16 @@
         "likes": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2,
+        "views": 5,
         "shares": 0,
         "saved": 0,
         "follows": 0,
-        "reach": 1,
+        "reach": 3,
         "buffer_status": "sent"
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -207,16 +207,16 @@
         "likes": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 0,
+        "views": 8,
         "shares": 0,
         "saved": 0,
         "follows": 0,
-        "reach": 0,
+        "reach": 3,
         "buffer_status": "sent"
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -242,7 +242,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/",
-      "metrics_at": "2026-12-16T08:58+00:00"
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -263,9 +263,12 @@
       "platform": "instagram",
       "id": "6b2126a0f7584df732e959ce",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/p/DhAeWtBEUSg/"
+      "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -291,9 +294,20 @@
       "platform": "instagram",
       "id": "6b2126a5c4522cd6ff02f5d6",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 0,
+        "shares": 0,
+        "saved": 0,
+        "follows": 0,
+        "reach": 0,
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/p/DhBIub7mwq6/"
+      "link": "https://www.instagram.com/p/DhBIub7mwq6/",
+      "metrics_at": "2026-12-16T20:31+00:00"
     },
     {
       "kind": "post",
@@ -314,9 +328,12 @@
       "platform": "instagram",
       "id": "6b2126a6189bd94cb90d44dd",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/p/DhBYrCIlO7a/"
+      "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
+      "metrics_at": "2026-12-16T20:31+00:00"
     }
   ],
   "simulations": [
@@ -1111,6 +1128,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T20:31:48+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1210,7 +1233,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 300
+    "requests": 302
   },
   "launch": {
     "done": {
@@ -1308,7 +1331,7 @@
         "due": "2026-12-16T20:45+01:00",
         "type": "post",
         "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
-        "checks": 3,
+        "checks": 4,
         "confirmed": "permalink"
       },
       "v5-methode": {
@@ -1347,7 +1370,7 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T20:16+00:00",
+    "at": "2026-12-16T20:31+00:00",
     "confirmed": [
       {
         "id": "v5-manifeste-signatures",
@@ -1374,5 +1397,6 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "77474a6ad1fbc10e0ff4816f5083e24253cfb8cd27036f24ff0034256b8ae48c"
+  "report_day": "2026-12-16",
+  "_checksum": "b7e03073988ac134b50c3ebda493f1b284c323456dad199727aa4acae5e8218d"
 }
