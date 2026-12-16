@@ -1034,6 +1034,12 @@
       "cmd": "publish",
       "calls": 4,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T19:01:22+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1133,7 +1139,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 290
+    "requests": 292
   },
   "launch": {
     "done": {
@@ -1213,7 +1219,7 @@
         "due": "2026-12-16T12:15+01:00",
         "type": "post",
         "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
-        "checks": 5,
+        "checks": 6,
         "confirmed": "permalink"
       },
       "v5-alba-cas": {
@@ -1221,7 +1227,9 @@
         "status": "sent",
         "due": "2026-12-16T18:15+01:00",
         "type": "post",
-        "link": "https://www.instagram.com/p/DhBIub7mwq6/"
+        "link": "https://www.instagram.com/p/DhBIub7mwq6/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-maquette": {
         "buffer_id": "6b2126a6189bd94cb90d44dd",
@@ -1266,20 +1274,20 @@
   },
   "watchdog": {
     "date": "2026-12-16",
-    "at": "2026-12-16T12:20+00:00",
+    "at": "2026-12-16T19:01+00:00",
     "confirmed": [
       {
         "id": "v5-manifeste-signatures",
         "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
         "how": "permalink"
+      },
+      {
+        "id": "v5-alba-cas",
+        "link": "https://www.instagram.com/p/DhBIub7mwq6/",
+        "how": "permalink"
       }
     ],
     "pending": [
-      {
-        "id": "v5-alba-cas",
-        "status": "scheduled",
-        "due": "2026-12-16T18:15+01:00"
-      },
       {
         "id": "v5-maquette",
         "status": "scheduled",
@@ -1294,5 +1302,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "35b06cf4be6d528bc5163d6192783d161322ccc7fe1e6f0dc714254c508ec2f6"
+  "_checksum": "8f3b5123a12104847efa41603bf567259e9ca9f58d18be7e553279598af659c5"
 }
