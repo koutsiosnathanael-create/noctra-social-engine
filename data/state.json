@@ -782,6 +782,24 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T08:10:08+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-16T08:10:08+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-16T08:10:08+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -840,7 +858,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "268 requêtes utilisées (plafond moteur 2 400)"
+        "279 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -1039,5 +1057,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "7ed2b3c3ab15e122cac9b9795b415ecdc1ea9b5468aa6f4d86d5870aa7dd09da"
+  "_checksum": "f7799ae6c7db00826afb8e1c352ac20882ab3ff4a3ed571e57a91b895483eabb"
 }
