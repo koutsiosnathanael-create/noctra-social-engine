@@ -266,6 +266,34 @@
       "metrics": {},
       "leads": 0,
       "link": "https://www.instagram.com/p/DhAeWtBEUSg/"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-alba-cas",
+      "base_key": "launch-v5-alba-cas",
+      "theme": "lancement",
+      "sector": null,
+      "format": "carousel",
+      "title": "v5-alba-cas",
+      "text": "Étude de cas : création du site web d'un restaurant gastronomique.\n\nPalette charbon, cuivre et ivoire, typographie éditoriale, page d'accueil cinématographique et version mobile pensée d'abord pour le",
+      "fingerprint": "launch-v5-alba-cas",
+      "images": [
+        "docs/v5/posts/v5-alba-cas-01.jpg",
+        "docs/v5/posts/v5-alba-cas-02.jpg",
+        "docs/v5/posts/v5-alba-cas-03.jpg",
+        "docs/v5/posts/v5-alba-cas-04.jpg",
+        "docs/v5/posts/v5-alba-cas-05.jpg",
+        "docs/v5/posts/v5-alba-cas-06.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-16",
+      "slot": "18:27",
+      "platform": "instagram",
+      "id": "6b2126a5c4522cd6ff02f5d6",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/p/DhBIub7mwq6/"
     }
   ],
   "simulations": [
@@ -1000,6 +1028,12 @@
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-16T17:56:47+00:00",
+      "cmd": "publish",
+      "calls": 4,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1099,7 +1133,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 286
+    "requests": 290
   },
   "launch": {
     "done": {
@@ -1184,10 +1218,10 @@
       },
       "v5-alba-cas": {
         "buffer_id": "6b2126a5c4522cd6ff02f5d6",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-16T18:15+01:00",
         "type": "post",
-        "link": null
+        "link": "https://www.instagram.com/p/DhBIub7mwq6/"
       },
       "v5-maquette": {
         "buffer_id": "6b2126a6189bd94cb90d44dd",
@@ -1260,5 +1294,5 @@
   },
   "audit_day": "2026-12-16",
   "leads_status": "flux du site non configuré",
-  "_checksum": "e878f2b3ba16c340092d2afe2c6429f89e570a1097d15fe288fd510b89dea8ea"
+  "_checksum": "35b06cf4be6d528bc5163d6192783d161322ccc7fe1e6f0dc714254c508ec2f6"
 }
