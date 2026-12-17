@@ -485,12 +485,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-16T11:50:07+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-16T12:05:11+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1203,6 +1197,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T18:25:17+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1302,7 +1302,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 320
+    "requests": 321
   },
   "launch": {
     "done": {
@@ -1418,7 +1418,7 @@
         "due": "2026-12-17T18:15+01:00",
         "type": "reel",
         "link": "https://www.instagram.com/reel/DhDtJy6RThb/",
-        "checks": 3,
+        "checks": 4,
         "confirmed": "permalink"
       },
       "v5-trois-secondes": {
@@ -1443,7 +1443,7 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T18:10+00:00",
+    "at": "2026-12-17T18:25+00:00",
     "confirmed": [
       {
         "id": "v5-methode",
@@ -1466,5 +1466,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "d9184797159a36d0102a91594c394302093dad05184c0edbfcfd5ea507543af7"
+  "_checksum": "db15d0ce9e6b103a3e8df6725b6a4c484a5ef93947e67a5a6208b409b8e582e1"
 }
