@@ -362,6 +362,29 @@
       "metrics": {},
       "leads": 0,
       "link": "https://www.instagram.com/p/DhDDOTFILrX/"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-manifeste",
+      "base_key": "launch-v5-manifeste",
+      "theme": "lancement",
+      "sector": null,
+      "format": "reel",
+      "title": "v5-manifeste",
+      "text": "Agence de création de sites web premium : un site ne se regarde pas, il se ressent. ✦\n\nChez NOCTRA, chaque projet commence par une page blanche : votre métier, vos clients, votre caractère. Pas de mod",
+      "fingerprint": "launch-v5-manifeste",
+      "images": [
+        "docs/v5/posts/v5-manifeste-couverture.jpg"
+      ],
+      "video": "docs/v5/posts/v5-manifeste.mp4",
+      "date": "2026-12-17",
+      "slot": "18:26",
+      "platform": "instagram",
+      "id": "6b2126d6c4522cd6ff030297",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhDtJy6RThb/"
     }
   ],
   "simulations": [
@@ -461,12 +484,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-16T11:04:58+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
     {
       "at": "2026-12-16T11:20:01+00:00",
       "cmd": "watch",
@@ -1180,6 +1197,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T17:40:07+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1279,7 +1302,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 317
+    "requests": 318
   },
   "launch": {
     "done": {
@@ -1391,10 +1414,12 @@
       },
       "v5-manifeste": {
         "buffer_id": "6b2126d6c4522cd6ff030297",
-        "status": "sending",
+        "status": "sent",
         "due": "2026-12-17T18:15+01:00",
         "type": "reel",
-        "link": null
+        "link": "https://www.instagram.com/reel/DhDtJy6RThb/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-trois-secondes": {
         "buffer_id": "6b212bf1c4522cd6ff04e222",
@@ -1418,21 +1443,20 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T17:25+00:00",
+    "at": "2026-12-17T17:40+00:00",
     "confirmed": [
       {
         "id": "v5-methode",
         "link": "https://www.instagram.com/p/DhDDOTFILrX/",
         "how": "permalink"
-      }
-    ],
-    "pending": [
+      },
       {
         "id": "v5-manifeste",
-        "status": "sending",
-        "due": "2026-12-17T18:15+01:00"
+        "link": "https://www.instagram.com/reel/DhDtJy6RThb/",
+        "how": "permalink"
       }
     ],
+    "pending": [],
     "failed": []
   },
   "health": {
@@ -1442,5 +1466,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "2e9e43f238da6e82d30a764d1a89dee2f50373a001f3be2d8d0065c38748f13e"
+  "_checksum": "4c3219967fce138c942d1b2d7dce28aa2f318988062b2f7367217718c7f494e6"
 }
