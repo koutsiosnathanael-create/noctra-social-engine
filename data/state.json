@@ -334,6 +334,34 @@
       "leads": 0,
       "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
       "metrics_at": "2026-12-17T00:59+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "launch-v5-methode",
+      "base_key": "launch-v5-methode",
+      "theme": "lancement",
+      "sector": null,
+      "format": "carousel",
+      "title": "v5-methode",
+      "text": "Comment obtenir la maquette gratuite de votre futur site web, en 4 étapes 👇\n\n01 — On écoute votre métier et vos clients.\n02 — On dessine une direction artistique qui vous ressemble.\n03 — On construit ",
+      "fingerprint": "launch-v5-methode",
+      "images": [
+        "docs/v5/posts/v5-methode-01.jpg",
+        "docs/v5/posts/v5-methode-02.jpg",
+        "docs/v5/posts/v5-methode-03.jpg",
+        "docs/v5/posts/v5-methode-04.jpg",
+        "docs/v5/posts/v5-methode-05.jpg",
+        "docs/v5/posts/v5-methode-06.jpg"
+      ],
+      "video": null,
+      "date": "2026-12-17",
+      "slot": "12:16",
+      "platform": "instagram",
+      "id": "6b2126d3c4522cd6ff030294",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/p/DhDDOTFILrX/"
     }
   ],
   "simulations": [
@@ -433,12 +461,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-15T17:46:50+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-15T18:01:53+00:00",
       "cmd": "watch",
@@ -1152,6 +1174,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T11:22:45+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1251,7 +1279,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 308
+    "requests": 309
   },
   "launch": {
     "done": {
@@ -1354,10 +1382,12 @@
       },
       "v5-methode": {
         "buffer_id": "6b2126d3c4522cd6ff030294",
-        "status": "scheduled",
+        "status": "sent",
         "due": "2026-12-17T12:15+01:00",
         "type": "post",
-        "link": null
+        "link": "https://www.instagram.com/p/DhDDOTFILrX/",
+        "checks": 1,
+        "confirmed": "permalink"
       },
       "v5-manifeste": {
         "buffer_id": "6b2126d6c4522cd6ff030297",
@@ -1388,14 +1418,15 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T11:07+00:00",
-    "confirmed": [],
-    "pending": [
+    "at": "2026-12-17T11:22+00:00",
+    "confirmed": [
       {
         "id": "v5-methode",
-        "status": "scheduled",
-        "due": "2026-12-17T12:15+01:00"
-      },
+        "link": "https://www.instagram.com/p/DhDDOTFILrX/",
+        "how": "permalink"
+      }
+    ],
+    "pending": [
       {
         "id": "v5-manifeste",
         "status": "scheduled",
@@ -1411,5 +1442,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "bb45c54223e6794309f7490013dfaa812a8ce5f751de0050726082cf66d265ee"
+  "_checksum": "e0bb9d59ee1a6af06a715663daade984b61f73bb5901418381bb034a66de9cb1"
 }
