@@ -462,12 +462,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-16T10:49:55+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-16T11:04:58+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1180,6 +1174,12 @@
       "cmd": "publish",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T17:25:03+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1279,7 +1279,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 316
+    "requests": 317
   },
   "launch": {
     "done": {
@@ -1391,7 +1391,7 @@
       },
       "v5-manifeste": {
         "buffer_id": "6b2126d6c4522cd6ff030297",
-        "status": "scheduled",
+        "status": "sending",
         "due": "2026-12-17T18:15+01:00",
         "type": "reel",
         "link": null
@@ -1418,7 +1418,7 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T17:09+00:00",
+    "at": "2026-12-17T17:25+00:00",
     "confirmed": [
       {
         "id": "v5-methode",
@@ -1429,7 +1429,7 @@
     "pending": [
       {
         "id": "v5-manifeste",
-        "status": "scheduled",
+        "status": "sending",
         "due": "2026-12-17T18:15+01:00"
       }
     ],
@@ -1442,5 +1442,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "d9c7d51b6db2fea468548e64d372b4ab0de5406d6dc8f411980f38e45412f6e5"
+  "_checksum": "2e9e43f238da6e82d30a764d1a89dee2f50373a001f3be2d8d0065c38748f13e"
 }
