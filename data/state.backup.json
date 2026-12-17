@@ -462,24 +462,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-16T09:34:43+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-16T09:49:46+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-16T10:04:48+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-16T10:19:51+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1180,6 +1162,24 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T17:09:59+00:00",
+      "cmd": "watch",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-17T17:16:13+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-17T17:16:13+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1238,7 +1238,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "314 requêtes utilisées (plafond moteur 2 400)"
+        "315 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -1418,7 +1418,7 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T16:54+00:00",
+    "at": "2026-12-17T17:09+00:00",
     "confirmed": [
       {
         "id": "v5-methode",
@@ -1442,5 +1442,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "8618831bf7fff6890c772eb396d5e39a255c93971fabe408c4a44d4242ebb887"
+  "_checksum": "da5ca7271cf09268b4144fa21a42411f4378ca1d09e69fd2c4b25abfff6d2464"
 }
