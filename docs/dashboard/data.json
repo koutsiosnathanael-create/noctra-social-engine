@@ -7,7 +7,7 @@
   "profile_30d": 0,
   "clicks_30d": 0,
   "views_30d": 23,
-  "posts_30d": 9
+  "posts_30d": 10
  },
  "series": [
   {
@@ -215,7 +215,7 @@
   },
   {
    "date": "2026-12-17",
-   "posts": 0,
+   "posts": 1,
    "leads": 0,
    "profile": 0,
    "views": 0
@@ -231,7 +231,7 @@
    "score": 1.16
   },
   "carousel": {
-   "posts": 6,
+   "posts": 7,
    "views": 15,
    "shares": 0,
    "saved": 0,
@@ -240,6 +240,18 @@
   }
  },
  "recent": [
+  {
+   "date": "2026-12-17",
+   "format": "carousel",
+   "title": "v5-methode",
+   "slot": "12:16",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
   {
    "date": "2026-12-16",
    "format": "carousel",
@@ -350,8 +362,8 @@
   }
  ],
  "weights": {
-  "reel": 0.917,
-  "carousel": 0.168,
+  "reel": 0.956,
+  "carousel": 0.166,
   "demo": 0.15,
   "single": 0.05
  },
