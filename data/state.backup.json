@@ -435,12 +435,6 @@
   "runs": [
     {
       "at": "2026-12-14T19:50:03+00:00",
-      "cmd": "prepare",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-14T19:50:03+00:00",
       "cmd": "cleanup",
       "calls": 0,
       "published": 0
@@ -1152,6 +1146,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T00:48:43+00:00",
+      "cmd": "watch",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1388,7 +1388,7 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T00:33+00:00",
+    "at": "2026-12-17T00:48+00:00",
     "confirmed": [],
     "pending": [
       {
@@ -1411,5 +1411,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-16",
-  "_checksum": "9ad33aff75a8379369bcac94ac8422e4e4f1a8a620380656f68a514cd665aa97"
+  "_checksum": "34821118859f35deafaad64d08ae1cf8698d4c7a53cc78075e11d2da2686ba6a"
 }
