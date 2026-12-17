@@ -7,7 +7,7 @@
   "profile_30d": 0,
   "clicks_30d": 0,
   "views_30d": 23,
-  "posts_30d": 10
+  "posts_30d": 11
  },
  "series": [
   {
@@ -215,7 +215,7 @@
   },
   {
    "date": "2026-12-17",
-   "posts": 1,
+   "posts": 2,
    "leads": 0,
    "profile": 0,
    "views": 0
@@ -223,7 +223,7 @@
  ],
  "formats": {
   "reel": {
-   "posts": 3,
+   "posts": 4,
    "views": 8,
    "shares": 0,
    "saved": 0,
@@ -245,6 +245,18 @@
    "format": "carousel",
    "title": "v5-methode",
    "slot": "12:16",
+   "views": 0,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
+   "date": "2026-12-17",
+   "format": "reel",
+   "title": "v5-manifeste",
+   "slot": "18:26",
    "views": 0,
    "shares": 0,
    "saved": 0,
@@ -362,8 +374,8 @@
   }
  ],
  "weights": {
-  "reel": 0.956,
-  "carousel": 0.166,
+  "reel": 0.85,
+  "carousel": 0.172,
   "demo": 0.15,
   "single": 0.05
  },
@@ -380,6 +392,7 @@
  "alerts": [
   "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer.",
   "Arrêt d'urgence (commande stop) : 4 publication(s) programmée(s) supprimée(s) de Buffer.",
-  "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer."
+  "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer.",
+  "Objectif du jour non atteint : 2/3 publications confirmées."
  ]
 }
