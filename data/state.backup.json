@@ -516,24 +516,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-16T20:22:01+00:00",
-      "cmd": "doctor",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-16T20:22:01+00:00",
-      "cmd": "prepare",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-16T20:22:02+00:00",
-      "cmd": "cleanup",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-16T20:31:48+00:00",
       "cmd": "watch",
       "calls": 2,
@@ -1234,6 +1216,24 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-17T21:27:23+00:00",
+      "cmd": "watch",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-17T21:29:26+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-17T21:29:26+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1272,7 +1272,7 @@
       [
         "OK",
         "État (state.json)",
-        "11 publications, somme de contrôle présente"
+        "12 publications, somme de contrôle présente"
       ],
       [
         "OK",
@@ -1292,7 +1292,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "315 requêtes utilisées (plafond moteur 2 400)"
+        "324 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -1478,7 +1478,7 @@
   },
   "watchdog": {
     "date": "2026-12-17",
-    "at": "2026-12-17T21:25+00:00",
+    "at": "2026-12-17T21:27+00:00",
     "confirmed": [
       {
         "id": "v5-methode",
@@ -1501,5 +1501,5 @@
   "audit_day": "2026-12-17",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-17",
-  "_checksum": "dac25a702a64bad0435d531ffa45e36dd3083670bd7ec5e7f1024781470f990c"
+  "_checksum": "7cf551decda19bd1b4def3aaa678b3471f4c315e5985f05c9a20241674729a85"
 }
