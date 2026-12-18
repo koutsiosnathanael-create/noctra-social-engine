@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "mode": "production",
  "paused": null,
  "kpis": {
@@ -10,13 +10,6 @@
   "posts_30d": 11
  },
  "series": [
-  {
-   "date": "2026-11-18",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-11-19",
    "posts": 0,
@@ -216,6 +209,13 @@
   {
    "date": "2026-12-17",
    "posts": 2,
+   "leads": 0,
+   "profile": 0,
+   "views": 0
+  },
+  {
+   "date": "2026-12-18",
+   "posts": 0,
    "leads": 0,
    "profile": 0,
    "views": 0
