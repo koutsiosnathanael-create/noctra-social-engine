@@ -516,24 +516,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-17T15:08:26+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-17T15:23:29+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-17T15:38:32+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-17T15:53:34+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1234,6 +1216,24 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-18T16:51:42+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-18T16:51:42+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-18T16:51:43+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1490,5 +1490,5 @@
   "audit_day": "2026-12-18",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-17",
-  "_checksum": "f2a33e9b560ff0f9c8a983163e8512566b875482653b3ea73b0883fd3c2f4340"
+  "_checksum": "2d3a0cdf3632c6dc8c4a8fa85f72b21f0817a185f07b64233139e712a1172801"
 }
