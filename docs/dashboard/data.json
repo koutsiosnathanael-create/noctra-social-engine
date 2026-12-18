@@ -6,7 +6,7 @@
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 23,
+  "views_30d": 28,
   "posts_30d": 11
  },
  "series": [
@@ -197,21 +197,21 @@
    "posts": 6,
    "leads": 0,
    "profile": 0,
-   "views": 23
+   "views": 24
   },
   {
    "date": "2026-12-16",
    "posts": 3,
    "leads": 0,
    "profile": 0,
-   "views": 0
+   "views": 1
   },
   {
    "date": "2026-12-17",
    "posts": 2,
    "leads": 0,
    "profile": 0,
-   "views": 0
+   "views": 3
   },
   {
    "date": "2026-12-18",
@@ -232,11 +232,11 @@
   },
   "carousel": {
    "posts": 7,
-   "views": 15,
+   "views": 20,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 0.30000000000000004
+   "score": 0.4
   }
  },
  "recent": [
@@ -245,7 +245,7 @@
    "format": "carousel",
    "title": "v5-methode",
    "slot": "12:16",
-   "views": 0,
+   "views": 3,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -293,7 +293,7 @@
    "format": "carousel",
    "title": "v5-maquette",
    "slot": "20:45",
-   "views": 0,
+   "views": 1,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -341,7 +341,7 @@
    "format": "carousel",
    "title": "v5-diagnostic",
    "slot": "16:34",
-   "views": 5,
+   "views": 6,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -374,8 +374,8 @@
   }
  ],
  "weights": {
-  "reel": 0.85,
-  "carousel": 0.172,
+  "reel": 0.803,
+  "carousel": 0.193,
   "demo": 0.15,
   "single": 0.05
  },
@@ -393,6 +393,7 @@
   "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer.",
   "Arrêt d'urgence (commande stop) : 4 publication(s) programmée(s) supprimée(s) de Buffer.",
   "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer.",
-  "Objectif du jour non atteint : 2/3 publications confirmées."
+  "Objectif du jour non atteint : 2/3 publications confirmées.",
+  "Objectif du jour non atteint : 0/3 publications confirmées."
  ]
 }
