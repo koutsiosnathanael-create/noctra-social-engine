@@ -516,24 +516,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-18T13:49:03+00:00",
-      "cmd": "prepare",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-18T13:49:03+00:00",
-      "cmd": "cleanup",
-      "calls": 0,
-      "published": 0
-    },
-    {
-      "at": "2026-12-18T13:49:15+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-18T14:04:17+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1234,10 +1216,28 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-19T15:58:12+00:00",
+      "cmd": "doctor",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-19T15:58:12+00:00",
+      "cmd": "prepare",
+      "calls": 0,
+      "published": 0
+    },
+    {
+      "at": "2026-12-19T15:58:12+00:00",
+      "cmd": "cleanup",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "rows": [
       [
         "OK",
@@ -1292,7 +1292,7 @@
       [
         "OK",
         "Buffer : quota du mois",
-        "327 requêtes utilisées (plafond moteur 2 400)"
+        "329 requêtes utilisées (plafond moteur 2 400)"
       ],
       [
         "OK",
@@ -1494,5 +1494,5 @@
   "audit_day": "2026-12-19",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-18",
-  "_checksum": "2120b28c7765dead5670eba2d4ede113c4cc3ef28c28e0c7284d1c9bcb6a0a12"
+  "_checksum": "780d6439bf30b73dacdf3297470eaa63badbd25265ce47b85d9801797cca91c1"
 }
