@@ -30,7 +30,7 @@
       "leads": 0,
       "buffer_status": "sent",
       "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -65,7 +65,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -100,7 +100,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -138,7 +138,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -177,7 +177,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -216,7 +216,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -242,7 +242,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -268,7 +268,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -307,7 +307,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhBIub7mwq6/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -341,7 +341,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -380,7 +380,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhDDOTFILrX/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -415,7 +415,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhDtJy6RThb/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     },
     {
       "kind": "post",
@@ -450,7 +450,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhI-1OSwhMl/",
-      "metrics_at": "2026-12-19T20:30+00:00"
+      "metrics_at": "2026-12-19T22:27+00:00"
     }
   ],
   "simulations": [
@@ -550,12 +550,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-18T19:51:17+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
     {
       "at": "2026-12-18T20:06:20+00:00",
       "cmd": "watch",
@@ -1269,6 +1263,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-19T22:27:09+00:00",
+      "cmd": "daily-report",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1384,7 +1384,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 353
+    "requests": 354
   },
   "launch": {
     "done": {
@@ -1596,5 +1596,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "420858d1fa2b481baeab809d718fc17023eb7736b62abcc9fd61cb801fbb1cdf"
+  "_checksum": "d28445ffc9ccae8051b0e2eb4151578e7286cdf548a65e6ce1b738cecd3ff641"
 }

@@ -6,8 +6,8 @@
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 28,
-  "posts_30d": 11
+  "views_30d": 48,
+  "posts_30d": 12
  },
  "series": [
   {
@@ -190,21 +190,21 @@
    "posts": 6,
    "leads": 0,
    "profile": 0,
-   "views": 24
+   "views": 26
   },
   {
    "date": "2026-12-16",
    "posts": 3,
    "leads": 0,
    "profile": 0,
-   "views": 1
+   "views": 7
   },
   {
    "date": "2026-12-17",
    "posts": 2,
    "leads": 0,
    "profile": 0,
-   "views": 3
+   "views": 7
   },
   {
    "date": "2026-12-18",
@@ -215,37 +215,49 @@
   },
   {
    "date": "2026-12-19",
-   "posts": 0,
+   "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 0
+   "views": 8
   }
  ],
  "formats": {
   "reel": {
-   "posts": 4,
-   "views": 8,
+   "posts": 5,
+   "views": 16,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 1.16
+   "score": 1.8199999999999998
   },
   "carousel": {
    "posts": 7,
-   "views": 20,
+   "views": 32,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 0.4
+   "score": 2.64
   }
  },
  "recent": [
+  {
+   "date": "2026-12-19",
+   "format": "reel",
+   "title": "Sites pour marques de mode",
+   "slot": "studio",
+   "views": 8,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
   {
    "date": "2026-12-17",
    "format": "carousel",
    "title": "v5-methode",
    "slot": "12:16",
-   "views": 3,
+   "views": 7,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -293,7 +305,7 @@
    "format": "carousel",
    "title": "v5-maquette",
    "slot": "20:45",
-   "views": 1,
+   "views": 7,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -341,7 +353,7 @@
    "format": "carousel",
    "title": "v5-diagnostic",
    "slot": "16:34",
-   "views": 6,
+   "views": 8,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -374,8 +386,8 @@
   }
  ],
  "weights": {
-  "reel": 0.803,
-  "carousel": 0.193,
+  "reel": 0.443,
+  "carousel": 0.354,
   "demo": 0.15,
   "single": 0.05
  },
@@ -394,6 +406,8 @@
   "Arrêt d'urgence (commande stop) : 4 publication(s) programmée(s) supprimée(s) de Buffer.",
   "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer.",
   "Objectif du jour non atteint : 2/3 publications confirmées.",
-  "Objectif du jour non atteint : 0/3 publications confirmées."
+  "Objectif du jour non atteint : 0/3 publications confirmées.",
+  "Studio : réserve à 9 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
  ]
 }
