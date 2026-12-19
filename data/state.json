@@ -516,12 +516,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-18T16:49:45+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-18T16:51:42+00:00",
       "cmd": "doctor",
       "calls": 0,
@@ -1234,6 +1228,12 @@
       "cmd": "watch",
       "calls": 0,
       "published": 0
+    },
+    {
+      "at": "2026-12-19T18:30:11+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1326,6 +1326,14 @@
     {
       "date": "2026-12-18",
       "msg": "Objectif du jour non atteint : 0/3 publications confirmées."
+    },
+    {
+      "date": "2026-12-19",
+      "msg": "Studio : réserve à 9 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+    },
+    {
+      "date": "2026-12-19",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1341,7 +1349,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 329
+    "requests": 335
   },
   "launch": {
     "done": {
@@ -1482,7 +1490,7 @@
   },
   "watchdog": {
     "date": "2026-12-19",
-    "at": "2026-12-19T18:14+00:00",
+    "at": "2026-12-19T18:29+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1494,5 +1502,64 @@
   "audit_day": "2026-12-19",
   "leads_status": "flux du site non configuré",
   "report_day": "2026-12-18",
-  "_checksum": "0e9b3a600fe1fa6dc9972365dc8714fa489d584170a8bf82c9883f19b16d3e46"
+  "studio": {
+    "file_buffer": {
+      "controle": "ok",
+      "retires": []
+    },
+    "programmes": {
+      "verane": {
+        "buffer_id": "6b26cd05425e7504c4503a51",
+        "approuve": true,
+        "type": "reel",
+        "film": "verane",
+        "jour": "2026-12-19",
+        "due": "2026-12-19T18:32:25.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "verane-story": {
+        "buffer_id": "6b26cd06c7a6e541bddff499",
+        "approuve": true,
+        "type": "story",
+        "film": "verane",
+        "jour": "2026-12-19",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-19T22:29:26.000Z"
+      }
+    },
+    "jours": {
+      "2026-12-19": {
+        "film": "verane",
+        "reel": "6b26cd05425e7504c4503a51",
+        "story": "6b26cd06c7a6e541bddff499"
+      }
+    },
+    "historique": [
+      {
+        "film": "verane",
+        "jour": "2026-12-19",
+        "format": "demonstration",
+        "famille": "montage éditorial de luxe",
+        "secteur": "mode",
+        "musique": "pixabay-354596"
+      }
+    ],
+    "reserve": {
+      "jours": 9,
+      "cible": 30,
+      "seuil": 21,
+      "lot_demande": true,
+      "a_produire": 10
+    }
+  },
+  "prospection": {
+    "jour": "2026-12-19",
+    "zone": "Waterloo",
+    "retenus": 20,
+    "erreur": null
+  },
+  "_checksum": "80d49959a54de0a91433275987f04730ce13eacc6f169a0907adc82a0b960f90"
 }
