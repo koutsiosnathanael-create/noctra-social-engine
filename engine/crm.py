@@ -21,9 +21,21 @@ ROLES = {"admin": ["prospects", "top3", "taches", "publications", "statistiques"
          "kevin": ["prospects", "top3", "taches", "publications"]}
 
 
+def derive(secret: str) -> bytes:
+    """Clé 32 octets : base64 de 32 octets tel quel, sinon SHA-256 de la phrase secrète (n'importe quel texte long)."""
+    import hashlib
+    try:
+        raw = base64.b64decode(secret, validate=True)
+        if len(raw) == 32:
+            return raw
+    except Exception:  # noqa: BLE001
+        pass
+    return hashlib.sha256(secret.encode()).digest()
+
+
 def key() -> bytes | None:
-    k = os.environ.get("NOCTRA_CRM_KEY")
-    return base64.b64decode(k) if k else None
+    k = (os.environ.get("NOCTRA_CRM_KEY") or "").strip()
+    return derive(k) if k else None
 
 
 def encrypt(obj, k: bytes) -> bytes:

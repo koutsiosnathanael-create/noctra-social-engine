@@ -205,11 +205,12 @@ def messages(p: dict) -> dict:
 
 # --- stockage chiffré (dépôt public) -----------------------------------------------------------------------
 def _box():
-    k = os.environ.get("NOCTRA_CRM_KEY")
+    from .crm import key
+    k = key()
     if not k:
         return None
     from nacl.secret import SecretBox
-    return SecretBox(base64.b64decode(k))
+    return SecretBox(k)
 
 
 def load() -> dict:
