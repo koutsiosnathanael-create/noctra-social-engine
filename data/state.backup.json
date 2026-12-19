@@ -416,6 +416,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhDtJy6RThb/",
       "metrics_at": "2026-12-18T22:58+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-verane",
+      "base_key": "studio-verane",
+      "theme": "demonstration",
+      "sector": "mode",
+      "format": "reel",
+      "title": "Sites pour marques de mode",
+      "text": "Création de sites internet pour les marques de mode. ✦\n\nLookbook immersif, fiches pièces soignées, prise de rendez-vous d'essayage et version mobile aussi élégante que l'ordinateur : voici le type de ",
+      "fingerprint": "studio-verane",
+      "images": [
+        "docs/studio/noctra-verane-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-verane.mp4",
+      "date": "2026-12-19",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b26cd05425e7504c4503a51",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhI-1OSwhMl/"
     }
   ],
   "simulations": [
@@ -515,12 +538,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-18T16:51:42+00:00",
-      "cmd": "doctor",
-      "calls": 0,
-      "published": 0
-    },
     {
       "at": "2026-12-18T16:51:42+00:00",
       "cmd": "prepare",
@@ -1234,6 +1251,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-19T18:45:15+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1349,7 +1372,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 335
+    "requests": 337
   },
   "launch": {
     "done": {
@@ -1490,7 +1513,7 @@
   },
   "watchdog": {
     "date": "2026-12-19",
-    "at": "2026-12-19T18:29+00:00",
+    "at": "2026-12-19T18:45+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1515,9 +1538,9 @@
         "film": "verane",
         "jour": "2026-12-19",
         "due": "2026-12-19T18:32:25.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhI-1OSwhMl/"
       },
       "verane-story": {
         "buffer_id": "6b26cd06c7a6e541bddff499",
@@ -1561,5 +1584,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "80d49959a54de0a91433275987f04730ce13eacc6f169a0907adc82a0b960f90"
+  "_checksum": "60993c6e44cdb3f398e6a57d1289368d6d18a485f626a25b5df4f52aa3f90882"
 }
