@@ -1,0 +1,215 @@
+{
+ "regle": "Chaque média doit être approuvé par Nathanael (empreinte SHA-256) avant publication. Aucune entrée = aucune publication.",
+ "media": {
+  "c77a75bb6ad4244df47257a9dff6f93a033e9f40fa391aa6366f779908662aee": {
+   "film": "noctra",
+   "fichier": "docs/studio/noctra-noctra.mp4",
+   "musique": "pixabay-600512",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "73eaa4b66b5c3302f19caab289598f3467e186471b767e0e1f093fec002add7a": {
+   "film": "noctra",
+   "fichier": "docs/studio/noctra-noctra-couverture.jpg",
+   "musique": "pixabay-600512",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "4cbf2020da757ae592c0118f1c00398b2070283844bc2a4018ae95dda5456597": {
+   "film": "verane",
+   "fichier": "docs/studio/noctra-verane.mp4",
+   "musique": "pixabay-354596",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "8280c2ea0c71beaa015a04e8c4bd84e676200932d3d98eff193d694d60e1f1d5": {
+   "film": "verane",
+   "fichier": "docs/studio/noctra-verane-couverture.jpg",
+   "musique": "pixabay-354596",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "35c5f54fa66255367d6a3e68ab21d1c1e8bf4ef07098177df372673974a5a241": {
+   "film": "ferrand",
+   "fichier": "docs/studio/noctra-ferrand.mp4",
+   "musique": "pixabay-613522",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "618435262807c9cdd3103465dc84cce3ca1bde940edec7d6c3ae58eda49e8957": {
+   "film": "ferrand",
+   "fichier": "docs/studio/noctra-ferrand-couverture.jpg",
+   "musique": "pixabay-613522",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "d6dc5fdd72fd77ef48c43f25ed0b9ce51a1b8d15ff6e975fd640c7c1e27a5a6e": {
+   "film": "oree",
+   "fichier": "docs/studio/noctra-oree.mp4",
+   "musique": "pixabay-612507",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "474afdcb6c9ab48512f1edba324fd1cc27a77785ca334f0e4fa184973c00e40d": {
+   "film": "oree",
+   "fichier": "docs/studio/noctra-oree-couverture.jpg",
+   "musique": "pixabay-612507",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "452e4ebb8b6a4d01f3556618790998409e365c6e460d293d098e7229039d0bb5": {
+   "film": "arden",
+   "fichier": "docs/studio/noctra-arden.mp4",
+   "musique": "pixabay-641560",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "938661e206dae8d1d677c12675fc4913e8344c7c71ba658ab5d087839ca42914": {
+   "film": "arden",
+   "fichier": "docs/studio/noctra-arden-couverture.jpg",
+   "musique": "pixabay-641560",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "6edb92c6d7215b4c4f2d8cab21f76dcaa89641a5261842db6f6baec0fc92708d": {
+   "film": "aurelle",
+   "fichier": "docs/studio/noctra-aurelle.mp4",
+   "musique": "pixabay-625724",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "584360069f9b785bb26b50ff5be4273e91f1ebcf80633a66fe23b5ca045d0e1e": {
+   "film": "aurelle",
+   "fichier": "docs/studio/noctra-aurelle-couverture.jpg",
+   "musique": "pixabay-625724",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "838f9d112deab80a6f385922290c2886975a1c7e4813a3554775e213ec722e36": {
+   "film": "seve",
+   "fichier": "docs/studio/noctra-seve.mp4",
+   "musique": "pixabay-195554",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "6976718a98f86c80131aeea4df9d8b170e50bb8ffa8f24a399b5120a075f9414": {
+   "film": "seve",
+   "fichier": "docs/studio/noctra-seve-couverture.jpg",
+   "musique": "pixabay-195554",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "a62ef258c69a4c4e135c897d03754503b1bcf2b063aae1c85061ea644d220d3a": {
+   "film": "halde",
+   "fichier": "docs/studio/noctra-halde.mp4",
+   "musique": "pixabay-567719",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "e52eb62a7468977bb9644b29730a3531003c4a75efef33746720627ff6265b02": {
+   "film": "halde",
+   "fichier": "docs/studio/noctra-halde-couverture.jpg",
+   "musique": "pixabay-567719",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "add1be9334275deaa31068cb6d691b4254ed65fdc18a231b63c6c14028411919": {
+   "film": "halcyon",
+   "fichier": "docs/studio/noctra-halcyon.mp4",
+   "musique": "pixabay-641826",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "68d3494f969def5290dd73ac2d50c7481f21d78d65dd2cc2cdfe3da47367b011": {
+   "film": "halcyon",
+   "fichier": "docs/studio/noctra-halcyon-couverture.jpg",
+   "musique": "pixabay-641826",
+   "approuve": true,
+   "par": "Nathanael (validation officielle des 9 contenus V7, 19/12/2026 16:24)"
+  },
+  "79ed215375ab964137d69847d17b4fa3362d0870c2981c2bb3cca11f51239715": {
+   "film": "noctra",
+   "fichier": "docs/studio/noctra-noctra-story.jpg",
+   "musique": "pixabay-600512",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "66a61e13559d0b12a6391922d6da56ce002160bd04da7025408b537addcbe449": {
+   "film": "verane",
+   "fichier": "docs/studio/noctra-verane-story.jpg",
+   "musique": "pixabay-354596",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "3763856e9943f4f84edb576370ea9eba2977ba960580e763f97576800c9503a5": {
+   "film": "ferrand",
+   "fichier": "docs/studio/noctra-ferrand-story.jpg",
+   "musique": "pixabay-613522",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "fdfd03ae572afee08c048f0eedb26b9456d393def34e23ecee1a17665bf55da2": {
+   "film": "oree",
+   "fichier": "docs/studio/noctra-oree-story.jpg",
+   "musique": "pixabay-612507",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "d7153417a4fbfe2af94af190e76076622d949624d1d64a6394d8d2f92a6754e4": {
+   "film": "arden",
+   "fichier": "docs/studio/noctra-arden-story.jpg",
+   "musique": "pixabay-641560",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "be4c5dab65d684bffa1b2d61c8cf3085e78e141eabc186e95b4f5ff67a6237e1": {
+   "film": "aurelle",
+   "fichier": "docs/studio/noctra-aurelle-story.jpg",
+   "musique": "pixabay-625724",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "18e0c35c8d4b555b5e79320492c5bd9b2b01d5e921ba360aac3055ca13c8a63f": {
+   "film": "seve",
+   "fichier": "docs/studio/noctra-seve-story.jpg",
+   "musique": "pixabay-195554",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "146a155aaf62b4015680f460351634a2b1b23fa028d108095292123d159587ec": {
+   "film": "halde",
+   "fichier": "docs/studio/noctra-halde-story.jpg",
+   "musique": "pixabay-567719",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "797e99c9235bc8a86e30d99b72ab8f4899508a93571989cc4821af2b33e74471": {
+   "film": "halcyon",
+   "fichier": "docs/studio/noctra-halcyon-story.jpg",
+   "musique": "pixabay-641826",
+   "approuve": true,
+   "par": "Story dérivée du contenu V7 validé par Nathanael (même image, même titre, signature officielle)"
+  },
+  "9676dee3a0ec0219b6a66f443ff074942ba772433ea58c5152bfda25d182d7d4": {
+   "film": "valdor",
+   "fichier": "docs/studio/noctra-valdor.mp4",
+   "musique": "pixabay-354596",
+   "approuve": true,
+   "par": "Nathanael (validation de Valdor, 19/12/2026 18:51)"
+  },
+  "2fa03482d820fd9bde1a93ed679db58d5f2652e101e5e01fc6edf807378056a8": {
+   "film": "valdor",
+   "fichier": "docs/studio/noctra-valdor-couverture.jpg",
+   "musique": "pixabay-354596",
+   "approuve": true,
+   "par": "Nathanael (validation de Valdor, 19/12/2026 18:51)"
+  },
+  "e9520dd252741ad7d36a3c5ee95243598e823ff3075da7c20862b9e1bb715197": {
+   "film": "valdor",
+   "fichier": "docs/studio/noctra-valdor-story.jpg",
+   "musique": "pixabay-354596",
+   "approuve": true,
+   "par": "Nathanael (validation de Valdor, 19/12/2026 18:51)"
+  }
+ }
+}

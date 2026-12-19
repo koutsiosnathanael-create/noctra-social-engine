@@ -1,0 +1,521 @@
+{
+ "films": [
+  {
+   "id": "noctra",
+   "site": "noctra",
+   "secteur": "agence",
+   "famille": "présentation minimaliste de l’offre",
+   "musique": "pixabay-600512",
+   "accroche": "Découvrez votre futur site avant de vous engager.",
+   "structure": [
+    "mur-3d-de-sites+accroche",
+    "etape-1-conversation",
+    "etape-2-maquette",
+    "etape-3-decision-mobile",
+    "signature"
+   ],
+   "transitions": [
+    "mur-en-mouvement",
+    "fondu",
+    "fondu-enchaine",
+    "ascension-telephone",
+    "rideau"
+   ],
+   "couleurs": [
+    "#3D4556",
+    "#14161F",
+    "#08090B",
+    "#060A0D",
+    "#060709"
+   ],
+   "phash": [
+    "98c5671b9a62678d",
+    "d8c0673b1b2f6585",
+    "d8c0673f192f6585",
+    "d8c0633b193f65a5",
+    "ccc0633b1d3b6725",
+    "c0c0373f0b2f3fe0",
+    "c0e07e9f0b2b2fc1",
+    "c4e0788f0f7a8f85",
+    "e0e0e0e03b1f1f1f",
+    "c03337ccad35562b",
+    "c0973be08d3f614e",
+    "c45a3aa58d3fb249",
+    "c54a7aa58d3e3319",
+    "ca60649f992e3769",
+    "ca61649f9b1c3761",
+    "ce60719e1f3619c9",
+    "c0c0423f3f3f1d1d",
+    "c0c06f6a91943f3f",
+    "c0c06f6a91943f3f",
+    "c0c06f6a91943f3f"
+   ]
+  },
+  {
+   "id": "verane",
+   "site": "verane",
+   "secteur": "mode",
+   "famille": "montage éditorial de luxe",
+   "musique": "pixabay-354596",
+   "accroche": "Création de sites internet pour les marques de mode.",
+   "structure": [
+    "accroche+desktop",
+    "lookbook-plein-cadre",
+    "gros-plan-fiche-produit",
+    "mobile-texte",
+    "signature"
+   ],
+   "transitions": [
+    "montee",
+    "coupe-sur-drop",
+    "zoom-camera",
+    "glissement-telephone",
+    "rideau-bas"
+   ],
+   "couleurs": [
+    "#F5F3EC",
+    "#E8E2D8",
+    "#9F9993",
+    "#100F0D",
+    "#060605"
+   ],
+   "phash": [
+    "ec95934a6cb5d24a",
+    "ecb5934a6cb59342",
+    "ecb5934a6cb59342",
+    "eeb5914a6cb19352",
+    "eea5915a6ea491d2",
+    "c4ec33915b56b649",
+    "94ce61113e6eb3c5",
+    "96ce61113e6e33c5",
+    "91994ecc2333bf32",
+    "d4297f2f202f8393",
+    "d0297f2f382f8391",
+    "d0297f2f282f8393",
+    "e3ae984a63b55558",
+    "e7679c985a62aaa8",
+    "ef91926c9956a4a9",
+    "e66c999198569b66",
+    "c0c06f2b909c3f3f",
+    "c0c06f6a91943f3f"
+   ]
+  },
+  {
+   "id": "ferrand",
+   "site": "ferrand",
+   "secteur": "artisanat",
+   "famille": "avant/après interactif",
+   "musique": "pixabay-613522",
+   "accroche": "Voici comment nous moderniserions le site de votre commerce.",
+   "structure": [
+    "accroche+ancien-site",
+    "comparateur-curseur",
+    "pivot-3d-apres",
+    "commande-en-ligne",
+    "comparatif-mobile",
+    "signature"
+   ],
+   "transitions": [
+    "apparition",
+    "glissiere",
+    "rotation-3d",
+    "defilement",
+    "cote-a-cote",
+    "iris"
+   ],
+   "couleurs": [
+    "#F7F2E7",
+    "#F3F1EB",
+    "#EFEBE1",
+    "#D7CCBF",
+    "#69402A"
+   ],
+   "phash": [
+    "bc83c33c38c3c6f8",
+    "bdaf835078c2c6b8",
+    "bdaf835078c2c6b8",
+    "bdaf874078c2c6b8",
+    "a8af876078d6c6b8",
+    "e1bf9e41e19a94e0",
+    "e1af9f4060de96e0",
+    "ceb5b14ac4b191ea",
+    "ceb1b14ec4b191ea",
+    "eeb5b14ac4b191e8",
+    "cb4ab4b4c86b3e94",
+    "cb4ab4b5c86b3694",
+    "cb4ab4b5c86b3694",
+    "cb4bb4b5416b6e14",
+    "ec35914ac6937a9c",
+    "ee6c9192c2693d96",
+    "ecb4934ac4b56b4a",
+    "c0c06f2b901d3f3f",
+    "c0c06f6a91943f3f",
+    "c0c06f6a91943f3f"
+   ]
+  },
+  {
+   "id": "oree",
+   "site": "oree",
+   "secteur": "gastronomie",
+   "famille": "démonstration de fonctionnalités",
+   "musique": "pixabay-612507",
+   "accroche": "Votre restaurant mérite un site à la hauteur de votre cuisine.",
+   "structure": [
+    "photo-plein-cadre+navigateur",
+    "defilement-site",
+    "menu-interactif",
+    "reservation-mobile",
+    "signature"
+   ],
+   "transitions": [
+    "carte-qui-monte",
+    "flou-photo",
+    "onglets",
+    "tap-ecran",
+    "iris"
+   ],
+   "couleurs": [
+    "#DEDAD1",
+    "#797569",
+    "#424B3B",
+    "#3C2E24",
+    "#15100C"
+   ],
+   "phash": [
+    "8d5a76a55d26912d",
+    "855a72a7cd2f3291",
+    "855a72a7cd2f3291",
+    "855d5a2e95894db6",
+    "c4c43b3bcaca3995",
+    "c4c41b3b5aea4a97",
+    "93d36c6c13336a4e",
+    "91176c6c17936b8e",
+    "91176c6c17936b8e",
+    "91176c6c17936b8e",
+    "9b92646cb1338e8f",
+    "9b9e256435688ea7",
+    "9e9e216434689fa7",
+    "de9e216434689fa5",
+    "8000000000000000",
+    "c0e06f6a90943f3f",
+    "c0e06f6a90943f3f",
+    "c0e06f6a90943f3f"
+   ]
+  },
+  {
+   "id": "arden",
+   "site": "arden",
+   "secteur": "automobile",
+   "famille": "conseils professionnels (audit)",
+   "musique": "pixabay-641560",
+   "accroche": "Garages : 3 détails qui font prendre rendez-vous.",
+   "structure": [
+    "accroche+desktop",
+    "conseil-1-zoom-cta",
+    "conseil-2-filtres",
+    "conseil-3-formulaire-mobile",
+    "signature"
+   ],
+   "transitions": [
+    "apparition",
+    "zoom-anneau",
+    "defilement",
+    "volet-gauche",
+    "volet-gauche"
+   ],
+   "couleurs": [
+    "#3D393A",
+    "#171518",
+    "#0D0E10",
+    "#0A0F12",
+    "#090A0C"
+   ],
+   "phash": [
+    "c09c3fe0c41f3be1",
+    "c0c03f31e41f3fe1",
+    "c0c03f31e41f3fe1",
+    "c0c03f31e41f3fe1",
+    "c0cc3f61c01f3fe1",
+    "c2923c6dc3c33b36",
+    "c2923c6dc3c33b36",
+    "c2923c6dc3c33b36",
+    "c0cc1f33e0cc1f3b",
+    "c0333fccb033cc2f",
+    "c0313fceb033cd1e",
+    "c0313fccb033cc3f",
+    "c0333fccb033cd0f",
+    "cf9bb17130646ccc",
+    "cf9b7231316464ce",
+    "cece92f13171352c",
+    "cece92b03971356c",
+    "c0c06f2b909c3f3f",
+    "c0c06f6a91943f3f",
+    "c0c06f6a91943f3f"
+   ]
+  },
+  {
+   "id": "aurelle",
+   "site": "aurelle",
+   "secteur": "immobilier",
+   "famille": "expérience immersive",
+   "musique": "pixabay-625724",
+   "accroche": "Et si vos biens immobiliers disposaient d'une vitrine d'exception ?",
+   "structure": [
+    "accroche+navigateur-immersif",
+    "recherche-curseur",
+    "selection-biens",
+    "galerie-fondus",
+    "visite-mobile",
+    "signature"
+   ],
+   "transitions": [
+    "poussee-lente",
+    "clic",
+    "glissement",
+    "fondu-enchaine",
+    "ascension-telephone",
+    "rideau"
+   ],
+   "couleurs": [
+    "#CEC6BD",
+    "#353138",
+    "#151219",
+    "#0E1116",
+    "#0A0E13"
+   ],
+   "phash": [
+    "95b46a4b95944b6e",
+    "948d6a62b1bd4e4b",
+    "948c6a62b1bdce4b",
+    "948c6a62b1bdce4b",
+    "903f6a423799176b",
+    "903f6a423799176b",
+    "90ad6a72b99d464b",
+    "f01e0ff0330fb4e2",
+    "f02e0fb0b04b3fb4",
+    "f02e0fb0b04b3fb4",
+    "f04e0fb0f04e3db4",
+    "bbb5cc4db0b3c0c1",
+    "bb35cc4c97b3d0c0",
+    "bfb58568d0b785c0",
+    "bba5c46891b7c4d8",
+    "da9f252525dbd824",
+    "da9f252125ccb935",
+    "da9f252525d8b925",
+    "c0c06f2b909c3f3f",
+    "c0e06f6a90943f3f"
+   ]
+  },
+  {
+   "id": "seve",
+   "site": "seve",
+   "secteur": "beaute",
+   "famille": "avant/après 3D + parcours client mobile",
+   "musique": "pixabay-195554",
+   "accroche": "Vos soins sont raffinés. Votre site devrait l'être aussi.",
+   "structure": [
+    "accroche+carte-ancien-site",
+    "retournement-3d",
+    "nouveau-site",
+    "parcours-client-smartphone",
+    "signature"
+   ],
+   "transitions": [
+    "apparition",
+    "retournement-carte",
+    "glissement",
+    "volet-haut",
+    "rideau"
+   ],
+   "couleurs": [
+    "#F7F2ED",
+    "#ECE5DC",
+    "#AEA599",
+    "#4A4A32",
+    "#43402B"
+   ],
+   "phash": [
+    "adaf92056d3ac2c5",
+    "a52f92d0e07adac5",
+    "ad2f96d0e07ad2c1",
+    "ad2f96d0e07ad2c1",
+    "cab5b54a4a91d6c6",
+    "ea91b56ac8b1d2c6",
+    "ea91b56ac8b1d2c6",
+    "ee91b54a4a3d91d2",
+    "bfcac1e11e3dc0c2",
+    "bf1ec1e11e3fc0c0",
+    "ba938564971bcec4",
+    "ee65919a84cece64",
+    "ee3181ce94cb9b68",
+    "ea3184ce919b9b6c",
+    "ab31c4ce91cb9a6c",
+    "ab31c44e91cb1bd9",
+    "c0c0c0b8bf3f1d9d",
+    "c0e06f6a90943f3f",
+    "c0e06f6a90943f3f",
+    "c0e06f6a90943f3f"
+   ]
+  },
+  {
+   "id": "halde",
+   "site": "halde",
+   "secteur": "architecture",
+   "famille": "coulisses de conception + présentation 3D",
+   "musique": "pixabay-567719",
+   "accroche": "Coulisses : du premier plan au site final d'un architecte.",
+   "structure": [
+    "accroche+plan-filaire",
+    "balayage-plan-vers-design",
+    "presentation-3d-ordinateur-mobile",
+    "formulaire-contact",
+    "signature"
+   ],
+   "transitions": [
+    "apparition",
+    "balayage-scanner",
+    "orbite-3d",
+    "volet-haut",
+    "rideau"
+   ],
+   "couleurs": [
+    "#F4F4F8",
+    "#F2F1ED",
+    "#F1F0ED",
+    "#E9E8E5",
+    "#AFB0B3"
+   ],
+   "phash": [
+    "85bf3f45c46ac0d8",
+    "b5d93f27c037c098",
+    "b5d93f27c037c098",
+    "bdd93f26c037c098",
+    "bd3f3fc0c0c2d298",
+    "ff94a82bd44aa09d",
+    "e794a86bd44ae09d",
+    "e794a86bd44ae09d",
+    "ef98a863d4c2ea91",
+    "ebd29425e22f954a",
+    "ebc29435e26e9c4a",
+    "e391cc1cb363cc9c",
+    "e3b38c4cb363c89c",
+    "aec8b336c4b7d148",
+    "aec8b337c4b7d048",
+    "bfc8b237c536c848",
+    "bf3f1dc0e2e2c0c2",
+    "bf1f90956e6bc0c0",
+    "bf1f90956e6bc0c0",
+    "bf1f90956e6bc0c0"
+   ]
+  },
+  {
+   "id": "halcyon",
+   "site": "halcyon",
+   "secteur": "technologie",
+   "famille": "film publicitaire cinématographique (clair)",
+   "musique": "pixabay-641826",
+   "accroche": "Votre logiciel mérite un site qui le rend évident.",
+   "structure": [
+    "laptop-studio-clair+accroche",
+    "plongee-dans-ecran",
+    "tableau-de-bord-gros-plan",
+    "alerte-gros-plan",
+    "mobile-volet",
+    "signature"
+   ],
+   "transitions": [
+    "lueur",
+    "travelling-avant",
+    "panoramique",
+    "zoom-detail",
+    "volet-lateral",
+    "fondu"
+   ],
+   "couleurs": [
+    "#F7F6F1",
+    "#F3F1EB",
+    "#E8E5DF",
+    "#49433D",
+    "#0D0D0D"
+   ],
+   "phash": [
+    "aad5d52a0fd4d0d1",
+    "aa95d52a4bd1f0d4",
+    "aa95d56a4bd0f0d4",
+    "af2f80a07ec0da5b",
+    "bf5f80a0f48ad05b",
+    "ef5f80c0d0bbc44e",
+    "ef5f9180c4ea903b",
+    "c0bb9dc59f547308",
+    "e2bb84d09f553b0a",
+    "e2bb84d09f553b0a",
+    "e4bb89d09f517b08",
+    "f5a7a8ea93d05644",
+    "aad69191b78437a5",
+    "cad691b137943725",
+    "c29691b137953735",
+    "a96c9687d29b68d8",
+    "a960969fd28f78c8",
+    "a960969fd28f78c8",
+    "ad709787d28f68b0",
+    "bf3f90d46f62c0c0",
+    "bf3f90916e6bc0c0",
+    "bf3f90916e6bc0c0",
+    "bf3f90916e6bc0c0"
+   ]
+  },
+  {
+   "id": "valdor",
+   "site": "valdor",
+   "secteur": "hotellerie",
+   "famille": "parcours smartphone + multi-écrans",
+   "musique": "pixabay-354596",
+   "accroche": "Votre maison d'hôtes est un refuge. Votre site doit donner envie d'y dormir.",
+   "structure": [
+    "photo-plein-cadre+accroche",
+    "telephone-qui-se-redresse",
+    "parcours-chambres-smartphone",
+    "calendrier-sejour",
+    "ordinateur+telephone",
+    "signature"
+   ],
+   "transitions": [
+    "poussee-photo",
+    "redressement-3d",
+    "defilement",
+    "defilement",
+    "iris",
+    "fondu"
+   ],
+   "couleurs": [
+    "#F5F1E9",
+    "#B4B5AC",
+    "#334544",
+    "#222823",
+    "#0F1717"
+   ],
+   "phash": [
+    "d0d1273e1c4de366",
+    "d8f1273c320de371",
+    "cae10f3c3a0de770",
+    "caf10f3c3a0dc770",
+    "cac935b231c99b6c",
+    "c293396c37c89e63",
+    "c296337338cc2e67",
+    "ca9234713bcd366c",
+    "d2d22d672c2cb333",
+    "c2d22d35396ca8db",
+    "c2966d613e683c9b",
+    "c2966d613c68359f",
+    "ebad915d278a5894",
+    "afa2907d472ada94",
+    "afda91254c7ab285",
+    "efa8b14d443ada85",
+    "afa8915d47a25a95",
+    "c0c06f6b90943f3f",
+    "c0c06f6a91943f3f",
+    "c0c06f6a91943f3f"
+   ]
+  }
+ ]
+}

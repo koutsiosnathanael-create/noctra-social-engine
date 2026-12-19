@@ -1,0 +1,101 @@
+{
+ "film": "verane",
+ "fichier": "studio/out/verane/noctra-verane.mp4",
+ "sha256": "4cbf2020da757ae592c0118f1c00398b2070283844bc2a4018ae95dda5456597",
+ "ok": true,
+ "controles": [
+  {
+   "controle": "Compréhension immédiate de l'offre NOCTRA (0–2 s)",
+   "ok": true,
+   "detail": "bandeau « noctra · Création de sites internet » dès la 1re image · accroche : « Création de sites internet pour les marques de mode. »"
+  },
+  {
+   "controle": "Zones de sécurité Instagram",
+   "ok": true,
+   "detail": "tous les textes entre x 40–1040 et y 196–1640"
+  },
+  {
+   "controle": "Aucun texte coupé ou superposé",
+   "ok": true,
+   "detail": "aucune superposition entre blocs de texte"
+  },
+  {
+   "controle": "Interfaces web (vrai site, images, erreurs)",
+   "ok": true,
+   "detail": "verane: 0 erreur(s), 0 image(s) cassée(s)"
+  },
+  {
+   "controle": "Version mobile sans débordement",
+   "ok": true,
+   "detail": "sites à 390 px"
+  },
+  {
+   "controle": "Photographies (licence enregistrée, définition ≥ 1000 px)",
+   "ok": true,
+   "detail": "6 photo(s) Unsplash, licences et empreintes dans licences.json"
+  },
+  {
+   "controle": "Lisibilité sur smartphone",
+   "ok": true,
+   "detail": "plus petit texte du film : 21 px (minimum 21 px sur 1080)"
+  },
+  {
+   "controle": "Ordinateur et smartphone présents",
+   "ok": true,
+   "detail": "navigateur/ordinateur + smartphone réels"
+  },
+  {
+   "controle": "Orthographe",
+   "ok": true,
+   "detail": "aucun mot inconnu"
+  },
+  {
+   "controle": "Fluidité (aucun plan figé ou noir hors signature)",
+   "ok": true,
+   "detail": "figés : [] · noirs : []"
+  },
+  {
+   "controle": "Droits de la musique (licence vérifiée, pas de Content ID)",
+   "ok": true,
+   "detail": "deep house instrumental — arnaud136 · https://pixabay.com/music/upbeat-deep-house-instrumental-354596/"
+  },
+  {
+   "controle": "Niveau sonore (-16 à -14 LUFS, crête ≤ -1 dBTP)",
+   "ok": true,
+   "detail": "-14.9 LUFS · -2.9 dBTP"
+  },
+  {
+   "controle": "Absence de prix",
+   "ok": true,
+   "detail": "aucun montant, devise ni promotion"
+  },
+  {
+   "controle": "Absence de faux clients / faux avis",
+   "ok": true,
+   "detail": "mention « concept fictif » dans la légende et sur l'image"
+  },
+  {
+   "controle": "Cohérence discours / images",
+   "ok": true,
+   "detail": "secteur « mode » montré par le site « verane »"
+  },
+  {
+   "controle": "Appel à l'action commercial",
+   "ok": true,
+   "detail": "signature « Découvrez votre futur site avant de vous engager · Maquette offerte, sans engagement · agencenoctra.com · lien en bio »"
+  },
+  {
+   "controle": "Format Instagram (H.264 1080×1920, 30 i/s, 12–30 s, AAC 48 kHz)",
+   "ok": true,
+   "detail": "1080×1920 · 18.00 s"
+  },
+  {
+   "controle": "Anti-répétition (visuel, musique, structure, accroche)",
+   "ok": true,
+   "detail": "différent des 1 autres films mémorisés"
+  }
+ ],
+ "en_attente": [],
+ "publiable": true,
+ "valide_par": "Nathanael, 19/12/2026"
+}

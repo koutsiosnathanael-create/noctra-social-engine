@@ -1,0 +1,545 @@
+# Studio V7 — 9 contenus. format : demonstration | avant-apres | conseils | offre
+films:
+  noctra:
+    titre: NOCTRA — la maquette offerte
+    site: noctra
+    secteur: agence
+    mot: maquette
+    format: offre
+    famille: présentation minimaliste de l’offre
+    structure:
+    - mur-3d-de-sites+accroche
+    - etape-1-conversation
+    - etape-2-maquette
+    - etape-3-decision-mobile
+    - signature
+    transitions:
+    - mur-en-mouvement
+    - fondu
+    - fondu-enchaine
+    - ascension-telephone
+    - rideau
+    palette:
+    - '#08090B'
+    - '#2F7BFF'
+    - '#F5F5F2'
+    musique: pixabay-600512
+    musique_debut_s: 0.0
+    duree_s: 20
+    accroche: Découvrez votre futur site avant de vous engager.
+    textes:
+    - Découvrez votre futur site avant de vous engager.
+    - Chaque site ci-derrière est une démonstration conçue par NOCTRA.
+    - Vous nous parlez de votre activité.
+    - 'Un message ou un appel suffit : votre métier, vos clients, vos envies.'
+    - Bonjour, je tiens un institut de soins à Namur. Mon site ne me ressemble plus.
+    - Avec plaisir ! Nous préparons votre maquette, offerte et sans engagement.
+    - Nous concevons votre maquette.
+    - Un vrai site, à votre image, sur ordinateur et sur mobile.
+    - Vous décidez. Sans engagement.
+    - La maquette vous plaît ? On construit votre site. Sinon, vous ne nous devez rien.
+    legende: 'Découvrez votre futur site avant de vous engager. ✨
+
+
+      1. Vous nous parlez de votre activité. 2. Nous concevons votre maquette, sur ordinateur et sur mobile. 3. Vous décidez, sans engagement. NOCTRA crée des sites internet premium pour les indépendants et les PME.
+
+
+      Les sites présentés sont des concepts de démonstration, entreprises fictives.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #AgenceWeb #CreationSiteWeb #MaquetteOfferte #EntrepreneurBelgique #Liege'
+    couverture:
+      titre: Votre maquette offerte
+      sous: Sans engagement
+      t: 2.4
+      layout: typo
+  verane:
+    titre: Maison Vérane — site de mode
+    site: verane
+    secteur: mode
+    mot: mode
+    format: demonstration
+    famille: montage éditorial de luxe
+    structure:
+    - accroche+desktop
+    - lookbook-plein-cadre
+    - gros-plan-fiche-produit
+    - mobile-texte
+    - signature
+    transitions:
+    - montee
+    - coupe-sur-drop
+    - zoom-camera
+    - glissement-telephone
+    - rideau-bas
+    palette:
+    - '#F2EEE6'
+    - '#0F0E0C'
+    - '#6A1F1C'
+    musique: pixabay-354596
+    musique_debut_s: 3.0
+    duree_s: 18
+    accroche: Création de sites internet pour les marques de mode.
+    textes:
+    - Création de sites internet pour les marques de mode.
+    - Un lookbook qui met la collection en scène
+    - Prise de rendez-vous d'essayage intégrée
+    - Pensé pour le mobile.
+    - Lookbook, fiches et rendez-vous, du bout du pouce.
+    legende: 'Création de sites internet pour les marques de mode. ✦
+
+
+      Lookbook immersif, fiches pièces soignées, prise de rendez-vous d''essayage et version mobile aussi élégante que l''ordinateur : voici le type de site que NOCTRA crée pour les marques de mode et les ateliers de couture.
+
+
+      Concept NOCTRA · Maison Vérane est une marque fictive, fonctionnalités simulées pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #SiteInternetMode #BoutiqueDeMode #CreateurDeMode #WebDesign #EntrepreneurBelgique'
+    couverture:
+      titre: Sites pour marques de mode
+      sous: Lookbook · essayage · mobile
+      t: 6.2
+      layout: split
+  ferrand:
+    titre: Maison Ferrand — avant/après interactif
+    site: ferrand
+    secteur: artisanat
+    mot: boulang
+    format: avant-apres
+    famille: avant/après interactif
+    structure:
+    - accroche+ancien-site
+    - comparateur-curseur
+    - pivot-3d-apres
+    - commande-en-ligne
+    - comparatif-mobile
+    - signature
+    transitions:
+    - apparition
+    - glissiere
+    - rotation-3d
+    - defilement
+    - cote-a-cote
+    - iris
+    palette:
+    - '#F6EFE3'
+    - '#6E3517'
+    - '#D79B3B'
+    musique: pixabay-613522
+    musique_debut_s: 4.0
+    duree_s: 20
+    accroche: Voici comment nous moderniserions le site de votre commerce.
+    textes:
+    - Voici comment nous moderniserions le site de votre commerce.
+    - 'Avant : commandes par téléphone uniquement'
+    - 'Après : commande en ligne, retrait sans attente'
+    - Avant
+    - Après
+    - Enfin lisible sur mobile.
+    legende: 'Voici comment nous moderniserions le site de votre commerce. 🥖
+
+
+      Avant : un site daté, illisible sur mobile, des commandes uniquement par téléphone. Après : une vraie vitrine, la commande en ligne en trois gestes et un affichage parfait sur smartphone.
+
+
+      Concept NOCTRA · Maison Ferrand est une boulangerie fictive, commande simulée pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #RefonteSiteWeb #Boulangerie #ArtisanBelgique #CommerceLocal #SiteInternetProfessionnel'
+    couverture:
+      titre: 'Avant / après : boulangerie'
+      sous: Refonte complète du site
+      t: 8.4
+      layout: carte
+  oree:
+    titre: Orée — démonstration site gastronomique
+    site: oree
+    secteur: gastronomie
+    mot: restaurant
+    format: demonstration
+    famille: démonstration de fonctionnalités
+    structure:
+    - photo-plein-cadre+navigateur
+    - defilement-site
+    - menu-interactif
+    - reservation-mobile
+    - signature
+    transitions:
+    - carte-qui-monte
+    - flou-photo
+    - onglets
+    - tap-ecran
+    - iris
+    palette:
+    - '#3F4A38'
+    - '#EEE8DC'
+    - '#B04E2A'
+    musique: pixabay-612507
+    musique_debut_s: 2.0
+    duree_s: 18
+    accroche: Votre restaurant mérite un site à la hauteur de votre cuisine.
+    textes:
+    - Votre restaurant mérite un site à la hauteur de votre cuisine.
+    - Le menu, modifiable en un instant
+    - Réservation en trois gestes
+    legende: 'Votre restaurant mérite un site à la hauteur de votre cuisine. 🍽️
+
+
+      Une photographie qui donne faim, un menu de la semaine modifiable en un instant et une réservation en trois gestes sur mobile : NOCTRA crée des sites de restaurant pensés pour remplir les tables.
+
+
+      Concept NOCTRA · Orée est un restaurant fictif, réservation simulée pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #SiteInternetRestaurant #Restaurateur #Gastronomie #RestaurantBelgique #WebDesign'
+    couverture:
+      titre: Sites pour restaurants
+      sous: Menu · réservation · mobile
+      t: 11.2
+      layout: plein
+  arden:
+    titre: Arden — 3 conseils pour les garages
+    site: arden
+    secteur: automobile
+    mot: garage
+    format: conseils
+    famille: conseils professionnels (audit)
+    structure:
+    - accroche+desktop
+    - conseil-1-zoom-cta
+    - conseil-2-filtres
+    - conseil-3-formulaire-mobile
+    - signature
+    transitions:
+    - apparition
+    - zoom-anneau
+    - defilement
+    - volet-gauche
+    - volet-gauche
+    palette:
+    - '#0D0E10'
+    - '#E2231A'
+    - '#F1F0EC'
+    musique: pixabay-641560
+    musique_debut_s: 0.0
+    duree_s: 20
+    accroche: 'Garages : 3 détails qui font prendre rendez-vous.'
+    textes:
+    - 'Garages : 3 détails qui font prendre rendez-vous.'
+    - Un bouton de rendez-vous visible dès l'arrivée
+    - Des véhicules filtrables en un geste
+    - Un formulaire court, pensé pour le mobile
+    legende: 'Garages : 3 détails qui font prendre rendez-vous sur votre site. 🔧
+
+
+      1. Un bouton de rendez-vous visible dès l''arrivée. 2. Des véhicules filtrables en un geste. 3. Un formulaire court, pensé pour le mobile. Enregistrez ce post pour votre prochaine refonte.
+
+
+      Concept NOCTRA · Arden est un garage fictif, formulaire simulé pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #Garage #Automobile #SiteInternetProfessionnel #ConseilsWeb #PMEBelgique'
+    couverture:
+      titre: 'Garages : 3 détails qui font prendre rendez-vous'
+      sous: Conseils NOCTRA
+      t: 5.6
+      layout: typo
+  aurelle:
+    titre: Aurelle — expérience immersive immobilier
+    site: aurelle
+    secteur: immobilier
+    mot: immobili
+    format: demonstration
+    famille: expérience immersive
+    structure:
+    - accroche+navigateur-immersif
+    - recherche-curseur
+    - selection-biens
+    - galerie-fondus
+    - visite-mobile
+    - signature
+    transitions:
+    - poussee-lente
+    - clic
+    - glissement
+    - fondu-enchaine
+    - ascension-telephone
+    - rideau
+    palette:
+    - '#0E1216'
+    - '#C8AF84'
+    - '#F4F0E8'
+    musique: pixabay-625724
+    musique_debut_s: 3.0
+    duree_s: 20
+    accroche: Et si vos biens immobiliers disposaient d'une vitrine d'exception ?
+    textes:
+    - Et si vos biens disposaient d'une vitrine d'exception ?
+    - Recherche raffinée, en un clic
+    - Chaque bien, mis en lumière
+    - Une galerie qui laisse respirer chaque pièce
+    - Visite privée réservée sur mobile
+    legende: 'Et si vos biens immobiliers disposaient d''une vitrine d''exception ? 🏛️
+
+
+      Ouverture plein écran, recherche raffinée, galeries qui laissent respirer chaque pièce et réservation de visite privée sur mobile : NOCTRA crée des sites pour les agences immobilières de prestige.
+
+
+      Concept NOCTRA · Aurelle est une agence fictive, visite simulée pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #ImmobilierDeLuxe #AgenceImmobiliere #ImmobilierBelgique #SiteInternetProfessionnel #WebDesign'
+    couverture:
+      titre: Sites pour l’immobilier de prestige
+      sous: Recherche · galerie · visite
+      t: 5.0
+      layout: split
+  seve:
+    titre: Sève — avant/après en carte 3D
+    site: seve
+    secteur: beaute
+    mot: institut
+    format: avant-apres
+    famille: avant/après 3D + parcours client mobile
+    structure:
+    - accroche+carte-ancien-site
+    - retournement-3d
+    - nouveau-site
+    - parcours-client-smartphone
+    - signature
+    transitions:
+    - apparition
+    - retournement-carte
+    - glissement
+    - volet-haut
+    - rideau
+    palette:
+    - '#F6F1EA'
+    - '#4A4A33'
+    - '#A86A4F'
+    musique: pixabay-195554
+    musique_debut_s: 0.0
+    duree_s: 20
+    accroche: Vos soins sont raffinés. Votre site devrait l'être aussi.
+    textes:
+    - Vos soins sont raffinés. Votre site devrait l'être aussi.
+    - 'Avant : un site daté, sans réservation'
+    - 'Après : un site qui donne envie de réserver'
+    - 1 · Choisir son soin
+    - 2 · Choisir son créneau
+    - 3 · Confirmer en un geste
+    legende: 'Vos soins sont raffinés. Votre site devrait l''être aussi. 🌿
+
+
+      Avant : un site daté, une liste de soins et « appelez-nous ». Après : une vitrine apaisante et une réservation en trois gestes sur smartphone, comme vos clientes l''attendent.
+
+
+      Concept NOCTRA · Sève est un institut fictif, réservation simulée pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #InstitutDeBeaute #Esthetique #BienEtre #RefonteSiteWeb #EntrepreneurBelgique'
+    couverture:
+      titre: 'Avant / après : institut de beauté'
+      sous: Réservation en 3 gestes
+      t: 6.8
+      layout: carte
+  halde:
+    titre: Atelier Halde — coulisses de conception
+    site: halde
+    secteur: architecture
+    mot: architect
+    format: conseils
+    famille: coulisses de conception + présentation 3D
+    structure:
+    - accroche+plan-filaire
+    - balayage-plan-vers-design
+    - presentation-3d-ordinateur-mobile
+    - formulaire-contact
+    - signature
+    transitions:
+    - apparition
+    - balayage-scanner
+    - orbite-3d
+    - volet-haut
+    - rideau
+    palette:
+    - '#F2F1ED'
+    - '#141414'
+    - '#2448FF'
+    musique: pixabay-567719
+    musique_debut_s: 0.0
+    duree_s: 20
+    accroche: 'Coulisses : du premier plan au site final d''un architecte.'
+    textes:
+    - 'Coulisses : du premier plan au site final d''un architecte.'
+    - '1 · Le plan : structure et parcours'
+    - '2 · Le design : matières et photographies'
+    - 3 · Ordinateur et mobile, testés ensemble
+    - 4 · Un contact en deux clics
+    legende: 'Coulisses : du premier plan au site final d''un architecte. 📐
+
+
+      Tout commence par un plan : structure, parcours, priorités. Viennent ensuite le design, les matières et les photographies, puis les tests sur ordinateur et sur mobile.
+
+
+      Concept NOCTRA · Atelier Halde est un cabinet fictif, formulaire simulé pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #Architecte #Architecture #WebDesign #CoulissesWeb #SiteInternetProfessionnel'
+    couverture:
+      titre: 'Coulisses : du plan au site final'
+      sous: Architecture
+      t: 7.0
+      layout: typo
+  halcyon:
+    titre: Halcyon — film publicitaire site tech
+    site: halcyon
+    secteur: technologie
+    mot: tech
+    format: demonstration
+    famille: film publicitaire cinématographique (clair)
+    structure:
+    - laptop-studio-clair+accroche
+    - plongee-dans-ecran
+    - tableau-de-bord-gros-plan
+    - alerte-gros-plan
+    - mobile-volet
+    - signature
+    transitions:
+    - lueur
+    - travelling-avant
+    - panoramique
+    - zoom-detail
+    - volet-lateral
+    - fondu
+    palette:
+    - '#EEEBE5'
+    - '#111214'
+    - '#FF8A1F'
+    musique: pixabay-641826
+    musique_debut_s: 9.0
+    duree_s: 23
+    accroche: Votre logiciel mérite un site qui le rend évident.
+    textes:
+    - Votre logiciel mérite un site qui le rend évident.
+    - 'Nous créons le site vitrine des entreprises tech : clair, rapide, convaincant.'
+    - Le produit, démontré dès la page d'accueil
+    - Chaque fonctionnalité, comprise en un regard
+    - Le même site, impeccable sur mobile
+    legende: 'Votre logiciel mérite un site qui le rend évident. ⚡
+
+
+      NOCTRA crée le site vitrine des entreprises tech et des éditeurs de logiciels : une page d''accueil qui démontre le produit, des fonctionnalités comprises en un regard et une version mobile irréprochable. Nous concevons
+      le site, pas le logiciel.
+
+
+      Concept NOCTRA · Halcyon est une entreprise fictive, site de démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #SiteInternetSaaS #Startup #EntrepriseTech #WebDesign #PMEBelgique'
+    couverture:
+      titre: Sites pour entreprises tech
+      sous: Le produit, démontré dès l’accueil
+      t: 9.0
+      layout: split
+  valdor:
+    titre: Valdor — parcours smartphone d'une maison d'hôtes
+    site: valdor
+    secteur: hotellerie
+    mot: maison d'hôtes
+    format: demonstration
+    famille: parcours smartphone + multi-écrans
+    structure:
+    - photo-plein-cadre+accroche
+    - telephone-qui-se-redresse
+    - parcours-chambres-smartphone
+    - calendrier-sejour
+    - ordinateur+telephone
+    - signature
+    transitions:
+    - poussee-photo
+    - redressement-3d
+    - defilement
+    - defilement
+    - iris
+    - fondu
+    palette:
+    - '#1F3A3D'
+    - '#F4EFE6'
+    - '#B8904F'
+    musique: pixabay-354596
+    musique_debut_s: 3.0
+    duree_s: 20
+    accroche: Votre maison d'hôtes est un refuge. Votre site doit donner envie d'y dormir.
+    textes:
+    - Votre maison d'hôtes est un refuge. Votre site doit donner envie d'y dormir.
+    - Les chambres, en un geste
+    - 'Les dates, le séjour : demandé'
+    - Le même site, sur tous les écrans.
+    - Ordinateur, tablette, smartphone
+    legende: 'Votre maison d''hôtes est un refuge. Votre site doit donner envie d''y dormir. 🌙
+
+
+      Des photos qui font voyager, des chambres que l''on découvre d''un geste et une demande de séjour en quelques secondes, sur smartphone comme sur ordinateur : voici le type de site que NOCTRA crée pour les hôtels et maisons d''hôtes.
+
+
+      Concept NOCTRA · Valdor est une maison d''hôtes fictive, demande de séjour simulée pour la démonstration.
+
+
+      👉 Découvrez votre futur site avant de vous engager : maquette offerte, sans engagement. Lien en bio · agencenoctra.com
+
+      💬 Ou écrivez « MAQUETTE » en message privé.
+
+
+      #SiteInternetHotel #MaisonDHotes #Hotellerie #TourismeBelgique #WebDesign'
+    couverture:
+      titre: Sites pour hôtels et maisons d’hôtes
+      sous: Chambres · séjour · mobile
+      t: 8.4
+      layout: split

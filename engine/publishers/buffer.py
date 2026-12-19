@@ -186,6 +186,8 @@ class Buffer:
 
     def publish(self, fmt: str, caption: str, image_urls: list[str], video_url: str | None = None,
                 cover_url: str | None = None, due_in: float = 2.0) -> dict:
+        from ..studio import gate      # Studio V6 : aucun média sans approbation humaine (règle du 19/12/2026)
+        gate.require([video_url] if fmt == "reel" else list(image_urls))
         self.discover()
         if fmt == "reel":
             aid = self.upload(video_url, "reel.mp4")
@@ -201,6 +203,8 @@ class Buffer:
         return self._create(caption, assets, "post", due_in)
 
     def story(self, image_url: str | None = None, video_url: str | None = None, due_in: float = 2.0) -> dict:
+        from ..studio import gate
+        gate.require([video_url or image_url])
         self.discover()
         aid = self.upload(video_url or image_url, "story.mp4" if video_url else "story.jpg")
         return self._create("", [{"video" if video_url else "image": {"id": aid}}], "story", due_in)

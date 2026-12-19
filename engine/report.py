@@ -60,8 +60,34 @@ def daily(cfg, st, d: date) -> str:
     alerts = _alerts(cfg, st, d)
     if alerts:
         L += ["## ⚠️ À regarder"] + [f"- {a}" for a in alerts] + [""]
+    sd = st.get("studio") or {}
+    jour = (sd.get("jours") or {}).get(d.isoformat())
+    if sd:
+        L.append("## Studio (1 Reel premium + 1 Story par jour, contenus validés uniquement)")
+        if jour and jour.get("film"):
+            for k in (jour["film"], f"{jour['film']}-story"):
+                r = (sd.get("programmes") or {}).get(k) or {}
+                L.append(f"- {'Reel' if r.get('type') == 'reel' else 'Story'} « {jour['film']} » : {r.get('status', '—')} {r.get('link') or ''}")
+        elif jour:
+            L.append(f"- Aucune publication : {jour.get('raison')}")
+        else:
+            L.append("- Rien de programmé pour l'instant (créneau " + str((cfg.get("studio_v6") or {}).get("creneau", "12:20")) + ").")
+        try:
+            from .studio import daily as _d
+            _sv = cfg.get("studio_v6") or {}
+            L.append(f"- Réserve : **{len(_d.stock(st))} jour(s)** de contenus approuvés (objectif {_sv.get('reserve_cible_jours', 30)}, "
+                     f"nouveau lot demandé sous {_sv.get('renouvellement_sous_jours', 21)})")
+        except Exception:  # noqa: BLE001
+            pass
+        L.append("")
+    pr = st.get("prospection") or {}
+    if pr.get("jour") == d.isoformat():
+        L += ["## Prospection (NOCTRA SOCIAL PROSPECTOR)",
+              f"- Zone : {pr.get('zone')} · prospects qualifiés : **{pr.get('retenus', 0)}** · top 3 et messages dans le Control Center"
+              + (f" · ⚠️ {pr['erreur']}" if pr.get("erreur") else ""),
+              "- Aucun message n'est envoyé automatiquement : brouillons à relire et envoyer à la main.", ""]
     wd = st.get("watchdog") or {}
-    if wd.get("date") == d.isoformat():
+    if wd.get("date") == d.isoformat() and wd.get("confirmed"):
         pub = {p.get("key"): p for p in st.get("published", [])}
         conf = wd.get("confirmed", [])
         L += ["## Publications du jour (confirmées sur Instagram)",

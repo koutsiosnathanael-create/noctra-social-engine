@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sève — Institut de soins, Namur</title>
+<link rel="stylesheet" href="/assets/studio/fonts/fonts.css">
+<style>
+:root{--milk:#F6F1EA;--sand:#E9DFD1;--olive:#4A4A33;--clay:#A86A4F;--ink:#25231C;--mute:#7D776A;--line:rgba(37,35,28,.13)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--milk);color:var(--ink);font-family:'Outfit',sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.g{font-family:'EB Garamond',serif;font-weight:400}
+header{position:absolute;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:30px 56px}
+.logo{font-family:'EB Garamond',serif;font-size:38px;letter-spacing:.02em}
+.logo i{color:var(--clay)}
+header nav{display:flex;gap:34px;font-size:14px;letter-spacing:.08em}
+.rdv{background:var(--olive);color:var(--milk);padding:14px 24px;border-radius:999px;font-size:14px;font-weight:400}
+.burger{display:none;width:24px;height:11px;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:56px;padding:140px 56px 70px}
+.hero h1{font-family:'EB Garamond',serif;font-weight:400;font-size:clamp(70px,8vw,138px);line-height:.92;letter-spacing:-.02em}
+.hero h1 i{color:var(--clay)}
+.hero p{font-size:19px;line-height:1.6;color:#4d4a40;max-width:440px;margin:28px 0 34px}
+.acts{display:flex;gap:14px;align-items:center}
+.acts a:first-child{background:var(--clay);color:#fff;padding:18px 28px;border-radius:999px;font-size:15px;font-weight:400}
+.acts a:last-child{border-bottom:1px solid var(--ink);padding-bottom:3px;font-size:15px}
+.arch{height:76vh;min-height:560px;border-radius:300px 300px 26px 26px;overflow:hidden;position:relative}
+.arch img{transform:scale(1.12);animation:s 2.6s cubic-bezier(.2,.7,.1,1) forwards}
+@keyframes s{to{transform:scale(1)}}
+.badge{position:absolute;left:24px;bottom:24px;background:rgba(246,241,234,.92);padding:14px 18px;border-radius:16px;font-size:14px}
+.rise{opacity:0;transform:translateY(30px);animation:r 1.1s cubic-bezier(.2,.7,.1,1) forwards}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+@keyframes r{to{opacity:1;transform:none}}
+section{padding:110px 56px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px}
+.sh h2{font-family:'EB Garamond',serif;font-weight:400;font-size:clamp(46px,5vw,80px);line-height:.98}
+.sh p{max-width:380px;color:var(--mute);line-height:1.65}
+.soins{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.soin{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line)}
+.soin .ph{height:300px}
+.soin .b{padding:24px}
+.soin h3{font-family:'EB Garamond',serif;font-weight:400;font-size:30px}
+.soin p{color:var(--mute);margin:8px 0 18px;line-height:1.5}
+.soin .meta{display:flex;justify-content:space-between;font-size:14px}
+.soin .meta b{font-weight:400;color:var(--clay)}
+/* réservation */
+.book{background:var(--olive);color:var(--milk);border-radius:36px;margin:0 24px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.book .ph{min-height:640px}
+.bk{padding:70px 60px}
+.bk h2{font-family:'EB Garamond',serif;font-weight:400;font-size:60px;line-height:1}
+.bk .sub{color:#c9c6b1;margin:12px 0 30px}
+.lab{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#c9c6b1;margin:24px 0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.c{border:1px solid rgba(246,241,234,.3);padding:13px 18px;border-radius:999px;cursor:pointer;font:300 15px 'Outfit';background:transparent;color:var(--milk);transition:all .35s}
+.c.on{background:var(--milk);color:var(--olive);border-color:var(--milk)}
+.go{margin-top:34px;display:inline-block;background:var(--clay);color:#fff;padding:18px 30px;border-radius:999px;font-size:15px;cursor:pointer}
+.ok{display:none;margin-top:30px;border:1px solid rgba(246,241,234,.35);border-radius:22px;padding:22px}
+.ok.on{display:block}
+.ok b{font-family:'EB Garamond',serif;font-weight:400;font-size:30px;display:block}
+.demo{font-size:12px;color:#b9b6a0;margin-top:10px}
+footer{padding:46px 56px;display:flex;justify-content:space-between;color:var(--mute);font-size:14px;flex-wrap:wrap;gap:16px}
+.reveal{opacity:0;transform:translateY(46px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.1,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){
+ header{padding:20px 22px}header nav,.rdv{display:none}.burger{display:block}.logo{font-size:30px}
+ .hero{grid-template-columns:1fr;padding:96px 22px 50px;gap:30px;min-height:0}
+ .hero h1{font-size:64px}.hero p{font-size:16px;margin:20px 0 26px}
+ .arch{height:430px;min-height:0;border-radius:200px 200px 22px 22px}
+ section{padding:70px 22px}.sh{flex-direction:column;align-items:flex-start}
+ .soins{grid-template-columns:1fr}.soin .ph{height:220px}
+ .book{grid-template-columns:1fr;margin:0 10px;border-radius:28px}.book .ph{min-height:240px;height:240px}
+ .bk{padding:40px 22px 50px}.bk h2{font-size:44px}
+ footer{padding:36px 22px}
+}
+</style>
+</head>
+<body>
+<header><div class="logo">Sè<i>v</i>e</div><nav><a>Soins</a><a>L'institut</a><a>Rituels</a></nav><a class="rdv">Réserver un soin</a><div class="burger"></div></header>
+<section class="hero">
+  <div>
+    <h1 class="rise d1">Le soin,<br>comme un <i>rituel.</i></h1>
+    <p class="rise d2">Soins du visage et massages sur mesure, dans un institut baigné de lumière. Réservez votre moment en quelques secondes.</p>
+    <div class="acts rise d3"><a id="cta">Réserver un soin</a><a>Découvrir les rituels</a></div>
+  </div>
+  <div class="arch"><img src="/assets/studio/photos/beaute_1.jpg" alt="Salle de soin lumineuse"><div class="badge">Ouvert du mardi au samedi</div></div>
+</section>
+<section id="soins">
+  <div class="sh"><h2>Nos rituels<br><i class="g" style="color:var(--clay)">signature</i></h2><p>Des protocoles pensés pour chaque peau, avec des produits choisis pour leur douceur.</p></div>
+  <div class="soins">
+    <article class="soin reveal"><div class="ph"><img src="/assets/studio/photos/beaute_16.jpg" alt=""></div><div class="b"><h3>Rituel visage</h3><p>Nettoyage, modelage et masque adapté.</p><div class="meta"><span>Visage</span><b>60 min</b></div></div></article>
+    <article class="soin reveal"><div class="ph"><img src="/assets/studio/photos/beaute_20.jpg" alt=""></div><div class="b"><h3>Massage enveloppant</h3><p>Huiles chaudes, gestes lents et profonds.</p><div class="meta"><span>Corps</span><b>75 min</b></div></div></article>
+    <article class="soin reveal"><div class="ph"><img src="/assets/studio/photos/beaute_14.jpg" alt=""></div><div class="b"><h3>Éclat express</h3><p>Le coup d'éclat avant un événement.</p><div class="meta"><span>Visage</span><b>30 min</b></div></div></article>
+  </div>
+</section>
+<div class="book" id="resa">
+  <div class="ph"><img src="/assets/studio/photos/beaute_0.jpg" alt=""></div>
+  <div class="bk">
+    <h2>Réserver<br>votre soin</h2><p class="sub">Choisissez votre rituel, votre jour et votre heure.</p>
+    <div class="lab">Rituel</div><div class="row" id="r1"><button class="c on">Rituel visage</button><button class="c">Massage enveloppant</button><button class="c">Éclat express</button></div>
+    <div class="lab">Jour</div><div class="row" id="r2"><button class="c">Mar 15</button><button class="c on">Mer 16</button><button class="c">Jeu 17</button><button class="c">Sam 19</button></div>
+    <div class="lab">Heure</div><div class="row" id="r3"><button class="c">10:00</button><button class="c on">14:30</button><button class="c">16:00</button></div>
+    <a class="go" id="go">Confirmer le rendez-vous</a>
+    <div class="ok" id="ok"><b>À très vite.</b><span id="oks">Rituel visage, mercredi 16 à 14:30.</span><div class="demo">Démonstration : réservation simulée.</div></div>
+  </div>
+</div>
+<footer><span>Sève · Institut de soins · Namur</span><span>Concept fictif imaginé par NOCTRA</span></footer>
+<script>
+['r1','r2','r3'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('.c');if(!b)return;document.querySelectorAll('#'+id+' .c').forEach(x=>x.classList.remove('on'));b.classList.add('on');upd()}));
+const days={Mar:'mardi',Mer:'mercredi',Jeu:'jeudi',Sam:'samedi'};
+function upd(){const r=document.querySelector('#r1 .on').textContent,[d,n]=document.querySelector('#r2 .on').textContent.split(' '),h=document.querySelector('#r3 .on').textContent;document.getElementById('oks').textContent=`${r}, ${days[d]} ${n} à ${h}.`}
+document.getElementById('go').addEventListener('click',()=>{document.getElementById('go').style.display='none';document.getElementById('ok').classList.add('on')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*.12+'s';io.observe(el)});
+</script>
+</body>
+</html>

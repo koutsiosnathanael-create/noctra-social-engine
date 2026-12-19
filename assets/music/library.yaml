@@ -1,0 +1,430 @@
+# Bibliothèque musicale NOCTRA — Studio V6
+# Règles : uniquement des morceaux instrumentaux dont l'usage commercial sur Instagram est autorisé,
+# licence vérifiée sur la page source, aucun morceau « Content ID Registered » (droits incertains sur les
+# réseaux sociaux), aucun morceau généré par le code.
+#
+# statut : en_attente_ecoute → (écoute humaine par Nathanael) → valide | ecarte
+# Tant qu'un morceau n'est pas « valide », aucune vidéo qui l'utilise ne peut être publiée (engine/studio/gate.py).
+#
+# Fichiers : extraits de 32 s (MP3 256 kb/s d'origine, coupés sans réencodage) dans assets/music/tracks/.
+# Preuve de téléchargement : assets/music/proof/fetch-2026-12-19.json (URL de la page, URL du fichier,
+# date et heure, empreinte SHA-256 du fichier complet, statut Content ID lu sur la page).
+
+licences:
+  pixabay:
+    nom: Pixabay Content License
+    url: https://pixabay.com/service/license-summary/
+    resume: >-
+      Utilisation gratuite, y compris commerciale, sans attribution obligatoire, dans des vidéos publiées sur
+      les réseaux sociaux. Interdits : revendre ou distribuer le morceau seul sans modification, l'enregistrer
+      soi-même dans un système d'identification de contenu (Content ID), l'utiliser comme marque.
+    verifie_le: "2026-12-19"
+    risque: >-
+      L'absence de mention « Content ID Registered » n'est PAS une garantie contre une réclamation automatique
+      sur Instagram/Facebook. En cas de réclamation : conserver la preuve (page + fichier + date), contester avec
+      la licence Pixabay, retirer le morceau de la bibliothèque (statut « ecarte ») et ne plus jamais le réutiliser.
+
+morceaux:
+  pixabay-354596:
+    titre: deep house instrumental
+    auteur: arnaud136
+    source: https://pixabay.com/music/upbeat-deep-house-instrumental-354596/
+    fichier_source: https://cdn.pixabay.com/download/audio/2025/06/04/audio_92b7c77d6f.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19.json#mode
+    sha256_fichier_complet: 1da6d381db0519e61e0bf66eb2b43e1e5087982ebc4a480abb3deff2557b5c43
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: deep house instrumentale, élégante, groove régulier
+    directions: [mode, beaute, lifestyle]
+    tempo_bpm: 123
+    duree_totale_s: 231
+    extrait_s: [24, 56]
+    duree_extrait_s: 32
+    temps_forts_extrait_s: {drop: 7.0}
+    fichier: assets/music/tracks/mode.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-613522:
+    titre: Inspiration Corporate
+    auteur: AtlasAudio
+    source: https://pixabay.com/music/corporate-inspiration-corporate-613522/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/10/01/audio_12266f35a1.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19.json#avap
+    sha256_fichier_complet: a6526ecdeaae878f0da7126b3b816a793e8a9f56e6e5ca03dbac711e51552338
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: introduction retenue puis montée positive — idéal pour un avant/après
+    directions: [transformation, services, artisanat]
+    tempo_bpm: 108
+    duree_totale_s: 188
+    extrait_s: [8, 40]
+    duree_extrait_s: 32
+    temps_forts_extrait_s: {montee: 10.0}
+    fichier: assets/music/tracks/avap.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-612507:
+    titre: Restaurant Jazz
+    auteur: BLESKSOUND
+    source: https://pixabay.com/music/modern-jazz-restaurant-jazz-612507/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/09/29/audio_5b4dbae553.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19.json#gastro
+    sha256_fichier_complet: 4091434be87a84cb016c444a12c78685e84a3142aea2eea828a0e637e9bb06e8
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: jazz instrumental moderne, chaleureux, piano et rythmique légère
+    directions: [gastronomie, restauration, hotellerie]
+    tempo_bpm: 86
+    duree_totale_s: 160
+    extrait_s: [6, 38]
+    duree_extrait_s: 32
+    fichier: assets/music/tracks/gastro.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-641826:
+    titre: Cinematic Electronic Music
+    auteur: 331music
+    source: https://pixabay.com/music/main-title-cinematic-electronic-music-641826/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/11/25/audio_7d3857d42a.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19.json#tech
+    sha256_fichier_complet: 000981ae02547745d3a0a2aa2236dcc20eaca0ba72fe4722b7ee70d46323fbd2
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: électronique cinématographique, tension puis impact, fin naturelle
+    directions: [technologie, automobile, sport]
+    tempo_bpm: 152
+    duree_totale_s: 114
+    extrait_s: [82, 114]
+    duree_extrait_s: 32
+    temps_forts_extrait_s: {impact: 11.0, fin: 31.0}
+    fichier: assets/music/tracks/tech.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-625724:
+    titre: Piano And Strings
+    auteur: AtlasAudio
+    source: https://pixabay.com/music/modern-classical-piano-and-strings-625724/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/10/23/audio_638a664a8e.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19.json#immo
+    sha256_fichier_complet: 4417c593967622309e092366a7bf2c1ea0c8005af2e85ac79df2f407da6d7fe2
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: piano et cordes, orchestral moderne et raffiné
+    directions: [immobilier, architecture, joaillerie]
+    tempo_bpm: 118
+    duree_totale_s: 200
+    extrait_s: [34, 66]
+    duree_extrait_s: 32
+    fichier: assets/music/tracks/immo.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-641560:
+    titre: Car Commercial
+    auteur: Sub_Clair
+    source: https://pixabay.com/music/funk-car-commercial-641560/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/11/24/audio_320d78b35e.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19-b.json#auto
+    sha256_fichier_complet: 05c6a3f94d5fb54bba73b39a26675740b6afa21d6d013bb8b346fcdb77547f7c
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: funk électronique dynamique, impact net — automobile
+    directions: [automobile, sport]
+    tempo_bpm: 110
+    duree_totale_s: 148
+    extrait_s: [12, 36]
+    duree_extrait_s: 24
+    temps_forts_extrait_s: {'impact': 4.0}
+    fichier: assets/music/tracks/auto.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-567719:
+    titre: Reflection - Reflections
+    auteur: tape-echo
+    source: https://pixabay.com/music/orchestral-reflection-reflections-567719/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/07/15/audio_3d48fb680c.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19-b.json#archi
+    sha256_fichier_complet: 0e867793f342c15ec73b89a487009cf26aee36cc2f8574ecc0b97b0268d5b234
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: orchestral minimaliste, cordes et pulsation lente — architecture
+    directions: [architecture, decoration]
+    tempo_bpm: 90
+    duree_totale_s: 133
+    extrait_s: [66, 90]
+    duree_extrait_s: 24
+    temps_forts_extrait_s: {'montee': 8.0}
+    fichier: assets/music/tracks/archi.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-195554:
+    titre: Minimal Piano Strings
+    auteur: TheoJT
+    source: https://pixabay.com/music/solo-piano-minimal-piano-strings-195554/
+    fichier_source: https://cdn.pixabay.com/download/audio/2024/03/11/audio_4f200ac5fb.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19-b.json#beaute
+    sha256_fichier_complet: 8ae9b95a9256198c0f4a823707c83499f074ec0d80c73884effb6adb52ad244b
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: piano et cordes doux, raffiné — beauté, bien-être
+    directions: [beaute, bien-etre, fleuristes]
+    tempo_bpm: 80
+    duree_totale_s: 53
+    extrait_s: [14, 38]
+    duree_extrait_s: 24
+    temps_forts_extrait_s: {}
+    fichier: assets/music/tracks/beaute.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+  pixabay-600512:
+    titre: Ambient Fashion Technology Design Music
+    auteur: 331music
+    source: https://pixabay.com/music/ambient-ambient-fashion-technology-design-music-600512/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/09/09/audio_9c8428dcc8.mp3
+    licence: pixabay
+    content_id: false
+    preuve: assets/music/proof/fetch-2026-12-19-b.json#offre
+    sha256_fichier_complet: fba0476ebbe4cb75d5f461f79eb2aab68429b196d71f939ba48a8266db92481c
+    restrictions: Pas de revente du morceau seul ; ne pas l'enregistrer dans Content ID.
+    ambiance: ambient électronique premium, montée claire — présentation NOCTRA, technologie
+    directions: [noctra, technologie]
+    tempo_bpm: 120
+    duree_totale_s: 142
+    extrait_s: [14, 38]
+    duree_extrait_s: 24
+    temps_forts_extrait_s: {'montee': 4.0}
+    fichier: assets/music/tracks/offre.mp3
+    statut: valide
+    valide_le: \"2026-12-19\"
+    valide_par: Nathanael (écoute dans les 9 vidéos V7 validées)
+
+# Catalogue progressif : morceaux repérés le 19/12/2026, page vérifiée (Pixabay Content License, pas de mention
+# « Content ID Registered », instrumental). Téléchargement et extrait par la tâche « music-refill » (GitHub Actions),
+# empreinte enregistrée, puis écoute humaine obligatoire avant tout usage.
+catalogue:
+  pixabay-624653:
+    titre: "Ambient House"
+    auteur: Kulakovka
+    source: https://pixabay.com/music/house-ambient-house-624653/
+    licence: pixabay
+    content_id: false
+    directions: [mode, beaute]
+    statut: a_telecharger
+  pixabay-605765:
+    titre: "House - July"
+    auteur: Easy_Eva
+    source: https://pixabay.com/music/electronic-house-july-605765/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/09/18/audio_02e0cf6130.mp3
+    licence: pixabay
+    content_id: false
+    directions: [mode, evenementiel]
+    statut: a_telecharger
+  pixabay-580004:
+    titre: "House - Flying"
+    auteur: tape-echo
+    source: https://pixabay.com/music/house-house-flying-580004/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/08/04/audio_44ad41c06c.mp3
+    licence: pixabay
+    content_id: false
+    directions: [mode, hotels]
+    statut: a_telecharger
+  pixabay-538759:
+    titre: "Deep House Sunset"
+    auteur: sunset-house-grooves
+    source: https://pixabay.com/music/soft-house-deep-house-sunset-538759/
+    licence: pixabay
+    content_id: false
+    directions: [mode, tourisme]
+    statut: a_telecharger
+  pixabay-625695:
+    titre: "Cinematic Piano"
+    auteur: AtlasAudio
+    source: https://pixabay.com/music/modern-classical-cinematic-piano-625695/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/10/23/audio_4a5dbf55da.mp3
+    licence: pixabay
+    content_id: false
+    directions: [immobilier, hotels]
+    statut: a_telecharger
+  pixabay-640142:
+    titre: "Elegant Piano"
+    auteur: AtlasAudio
+    source: https://pixabay.com/music/modern-classical-elegant-piano-640142/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/11/20/audio_26a8cea7e5.mp3
+    licence: pixabay
+    content_id: false
+    directions: [immobilier, bijouterie]
+    statut: a_telecharger
+  pixabay-564842:
+    titre: "Luxury Cinematic Background Music for Elegant Real Estate Videos"
+    auteur: DesiFreeMusic
+    source: https://pixabay.com/music/epic-classical-luxury-cinematic-background-music-for-elegant-real-estate-videos-564842/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/07/10/audio_6f3b750fc0.mp3
+    licence: pixabay
+    content_id: false
+    directions: [immobilier]
+    statut: a_telecharger
+  pixabay-563578:
+    titre: "Jazz Restaurant Music"
+    auteur: alex-morgan
+    source: https://pixabay.com/music/modern-jazz-jazz-restaurant-music-563578/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/07/13/audio_3f895b8721.mp3
+    licence: pixabay
+    content_id: false
+    directions: [restauration]
+    statut: a_telecharger
+  pixabay-563576:
+    titre: "Jazz Lounge Restaurant Music"
+    auteur: alex-morgan
+    source: https://pixabay.com/music/modern-jazz-jazz-lounge-restaurant-music-563576/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/07/13/audio_4e08f05142.mp3
+    licence: pixabay
+    content_id: false
+    directions: [restauration, hotels]
+    statut: a_telecharger
+  pixabay-556236:
+    titre: "Jazz Dinner Restaurant Music"
+    auteur: alex-morgan
+    source: https://pixabay.com/music/modern-jazz-jazz-dinner-restaurant-music-556236/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/06/23/audio_6614df7666.mp3
+    licence: pixabay
+    content_id: false
+    directions: [restauration]
+    statut: a_telecharger
+  pixabay-587413:
+    titre: "Jazz Song Sunny Cafe Nu Jazz"
+    auteur: alex-morgan
+    source: https://pixabay.com/music/modern-jazz-jazz-song-sunny-cafe-nu-jazz-587413/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/08/17/audio_b2c13cd06b.mp3
+    licence: pixabay
+    content_id: false
+    directions: [restauration, commerces]
+    statut: a_telecharger
+  pixabay-563577:
+    titre: "Jazz Lounge Sunny Cafe"
+    auteur: alex-morgan
+    source: https://pixabay.com/music/modern-jazz-jazz-lounge-sunny-cafe-563577/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/07/13/audio_395ec5ce59.mp3
+    licence: pixabay
+    content_id: false
+    directions: [restauration, fleuristes]
+    statut: a_telecharger
+  pixabay-595094:
+    titre: "Sport - Sport Music"
+    auteur: prettyjohn1
+    source: https://pixabay.com/music/electronic-sport-sport-music-595094/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/08/31/audio_6a5e840b04.mp3
+    licence: pixabay
+    content_id: false
+    directions: [fitness, sport]
+    statut: a_telecharger
+  pixabay-622901:
+    titre: "Energetic Action Sport"
+    auteur: JonasBlakewood
+    source: https://pixabay.com/music/rock-energetic-action-sport-622901/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/10/19/audio_25290731d6.mp3
+    licence: pixabay
+    content_id: false
+    directions: [fitness, automobile]
+    statut: a_telecharger
+  pixabay-511260:
+    titre: "Sport Workout Gym"
+    auteur: prettyjohn1
+    source: https://pixabay.com/music/soft-house-sport-workout-gym-511260/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/03/30/audio_3712e7814d.mp3
+    licence: pixabay
+    content_id: false
+    directions: [fitness]
+    statut: a_telecharger
+  pixabay-552664:
+    titre: "Subtle Background"
+    auteur: AudioDollar
+    source: https://pixabay.com/music/build-up-scenes-subtle-background-552664/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/06/26/audio_5d8334057d.mp3
+    licence: pixabay
+    content_id: false
+    directions: [architecture, professions-liberales]
+    statut: a_telecharger
+  pixabay-326454:
+    titre: "Moments of Life - Cinematic Dramatic Piano"
+    auteur: Luis_Humanoide
+    source: https://pixabay.com/music/modern-classical-moments-of-life-cinematic-dramatic-piano-326454/
+    fichier_source: https://cdn.pixabay.com/download/audio/2025/04/12/audio_15cb40efe3.mp3
+    licence: pixabay
+    content_id: false
+    directions: [photographie, renovation]
+    statut: a_telecharger
+  pixabay-600513:
+    titre: "Ambient Fashion Technology Emotional Background"
+    auteur: 331music
+    source: https://pixabay.com/music/ambient-ambient-fashion-technology-emotional-background-600513/
+    fichier_source: https://cdn.pixabay.com/download/audio/2026/09/09/audio_77936764b5.mp3
+    licence: pixabay
+    content_id: false
+    directions: [technologie, conseils]
+    statut: a_telecharger
+  pixabay-567445:
+    titre: "Upbeat - Upbeat Music"
+    auteur: The_Mountain
+    source: https://pixabay.com/music/old-school-hip-hop-upbeat-upbeat-music-567445/
+    licence: pixabay
+    content_id: false
+    directions: [commerces, artisans]
+    statut: a_telecharger
+  pixabay-629143:
+    titre: "Corporate - Corporate Music"
+    auteur: prettyjohn1
+    source: https://pixabay.com/music/corporate-corporate-corporate-music-629143/
+    licence: pixabay
+    content_id: false
+    directions: [professions-liberales, conseils]
+    statut: a_telecharger
+  pixabay-508012:
+    titre: "Elegant - Elegant Music"
+    auteur: The_Mountain
+    source: https://pixabay.com/music/epic-classical-elegant-elegant-music-508012/
+    licence: pixabay
+    content_id: false
+    directions: [bijouterie, evenementiel]
+    statut: a_telecharger
+  pixabay-323530:
+    titre: "Spring Hope – Classical Piano and String Quartet"
+    auteur: NickPanek
+    source: https://pixabay.com/music/modern-classical-spring-hope-classical-piano-and-string-quartet-masterpiece-323530/
+    licence: pixabay
+    content_id: false
+    directions: [fleuristes, bien-etre]
+    statut: a_telecharger
+
+# Candidats repérés (non téléchargés) : Content ID Registered → écartés d'office.
+ecartes_content_id:
+  - https://pixabay.com/music/house-deep-house-fashion-623615/
+  - https://pixabay.com/music/house-fashion-house-641903/
+  - https://pixabay.com/music/upbeat-deep-house-295874/
+  - https://pixabay.com/music/corporate-corporate-upbeat-639619/
+  - https://pixabay.com/music/modern-jazz-jazz-piano-restaurant-music-564275/
+  - https://pixabay.com/music/orchestral-luxury-595403/
+  - https://pixabay.com/music/main-title-technology-trailer-635597/
+  - https://pixabay.com/music/electronic-cinematic-technology-electronic-643444/

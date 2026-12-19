@@ -56,6 +56,20 @@ formats:
   demo: 0.15        # démonstrations avant / après (concepts, entreprises fictives)
   single: 0.05
 
+# Studio V6 (19/12/2026) : vrais sites de démonstration filmés dans le navigateur + musiques licenciées.
+# Aucune publication automatique tant que Nathanael n'a pas validé les vidéos (son compris) et la bibliothèque musicale.
+studio_v6:
+  actif: true
+  publication_auto: true         # 19/12/2026 16:24 : Nathanael valide officiellement les 9 contenus V7 et demande la mise en production
+  creneau: "12:20"               # heure de Bruxelles du Reel quotidien ; la Story suit 4 h plus tard
+  reserve_cible_jours: 30        # réserve permanente visée (contenus approuvés, non publiés)
+  renouvellement_sous_jours: 21  # en dessous : un nouveau lot est demandé (production + validation par lot)
+  lot_taille: 10                 # contenus par lot présenté à Nathanael
+  # V7 : répartition éditoriale cible (qualité avant quantité ; objectif = demandes de maquette)
+  repartition: {demonstration: 0.5, avant-apres: 0.2, conseils: 0.2, offre: 0.1}
+  rythme_max_par_jour: 1         # automatisation progressive après validation, jamais plus d'un contenu par jour au départ
+  ancien_audio: desactive        # nappe synthétique + souffle aux transitions : supprimée définitivement
+
 strategy:
   daily_v5_ready: false     # passe à true quand les gabarits quotidiens V5 sont livrés (jamais d'anciens visuels)
   instagram:

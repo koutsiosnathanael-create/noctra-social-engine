@@ -414,6 +414,17 @@ def cmd_watch(cfg, st, log: list):
     if safe:
         st.setdefault("alerts", []).append({"date": today().isoformat(),
                                             "msg": "Tests automatiques en échec : garde en mode prudent (contrôle sans relance)."})
+    try:                                       # Studio V6 : aucune publication programmée sans approbation humaine
+        from .studio import queue
+        queue.guard(api, st)
+    except Exception as e:  # noqa: BLE001
+        st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Contrôle de la file Buffer impossible : {str(e)[:160]}"})
+    try:                                       # Studio V7 : un Reel approuvé par jour + sa Story, suivi sans doublon
+        from .studio import daily
+        daily.follow(api, st, url)
+        daily.run(api, st, cfg, url)
+    except Exception as e:  # noqa: BLE001
+        st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Studio : publication du jour en erreur : {str(e)[:200]}"})
     watchdog.run(api, st, url, allow_retry=not safe)
     local = datetime.now(ZoneInfo("Europe/Brussels"))
     if (local.hour, local.minute) >= (21, 30) and st.get("report_day") != local.date().isoformat():
@@ -447,6 +458,33 @@ def cmd_launch(cfg, st, log: list, part: str):
         launch.run(api, st, "stories", url, dry=dry)
     else:
         print(launch.advance(api, st, url))
+
+
+def cmd_prospect(cfg, st):
+    """NOCTRA SOCIAL PROSPECTOR : prospects qualifiés du jour, brouillons personnalisés, top 3. Aucun envoi."""
+    from . import crm, prospector
+    if not os.environ.get("NOCTRA_CRM_KEY") and not st.get("crm_key_cree") and os.environ.get("GH_ADMIN_TOKEN") \
+            and os.environ.get("GITHUB_REPOSITORY") and not cfg["publishing"]["dry_run"]:
+        # première exécution : la clé de chiffrement est créée une seule fois et rangée directement dans les
+        # Secrets GitHub (jamais écrite dans le dépôt ni affichée)
+        import base64 as _b64
+        from .ig_token import _put_github_secret
+        k = _b64.b64encode(os.urandom(32)).decode()
+        _put_github_secret(Http(dry_run=False, log=[]), os.environ["GITHUB_REPOSITORY"], os.environ["GH_ADMIN_TOKEN"], "NOCTRA_CRM_KEY", k)
+        os.environ["NOCTRA_CRM_KEY"] = k
+        st["crm_key_cree"] = today().isoformat()
+    db = prospector.load()
+    res = prospector.run(db=db)
+    st["prospection"] = {"jour": today().isoformat(), "zone": res.get("zone"), "retenus": len(res.get("retenus", [])),
+                         "erreur": res.get("erreur")}   # aucun nom ici : state.json est public
+    if res.get("erreur"):
+        st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Prospection : {res['erreur']}"})
+    if prospector.save(db):
+        prospector.PUBLIC.write_text(json.dumps(prospector.public_summary(db), ensure_ascii=False, indent=1), encoding="utf-8")
+        crm.write(st, db, cfg)
+    else:
+        st.setdefault("alerts", []).append({"date": today().isoformat(),
+                                            "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."})
 
 
 def main(argv):
@@ -489,6 +527,15 @@ def main(argv):
             cmd_verify(cfg, st, log)
         if cmd == "watch":
             cmd_watch(cfg, st, log)
+        if cmd == "prospect" or (cmd == "watch" and (st.get("prospection") or {}).get("jour") != today().isoformat()
+                                 and datetime.now(ZoneInfo("Europe/Brussels")).hour >= 7):
+            cmd_prospect(cfg, st)            # NOCTRA SOCIAL PROSPECTOR : une fois par jour, dès 7 h
+        if cmd in ("watch", "daily-report"):     # flux chiffré du Control Center (publications, alertes, tâches)
+            try:
+                from . import crm, prospector
+                crm.write(st, prospector.load(), cfg)
+            except Exception as e:  # noqa: BLE001
+                st.setdefault("alerts", []).append({"date": today().isoformat(), "msg": f"Flux Control Center : {str(e)[:160]}"})
         if cmd == "launch":
             cmd_launch(cfg, st, log, argv[2] if len(argv) > 2 else "posts")
     finally:

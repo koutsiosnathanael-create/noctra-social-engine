@@ -52,6 +52,8 @@ class Instagram:
 
     def publish(self, fmt: str, caption: str, image_urls: list[str], video_url: str | None = None,
                 cover_url: str | None = None) -> dict:
+        from ..studio import gate      # Studio V6 : aucun média sans approbation humaine
+        gate.require([video_url] if fmt == "reel" else list(image_urls))
         if fmt == "reel":
             p = dict(media_type="REELS", video_url=video_url, caption=caption, share_to_feed="true")
             if cover_url:
@@ -66,6 +68,8 @@ class Instagram:
 
     def story(self, image_url: str | None = None, video_url: str | None = None) -> dict:
         """Story (comptes Business uniquement). L'API ne permet pas d'autocollant lien."""
+        from ..studio import gate
+        gate.require([video_url or image_url])
         p = dict(media_type="STORIES")
         p["video_url" if video_url else "image_url"] = video_url or image_url
         return self._publish(self._container(**p))

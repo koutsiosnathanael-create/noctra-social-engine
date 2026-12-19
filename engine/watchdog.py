@@ -257,7 +257,10 @@ def summary(st: dict, now=None, log=print) -> dict:
             (out["failed"] if rec.get("status") == "failed" else out["pending"]).append(
                 {"id": item["id"], "status": rec.get("status"), "due": rec.get("due")})
     local = now.astimezone(TZ)
-    if local.hour >= 21 and len(out["confirmed"]) < DAILY_MIN:
+    planned = len(out["confirmed"]) + len(out["pending"]) + len(out["failed"])
+    # 19/12/2026 : le rythme devient 1 Reel + 1 Story par jour (Studio V7) ; l'objectif « 3 par jour » ne vaut plus
+    # que pour les journées où d'anciens contenus du kit de lancement étaient programmés.
+    if local.hour >= 21 and planned and len(out["confirmed"]) < min(DAILY_MIN, planned):
         _alert(st, f"Objectif du jour non atteint : {len(out['confirmed'])}/{DAILY_MIN} publications confirmées.", log)
     st["watchdog"] = out
     log(f"Bilan {today} : {len(out['confirmed'])} confirmée(s), {len(out['pending'])} en attente, "

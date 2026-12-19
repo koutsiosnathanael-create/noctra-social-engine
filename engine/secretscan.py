@@ -20,7 +20,7 @@ PATTERNS = re.compile(
     r"AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}|xox[baprs]-[A-Za-z0-9-]{20,}|\b\d{8,10}:AA[A-Za-z0-9_-]{30,}|"
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----|[Aa]uthorization\"?\s*[:=]\s*\"?(?:Bearer|token|Basic)\s+[A-Za-z0-9._~+/=-]{16,}")
 SECRET_ENV = ("BUFFER_API_KEY", "IG_ACCESS_TOKEN", "GH_ADMIN_TOKEN", "LEADS_FEED_TOKEN", "GITHUB_TOKEN", "PEXELS_API_KEY",
-              "ELEVENLABS_API_KEY", "STRIPE_SECRET_KEY")
+              "ELEVENLABS_API_KEY", "STRIPE_SECRET_KEY", "NOCTRA_CRM_KEY")
 TEXT = (".py", ".yml", ".yaml", ".json", ".md", ".txt", ".html", ".mjs", ".js", ".env", ".csv", ".toml", ".cfg", ".ini", "")
 
 

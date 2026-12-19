@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/assets/studio/fonts/fonts.css">
+<style>
+@font-face{font-family:'Jakarta';font-weight:600;src:url('/assets/fonts/PlusJakartaSans-SemiBold.ttf')}
+@font-face{font-family:'Jakarta';font-weight:800;src:url('/assets/fonts/PlusJakartaSans-ExtraBold.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Jakarta'}
+/* zone visible dans la grille Instagram (3:4) : y 240 → 1680 */
+.wm{position:absolute;font:800 46px/1 'Jakarta';letter-spacing:-.05em;display:flex;align-items:flex-end;gap:4px}
+.wm i{width:11px;height:11px;border-radius:50%;background:#2F7BFF;display:block;margin-bottom:6px}
+.t{position:absolute;font:800 104px/0.96 'Jakarta';letter-spacing:-.05em}
+.s{position:absolute;font:600 40px/1.2 'Jakarta';letter-spacing:-.01em}
+.k{position:absolute;font:600 28px 'Jakarta';letter-spacing:.16em;text-transform:uppercase}
+img{display:block}
+</style>
+</head>
+<body><div id="c"></div>
+<script>
+const q = new URLSearchParams(location.search);
+const P = JSON.parse(decodeURIComponent(q.get('p')));
+const c = document.getElementById('c');
+const [bg, ink, acc] = P.palette;
+const dark = (h => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * .3 + ((n >> 8) & 255) * .59 + (n & 255) * .11) < 128; })(bg);
+const fg = dark ? '#F5F5F2' : '#111';
+const head = (col) => `<div class="wm" style="position:static;color:${col}">noctra<i></i></div>`;
+const block = (col, k, extra = '') => `<div style="display:flex;flex-direction:column;gap:22px">
+   <div class="k" style="position:static;color:${acc}">${k}</div>
+   <div class="t" style="position:static;width:940px;color:${col};${extra}">${P.titre}</div>
+   <div class="s" style="position:static;width:900px;color:${col};opacity:.72">${P.sous}</div></div>`;
+const layouts = {
+  // A : image plein cadre (sans texte du film), titre en bas de la zone visible de la grille
+  plein: () => `<img src="${P.frame}" style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 12%,rgba(0,0,0,0) 32%,rgba(0,0,0,0) 48%,rgba(0,0,0,.86) 82%)"></div>
+    <div style="position:absolute;left:70px;top:290px">${head('#fff')}</div>
+    <div style="position:absolute;left:68px;bottom:300px">${block('#fff', P.format)}</div>`,
+  // B : bandeau de couleur + image en bas
+  split: () => `<div style="position:absolute;inset:0;background:${bg}"></div>
+    <img src="${P.frame}" style="position:absolute;left:0;top:1000px;width:1080px;height:920px;object-fit:cover;object-position:50% 25%">
+    <div style="position:absolute;left:70px;top:290px;display:flex;flex-direction:column;gap:70px">${head(fg)}${block(fg, P.format)}</div>`,
+  // C : carte image inclinée sur fond de couleur
+  carte: () => `<div style="position:absolute;inset:0;background:${bg}"></div>
+    <div style="position:absolute;left:110px;top:900px;width:860px;height:720px;border-radius:34px;overflow:hidden;transform:rotate(-3deg);box-shadow:0 50px 100px rgba(0,0,0,.35)"><img src="${P.frame}" style="width:100%;height:100%;object-fit:cover;object-position:50% 30%"></div>
+    <div style="position:absolute;left:70px;top:290px;display:flex;flex-direction:column;gap:60px">${head(fg)}${block(fg, P.format)}</div>`,
+  // D : typographique (conseils / offre), image en vignette
+  typo: () => `<div style="position:absolute;inset:0;background:${bg}"></div>
+    <div style="position:absolute;left:520px;top:1020px;width:500px;height:620px;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.3)"><img src="${P.frame}" style="width:100%;height:100%;object-fit:cover;object-position:50% 40%"></div>
+    <div style="position:absolute;left:70px;top:290px;display:flex;flex-direction:column;gap:70px">${head(fg)}${block(fg, P.format, 'font-size:112px')}</div>`,
+  // E : Story 9:16 (zones réservées à l'interface Instagram : 0 → 250 et 1600 → 1920 laissées sans texte)
+  story: () => `<div style="position:absolute;inset:0;background:#0B0B0D"></div>
+    <div style="position:absolute;left:70px;top:270px;display:flex;align-items:center;gap:26px">${head('#fff')}<div class="k" style="position:static;color:#fff;opacity:.8">Nouveau Reel</div></div>
+    <div style="position:absolute;left:70px;top:380px;width:940px;height:620px;border-radius:34px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.5)"><img src="${P.frame}" style="width:100%;height:100%;object-fit:cover;object-position:50% 32%"></div>
+    <div style="position:absolute;left:68px;top:1060px">${block('#fff', P.format, 'font-size:84px;line-height:.98').replace('color:'+acc, 'color:#9DB8FF')}</div>
+    <div style="position:absolute;left:70px;top:1470px;width:940px;display:flex;flex-direction:column;gap:10px;border-top:2px solid rgba(255,255,255,.18);padding-top:26px">
+      <div class="s" style="position:static;color:#fff;font-weight:800">Maquette offerte, sans engagement.</div>
+      <div class="s" style="position:static;color:#7FA8FF">agencenoctra.com · lien en bio</div></div>`,
+};
+c.innerHTML = layouts[P.layout]();
+window.READY = document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.decode().catch(() => 0))));
+</script>
+</body>
+</html>

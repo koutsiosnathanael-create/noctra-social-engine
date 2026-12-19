@@ -201,7 +201,7 @@ def test_forbidden_automations():
             h.request("POST", "https://graph.instagram.com" + path)
 
 
-def test_instagram_publisher_flows():
+def test_instagram_publisher_flows(open_gate):
     log = []
     api = Instagram(Http(dry_run=True, log=log), "17841", "tok")
     assert api.publish("reel", "c", ["https://x.github.io/c.jpg"], "https://x.github.io/v.mp4", "https://x.github.io/c.jpg")["id"]
@@ -253,11 +253,11 @@ def test_slot_choice_and_window():
     assert schedule.current_slot(CFG, "19:20") == "18:40" and schedule.current_slot(CFG, "03:00") is None
 
 
-def test_reel_renders_valid_video(tmp_path):
+def test_old_audio_generator_is_disabled(tmp_path):
+    """19/12/2026 : l'ancienne nappe synthétique (souffle aux transitions) ne doit plus jamais produire de son."""
     from engine import reel
-    post = [c for c in generator.all_candidates() if c.key == "sx-plombier-devis"][0]
-    out = reel.render_reel(generator.as_reel(post), tmp_path)
-    assert qc.check_video(out) == [] and qc.check_image(tmp_path / "cover.jpg", (1080, 1920)) == []
+    with pytest.raises(RuntimeError):
+        reel._audio(tmp_path / "x.wav", 5.0, [1.0])
 
 
 # ---------------------------------------------------------------- Buffer (intermédiaire gratuit)
@@ -266,7 +266,7 @@ OK_CAPTION = ("Site internet professionnel pour votre entreprise : clair, rapide
               "#CreationSiteWeb #AgenceWeb #PMEBelgique")
 
 
-def test_buffer_dry_run_flows():
+def test_buffer_dry_run_flows(open_gate):
     from engine.publishers.buffer import Buffer
     log = []
     b = Buffer(Http(dry_run=True, log=log), "k", "ORG", "CH", {})
@@ -277,7 +277,7 @@ def test_buffer_dry_run_flows():
     assert all(e["url"].startswith(("https://api.buffer.com", "https://uploads.buffer.com")) for e in log)
 
 
-def test_buffer_blocks_other_mutations_and_respects_quota():
+def test_buffer_blocks_other_mutations_and_respects_quota(open_gate):
     from engine.publishers.buffer import Buffer, BufferError
     b = Buffer(Http(dry_run=True, log=[]), "k", "ORG", "CH", {})
     with pytest.raises(BufferError):
@@ -289,7 +289,7 @@ def test_buffer_blocks_other_mutations_and_respects_quota():
         b2.publish("single", OK_CAPTION, ["https://x.github.io/1.jpg"])
 
 
-def test_buffer_real_payloads_and_metrics():
+def test_buffer_real_payloads_and_metrics(open_gate):
     import json as _j
     from engine.publishers.buffer import Buffer
     calls = []
@@ -603,3 +603,248 @@ def test_daily_report_lists_links_and_metrics(tmp_path, monkeypatch):
                          "metrics": {"views": 321, "likes": 12}}], "alerts": []}
     md = report.daily(m.load_cfg(), st, date(2026, 12, 15))
     assert "https://www.instagram.com/reel/A/" in md and "vues 321" in md and "1** confirmée" in md
+
+
+# ---------------------------------------------------------------- Studio V6 : verrou de publication
+@pytest.fixture
+def open_gate(monkeypatch):
+    """Les tests de transport (faux serveurs) court-circuitent le verrou ; le verrou a ses propres tests."""
+    from engine.studio import gate
+    monkeypatch.setattr(gate, "require", lambda urls: None)
+
+
+def test_gate_blocks_unapproved_and_old_media():
+    from engine.studio import gate
+    old = "https://koutsiosnathanael-create.github.io/noctra-social-engine/v5/posts/v5-alba-reel.mp4"
+    assert gate.check(old)[0] is False
+    with pytest.raises(gate.PublicationBlocked):
+        gate.require([old])
+    with pytest.raises(gate.PublicationBlocked):
+        gate.require(["https://exemple.com/autre.jpg"])
+
+
+def test_buffer_publish_is_locked_without_approval():
+    from engine.publishers.buffer import Buffer
+    from engine.studio import gate
+    b = Buffer(Http(dry_run=True), "cle", "org", "chan")
+    with pytest.raises(gate.PublicationBlocked):
+        b.publish("reel", "x", [], "https://koutsiosnathanael-create.github.io/noctra-social-engine/v5/posts/v5-alba-reel.mp4")
+
+
+def test_music_library_complete_and_pending_human_validation():
+    from engine.studio import audio
+    lib = audio.library()["morceaux"]
+    assert lib, "bibliothèque vide"
+    for key, t in lib.items():
+        audio.track(key)                                   # fiche complète, licence, pas de Content ID
+        assert (Path(__file__).resolve().parents[1] / t["fichier"]).exists()
+        if t["statut"] != "valide":
+            assert audio.publishable(key)[0] is False      # jamais publiable sans écoute humaine
+
+
+def test_studio_price_and_fake_review_detectors():
+    from engine.studio.qc import PRICE, FAKE
+    for bad in ["Dès 490 €", "1 290 euros", "Promo -20 %", "29 €/mois", "Nos tarifs", "★★★★★", "4,9/5", "Avis clients"]:
+        assert PRICE.search(bad) or FAKE.search(bad), bad
+    assert not PRICE.search("Votre maquette offerte, sans engagement.")
+
+
+def test_queue_guard_removes_unapproved_scheduled_posts():
+    from engine.studio import queue
+
+    class FakeApi:
+        def __init__(self): self.cancelled = []
+        def list_scheduled(self): return [{"id": "old1", "text": "Ancien Reel", "dueAt": "2026-12-20T10:00"}, {"id": "ok1", "text": "V6"}]
+        def cancel_one(self, pid): self.cancelled.append(pid); return True
+    api = FakeApi()
+    st = {"studio": {"programmes": {"verane": {"buffer_id": "ok1", "approuve": True}}}}
+    assert queue.guard(api, st, log=lambda *a: None) == ["old1"] and api.cancelled == ["old1"]
+
+
+# --- Studio V7 : publication quotidienne (Reel + Story), anti-doublon, répartition, suivi -------------------
+class _FakeBuffer:
+    def __init__(self, existing=None):
+        self.posts = list(existing or [])
+        self.created = []
+        self.status = {}
+
+    def list_posts(self):
+        return self.posts
+
+    def list_scheduled(self):
+        return [p for p in self.posts if p.get("status") == "scheduled"]
+
+    def publish(self, fmt, caption, imgs, video=None, cover=None, due_in=2):
+        from engine.studio import gate
+        gate.require([video])
+        pid = f"p{len(self.created) + 1}"
+        self.created.append(("reel", pid, caption))
+        self.posts.append({"id": pid, "text": caption, "status": "scheduled"})
+        return {"id": pid, "status": "scheduled"}
+
+    def story(self, image_url=None, video_url=None, due_in=2):
+        from engine.studio import gate
+        gate.require([image_url])
+        pid = f"s{len(self.created) + 1}"
+        self.created.append(("story", pid, ""))
+        return {"id": pid, "status": "scheduled"}
+
+    def post_status(self, pid):
+        return self.status.get(pid, {"status": "scheduled"})
+
+    def cancel_one(self, pid):
+        return True
+
+
+def _studio_cfg():
+    return {"studio_v6": {"publication_auto": True, "creneau": "12:20",
+                          "repartition": {"demonstration": .5, "avant-apres": .2, "conseils": .2, "offre": .1}}}
+
+
+def test_studio_daily_one_reel_and_story_per_day(monkeypatch):
+    from datetime import datetime, timezone
+    from engine import pause
+    from engine.studio import daily
+    monkeypatch.setattr(pause, "is_paused", lambda: None)
+    st, api = {}, _FakeBuffer()
+    noon = datetime(2026, 12, 20, 11, 30, tzinfo=timezone.utc)       # 12:30 à Bruxelles
+    assert daily.run(api, st, _studio_cfg(), lambda r: r, now=noon, log=lambda *a: None)
+    assert [c[0] for c in api.created] == ["reel", "story"]
+    assert daily.run(api, st, _studio_cfg(), lambda r: r, now=noon, log=lambda *a: None) is None   # anti-doublon
+    assert len(api.created) == 2
+    early = datetime(2026, 12, 21, 9, 0, tzinfo=timezone.utc)
+    assert daily.run(api, st, _studio_cfg(), lambda r: r, now=early, log=lambda *a: None) is None  # avant le créneau
+
+
+def test_studio_daily_respects_switches(monkeypatch):
+    from datetime import datetime, timezone
+    from engine import pause
+    from engine.studio import daily
+    noon = datetime(2026, 12, 20, 11, 30, tzinfo=timezone.utc)
+    cfg = _studio_cfg(); cfg["studio_v6"]["publication_auto"] = False
+    monkeypatch.setattr(pause, "is_paused", lambda: None)
+    assert daily.run(_FakeBuffer(), {}, cfg, lambda r: r, now=noon, log=lambda *a: None) is None
+    monkeypatch.setattr(pause, "is_paused", lambda: "arrêt d'urgence")
+    api = _FakeBuffer()
+    assert daily.run(api, {}, _studio_cfg(), lambda r: r, now=noon, log=lambda *a: None) is None and not api.created
+
+
+def test_studio_daily_reuses_existing_buffer_copy(monkeypatch):
+    from datetime import datetime, timezone
+    from engine import pause
+    from engine.studio import daily, render
+    monkeypatch.setattr(pause, "is_paused", lambda: None)
+    st = {}
+    fid = daily.choose(st, _studio_cfg())
+    cap = render.catalog()[fid]["legende"].strip()
+    api = _FakeBuffer(existing=[{"id": "deja", "text": cap, "status": "scheduled"}])
+    daily.run(api, st, _studio_cfg(), lambda r: r, now=datetime(2026, 12, 20, 11, 30, tzinfo=timezone.utc), log=lambda *a: None)
+    assert [c[0] for c in api.created] == ["story"] and st["studio"]["programmes"][fid]["buffer_id"] == "deja"
+
+
+def test_studio_rotation_is_diverse_and_never_repeats():
+    from engine.studio import daily, render
+    films, st, seq = render.catalog(), {"studio": {"historique": []}}, []
+    while True:
+        fid = daily.choose(st, _studio_cfg(), films)
+        if not fid:
+            break
+        seq.append(fid)
+        st["studio"]["historique"].append({"film": fid, "format": films[fid]["format"], "famille": films[fid].get("famille")})
+    assert sorted(seq) == sorted(daily.stock({}, films)) and len(set(seq)) == len(seq)
+    fmts = [films[f]["format"] for f in seq]
+    assert sum(a == b for a, b in zip(fmts, fmts[1:])) <= 1         # au plus une fois deux formats identiques d'affilée
+
+
+def test_studio_unapproved_film_never_in_stock():
+    from engine.studio import daily, gate
+    assert not gate.check("studio/films/catalog.yaml")[0]                 # fichier non approuvé → jamais publiable
+    assert all(gate.check(daily.video(f))[0] for f in daily.stock({}))
+
+
+def test_studio_follow_retries_without_duplicate():
+    from datetime import datetime, timezone
+    from engine.studio import daily
+    api = _FakeBuffer()
+    st = {"studio": {"programmes": {"verane": {"buffer_id": "x1", "approuve": True, "type": "reel", "film": "verane",
+                                                "jour": "2026-12-20", "due": "2026-12-20T11:23:00+00:00", "status": "scheduled", "attempts": 1}}}}
+    api.status["x1"] = {"status": "error"}
+    daily.follow(api, st, lambda r: r, now=datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc), log=lambda *a: None)
+    rec = st["studio"]["programmes"]["verane"]
+    assert rec["attempts"] == 2 and rec["buffer_id"] != "x1" and len(api.created) == 1
+    api.status[rec["buffer_id"]] = {"status": "sent", "externalLink": "https://www.instagram.com/reel/abc/"}
+    daily.follow(api, st, lambda r: r, now=datetime(2026, 12, 20, 13, 0, tzinfo=timezone.utc), log=lambda *a: None)
+    assert rec["link"].endswith("/abc/") and any(p["key"] == "studio-verane" for p in st["published"])
+
+
+# --- NOCTRA SOCIAL PROSPECTOR + flux Control Center ---------------------------------------------------------
+def _osm(i, **tags):
+    return {"type": "node", "id": i, "tags": tags}
+
+
+def test_prospector_qualifies_without_sending_and_dedupes():
+    from datetime import date
+    from engine import prospector as P
+    els = [_osm(1, name="Atelier Lune", shop="clothes", **{"contact:instagram": "https://instagram.com/atelier.lune"}),
+           _osm(2, name="Chaîne X", shop="clothes", brand="X"),
+           _osm(3, name="Boulangerie Récente", shop="bakery", website="https://recente.be"),
+           _osm(4, name="Garage Vieux", shop="car_repair", website="http://vieux.be", email="info@vieux.be"),
+           _osm(5, name="Salon Plateforme", shop="hairdresser", website="https://salonkee.be/salon/x", instagram="salonx")]
+
+    class R:
+        def __init__(self, url, html):
+            self.url, self.text, self.status_code = url, html, 200
+
+    pages = {"https://recente.be": R("https://recente.be/", '<meta name="viewport" content="width=device-width"><footer>© 2026</footer>'),
+             "http://vieux.be": R("http://vieux.be/", "<table width=800><tr><td>© 2012</td></tr></table>")}
+    aud = lambda u: P.audit_site(u, get=lambda x: pages[x])
+    db = {"prospects": {}, "jours": {}}
+    res = P.run(day=date(2026, 12, 20), fetcher=lambda z: els, auditor=aud, db=db, log=lambda *a: None)
+    names = {db["prospects"][i]["nom"] for i in res["retenus"]}
+    assert names == {"Atelier Lune", "Garage Vieux", "Salon Plateforme"}           # chaîne et site récent exclus
+    vieux = next(p for p in db["prospects"].values() if p["nom"] == "Garage Vieux")
+    assert any("HTTPS" in c for c in vieux["audit"]["constats"]) and any("2012" in c for c in vieux["audit"]["constats"])
+    for p in db["prospects"].values():
+        txt = p["dm_instagram"] + p["email"]["corps"]
+        assert "sans engagement" in txt and "avant même de vous engager" in txt and "€" not in txt
+        assert p["statut"].startswith("brouillon")
+        assert not re.search(r"obsolète|mauvais|nul|dépassé|catastroph", txt, re.I)   # jamais de critique
+    assert len(res["top3"]) == 3
+    again = P.run(day=date(2026, 12, 21), fetcher=lambda z: els, auditor=aud, db=db, log=lambda *a: None)
+    assert again["retenus"] == []                                                   # jamais deux fois la même entreprise
+
+
+def test_prospector_never_contacts_anyone():
+    import inspect
+    from engine import prospector
+    src = inspect.getsource(prospector)
+    assert not re.search(r"send_message|smtp|sendmail|/messages|graph\.instagram|instagram\.com/api", src, re.I)
+
+
+def test_crm_feed_encrypted_and_role_filtered(monkeypatch):
+    import base64, os as _os
+    from engine import crm
+    monkeypatch.setenv("NOCTRA_CRM_KEY", base64.b64encode(_os.urandom(32)).decode())
+    db = {"prospects": {"a": {"id": "a", "nom": "Atelier Lune", "statut_crm": "nouveau"}},
+          "jours": {"2026-12-20": {"top3": [{"id": "a", "nom": "Atelier Lune", "score": 90}]}}}
+    feed = crm.build({"alerts": [{"msg": "x"}]}, db, {"studio_v6": {"publication_auto": True}})
+    blob = crm.encrypt(feed, crm.key())
+    assert b"Atelier" not in blob and crm.decrypt(blob, crm.key())["top3"][0]["nom"] == "Atelier Lune"
+    kev = crm.for_role(feed, "kevin")
+    assert "alertes" not in kev and "systeme" not in kev and kev["prospects"] and kev["taches"]
+    assert crm.for_role(feed, "inconnu") == {"genere_le": feed["genere_le"]}
+
+
+def test_studio_empty_stock_falls_back_to_story_rerun(monkeypatch):
+    from datetime import datetime, timezone
+    from engine import pause
+    from engine.studio import daily
+    monkeypatch.setattr(pause, "is_paused", lambda: None)
+    st, api = {}, _FakeBuffer()
+    n = len(daily.stock({}))
+    for d in range(1, n + 3):                                       # n jours de Reels, puis stock vide
+        daily.run(api, st, _studio_cfg(), lambda r: r, now=datetime(2027, 1, d, 11, 30, tzinfo=timezone.utc), log=lambda *a: None)
+    kinds = [c[0] for c in api.created]
+    assert kinds.count("reel") == n and kinds.count("story") == n + 2  # 2 derniers jours : Story de rediffusion, aucun Reel
+    j = st["studio"]["jours"]
+    assert j[f"2027-01-{n + 1:02d}"]["story_rediffusion"] != j[f"2027-01-{n + 2:02d}"]["story_rediffusion"]

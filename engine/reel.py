@@ -125,7 +125,13 @@ ORB_PATH = {"hook": (W - 210, 430, 380), "point": (W - 150, 420, 200), "cta": (W
 
 
 def _audio(path: Path, seconds: float, cuts: list[float]):
-    """Nappe ambiante douce (accord la-mi-do♯) + léger souffle aux transitions. Création originale."""
+    """DÉSACTIVÉ DÉFINITIVEMENT (19/12/2026) : cette nappe synthétique ajoutait un « souffle » aux transitions
+    (bruits de respiration). Toute bande-son vient désormais de la bibliothèque licenciée (engine/studio/audio.py)."""
+    raise RuntimeError("Ancien générateur audio désactivé : utiliser engine.studio (bibliothèque musicale licenciée).")
+
+
+def _audio_retired(path: Path, seconds: float, cuts: list[float]):
+    """Ancienne implémentation conservée pour mémoire, jamais appelée."""
     sr = 44100
     t = np.arange(int(seconds * sr)) / sr
     env = np.clip(t / 1.5, 0, 1) * np.clip((seconds - t) / 1.5, 0, 1)

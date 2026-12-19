@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>NOCTRA Studio — film</title>
+<link rel="stylesheet" href="/assets/studio/fonts/fonts.css">
+<style>
+@font-face{font-family:'Jakarta';font-weight:400;src:url('/assets/fonts/PlusJakartaSans-Regular.ttf')}
+@font-face{font-family:'Jakarta';font-weight:500;src:url('/assets/fonts/PlusJakartaSans-Medium.ttf')}
+@font-face{font-family:'Jakarta';font-weight:600;src:url('/assets/fonts/PlusJakartaSans-SemiBold.ttf')}
+@font-face{font-family:'Jakarta';font-weight:700;src:url('/assets/fonts/PlusJakartaSans-Bold.ttf')}
+@font-face{font-family:'Jakarta';font-weight:800;src:url('/assets/fonts/PlusJakartaSans-ExtraBold.ttf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Jakarta',sans-serif;-webkit-font-smoothing:antialiased}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+.abs{position:absolute}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.w>span{display:inline-block;will-change:transform}
+/* navigateur */
+.browser{background:#fff;overflow:hidden;box-shadow:0 50px 120px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+.browser.dark{background:#141416;box-shadow:0 50px 140px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08)}
+.chrome{height:46px;display:flex;align-items:center;gap:9px;padding:0 18px;background:#F3F3F1;border-bottom:1px solid rgba(0,0,0,.07)}
+.dark .chrome{background:#1c1c1f;border-color:rgba(255,255,255,.06)}
+.chrome i{width:12px;height:12px;border-radius:50%;background:#d6d5d0}
+.chrome i:nth-child(1){background:#ff6058}.chrome i:nth-child(2){background:#ffbd2e}.chrome i:nth-child(3){background:#28c941}
+.chrome .url{margin-left:18px;flex:1;max-width:520px;height:28px;border-radius:8px;background:#fff;color:#55554f;font:500 14px 'Jakarta';display:flex;align-items:center;padding:0 14px;letter-spacing:.01em}
+.dark .chrome .url{background:#0e0e10;color:#9a978f}
+.chrome.mini{height:30px;padding:0 12px;gap:6px}.chrome.mini i{width:8px;height:8px}.chrome.mini .url{height:19px;font-size:10px;margin-left:10px;border-radius:5px}
+/* ordinateur portable */
+.laptop .lid{background:linear-gradient(#2a2b2e,#141416);border-radius:26px 26px 0 0;padding:28px 28px 30px;position:relative;box-shadow:0 0 0 2px #3a3b3f inset}
+.laptop .cam{position:absolute;top:11px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#0a0a0a;box-shadow:0 0 0 2px #222}
+.laptop .screen{overflow:hidden;border-radius:6px;background:#fff}
+.laptop .base{height:24px;margin:0 -50px;background:linear-gradient(#d9dadc,#a9abaf 55%,#7d7f83);border-radius:0 0 26px 26px;position:relative;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.laptop .notch{position:absolute;left:50%;top:0;width:150px;height:10px;margin-left:-75px;background:#9c9ea2;border-radius:0 0 12px 12px}
+.laptop.dark .base{background:linear-gradient(#3b3c40,#1e1f22 60%,#111)}
+.laptop.dark .notch{background:#2a2b2e}
+/* téléphone */
+.phone{background:#1d1d1f;border-radius:64px;padding:14px;position:relative;box-shadow:0 0 0 2px #3c3c3f inset,0 60px 140px rgba(0,0,0,.38)}
+.phone.light{background:#e7e4de;box-shadow:0 0 0 2px #cfcac1 inset,0 60px 140px rgba(0,0,0,.22)}
+.phone .glass{border-radius:52px;overflow:hidden;width:100%;height:100%;background:#fff}
+.phone .island{position:absolute;top:30px;left:50%;width:128px;height:36px;margin-left:-64px;border-radius:20px;background:#000;z-index:3}
+/* curseur et tap */
+.cursor{position:absolute;left:0;top:0;z-index:50;pointer-events:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.cursor b{position:absolute;left:-14px;top:-12px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.55);border:2px solid rgba(0,0,0,.25);opacity:0}
+.tap{position:absolute;z-index:50;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.35);border:3px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(0,0,0,.15);opacity:0;pointer-events:none}
+/* bandeau NOCTRA */
+.brandbar{position:absolute;left:64px;top:214px;z-index:70;display:flex;align-items:center;gap:16px;padding:12px 22px 12px 18px;border-radius:999px;background:rgba(255,255,255,.9);color:#0A0A0C;box-shadow:0 10px 30px rgba(0,0,0,.12);backdrop-filter:blur(10px)}
+.brandbar.dark{background:rgba(10,10,12,.78);color:#F5F5F2;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.brandbar .bw{font:800 34px/1 'Jakarta';letter-spacing:-.05em;display:flex;align-items:flex-end;gap:3px}
+.brandbar .bw i{width:9px;height:9px;border-radius:50%;background:#2F7BFF;display:block;margin-bottom:4px}
+.brandbar .bt{font:600 25px 'Jakarta';letter-spacing:-.01em;opacity:.85}
+/* étiquette concept */
+.ctag{position:absolute;left:64px;top:1556px;z-index:60;font:600 21px 'Jakarta';letter-spacing:.1em;text-transform:uppercase;color:rgba(20,20,20,.7);padding:9px 15px;border:1.5px solid rgba(20,20,20,.22);border-radius:999px;background:rgba(255,255,255,.55);backdrop-filter:blur(8px)}
+.ctag.dark{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.3);background:rgba(0,0,0,.35)}
+/* légendes */
+.cap{position:absolute;z-index:40;font:700 42px/1.12 'Jakarta';letter-spacing:-.02em;padding:22px 30px;border-radius:22px;white-space:nowrap}
+.kick{font:600 25px 'Jakarta';letter-spacing:.14em;text-transform:uppercase}
+.hook{position:absolute;left:64px;width:876px;z-index:45}
+/* carte de fin */
+.endcard{position:absolute;inset:0;z-index:80;display:flex;flex-direction:column;justify-content:space-between;padding:250px 84px 360px}
+.wordmark{font:800 120px/1 'Jakarta';letter-spacing:-.055em;display:flex;align-items:flex-end;gap:10px}
+.wordmark i{display:block;width:26px;height:26px;border-radius:50%;margin-bottom:17px}
+.ec-k{font:600 34px 'Jakarta';margin-top:20px;letter-spacing:-.01em}
+.ec-l1{font:800 78px/1.02 'Jakarta';letter-spacing:-.045em}
+.ec-pill{display:inline-block;margin-top:36px;font:600 36px 'Jakarta';padding:18px 28px;border:2px solid;border-radius:999px}
+.ec-url{font:700 50px 'Jakarta';letter-spacing:-.02em}
+.ec-bio{font:500 28px 'Jakarta';margin-top:12px}
+.ec-c{font:500 22px 'Jakarta';margin-top:26px;letter-spacing:.02em}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>window.BEATS = window.__BEATS__ || [];</script>
+<script src="lib.js"></script>
+<script>
+const id = new URLSearchParams(location.search).get('f');
+const s = document.createElement('script'); s.src = id + '.js'; document.body.appendChild(s);
+</script>
+</body>
+</html>

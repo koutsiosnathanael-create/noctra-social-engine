@@ -1,5 +1,30 @@
 # NOCTRA SOCIAL ENGINE — Instagram
 
+## Studio V7 (19/12/2026) — règles prioritaires
+
+- 9 contenus de validation (`studio/films/catalog.yaml`) : 4 démonstrations, 2 avant/après, 2 conseils, 1 offre NOCTRA ;
+  bandeau « noctra · Création de sites internet » dès la 1re image, signature commerciale commune en fin de film.
+- Couvertures et aperçu de grille : `python -m engine.studio.covers` → `docs/studio/`.
+- Bibliothèque musicale : 9 morceaux téléchargés + 22 au catalogue (31), complétée par la tâche `music-refill`.
+- Créneaux de publication automatique supprimés du workflow : reprise progressive après validation.
+
+### Socle V6
+
+- **Vrais sites, vrais films** : chaque Reel montre un site de démonstration réellement codé en HTML/CSS/JS
+  (`studio/sites/<concept>/`), exécuté dans Chromium et filmé image par image (`engine/studio/render.py`).
+  Mise en scène écrite film par film (`studio/films/<id>.js`), structures et habillages différents à chaque fois.
+- **Musique** : uniquement la bibliothèque licenciée `assets/music/library.yaml` (titre, auteur, source, licence,
+  preuve de téléchargement, restrictions, ambiance, tempo, durée). Morceaux « Content ID » écartés. L'ancien
+  générateur (nappe + souffle aux transitions) est **désactivé définitivement**. Mastering FFmpeg -15 LUFS / ≤ -1 dBTP.
+- **Contrôle qualité bloquant** (`engine/studio/qc.py`) : compréhension en 2 s, interfaces, mobile, orthographe,
+  fluidité, droits et niveau de la musique, zéro prix, zéro faux client, cohérence, format, anti-répétition visuelle.
+- **Verrou de publication** (`engine/studio/gate.py`, appelé dans les publieurs Buffer et Instagram) : aucun média
+  ne part sans approbation de Nathanael pour ce fichier précis (empreinte SHA-256) + écoute validée du morceau.
+  Les anciens contenus (V4/V5) sont bloqués d'office. La garde retire de Buffer toute publication programmée non
+  approuvée (`engine/studio/queue.py`), sans jamais toucher aux publications déjà en ligne.
+- **Mémoire anti-répétition** : `data/studio/memory.json` (images clés, couleurs, musique, structure, accroche).
+- Commandes : `python -m engine.studio.render <id>` puis `python -m engine.studio.qc <id>`.
+
 Agent marketing Instagram autonome : un contenu haut de gamme par jour, une story, des statistiques, de l'optimisation et des rapports. Il tourne 24 h/24 sur GitHub Actions et GitHub Pages (gratuits sur un dépôt public), ordinateur éteint, avec **0 € de budget**. Il utilise l'**API Instagram avec Instagram Login** : aucune Page Facebook n'est nécessaire.
 
 ## Règles permanentes NOCTRA (non négociables)
@@ -186,3 +211,21 @@ node site-patch/test_marketing.mjs   # 15 vérifications (flux, notifications Ke
 python -m engine.main local          # cycle complet en simulation
 python -m engine.main doctor
 ```
+
+## Mise en production V7 (19/12/2026)
+
+- **Validation officielle** des 9 contenus V7 par Nathanael (19/12/2026, 16:24) : approbations SHA-256 dans
+  `data/studio/approvals.json` (vidéos, couvertures, Stories dérivées) et 9 musiques passées au statut « valide ».
+- **Publication quotidienne** (`engine/studio/daily.py`) : 1 Reel approuvé par jour à 12:20 (Bruxelles) + sa Story
+  4 h plus tard, exécutée par la garde permanente (watchdog, relais toutes les 15 min, aucun ordinateur allumé).
+  Répartition 50/20/20/10, jamais deux formats identiques d'affilée, anti-doublon (état + lecture de la file Buffer),
+  suivi du statut réel et relance (3 tentatives), alerte quand le stock approuvé passe sous 3. Stock vide → rien.
+- **Nouveaux univers** : produits par lots, contrôlés (QC bloquant), puis présentés à Nathanael ; aucun n'entre dans
+  le stock publiable sans son approbation. Premier lot : Valdor (hôtellerie).
+- **NOCTRA SOCIAL PROSPECTOR** (`engine/prospector.py`) : jusqu'à 20 prospects qualifiés par jour depuis
+  OpenStreetMap (ODbL), constats vérifiés sur le site existant, DM Instagram + e-mail personnalisés en brouillon,
+  top 3 du jour. Aucun envoi automatique, aucune lecture d'Instagram. Données chiffrées (`NOCTRA_CRM_KEY`).
+- **Control Center** : flux chiffré `data/crm/control-center.enc` + module Netlify prêt à intégrer
+  (`integrations/control-center/`), filtré par rôle (Nathanael : tout ; Kevin : prospects, top 3, tâches, publications).
+- **Arrêt d'urgence** inchangé : `data/PAUSE`, variable `PUBLISHING_PAUSED`, « STOP » sur l'issue des rapports, ou
+  `studio_v6.publication_auto: false`.
