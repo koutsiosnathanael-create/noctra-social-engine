@@ -31,6 +31,8 @@ env:
   BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID }}
   MEDIA_BASE_URL: https://koutsiosnathanael-create.github.io/noctra-social-engine
   WATCHDOG: ${{ vars.WATCHDOG }}
+  NOCTRA_CRM_KEY: ${{ secrets.NOCTRA_CRM_KEY }}
+  GH_ADMIN_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}       # sert uniquement à créer NOCTRA_CRM_KEY une fois   # chiffrement des prospects et du flux Control Center (dépôt public)
   GITHUB_TOKEN: ${{ github.token }}
   TZ: Europe/Brussels
 
