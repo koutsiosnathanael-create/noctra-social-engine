@@ -1,0 +1,51 @@
+name: Déploiement V7 (transfert unique)
+
+# Branche temporaire « transfert-v7 » : réassemble la V7 (bundle git découpé), la fusionne dans main en gardant
+# l'état de la garde, puis pousse main. Les fichiers de workflow ne sont pas poussés ici (GITHUB_TOKEN n'y a pas droit) :
+# ils sont mis à jour séparément depuis l'interface GitHub.
+on:
+  push:
+    branches: [transfert-v7]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noctra-state
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - name: Réassembler le bundle
+        run: |
+          git fetch origin transfert-v7
+          mkdir -p /tmp/v7
+          for f in $(git ls-tree --name-only origin/transfert-v7 transfert/ | sort); do git show "origin/transfert-v7:$f" > "/tmp/v7/$(basename $f)"; done
+          cat /tmp/v7/part-* > /tmp/v7.bundle
+          echo "attendu : $(cat /tmp/v7/SHA256)"; sha256sum /tmp/v7.bundle
+          test "$(sha256sum /tmp/v7.bundle | cut -d' ' -f1)" = "$(tr -d '[:space:]' < /tmp/v7/SHA256)"
+          git bundle verify /tmp/v7.bundle
+          git fetch /tmp/v7.bundle studio-v6:studio-v6
+      - name: Tests de la V7
+        run: |
+          git worktree add /tmp/wt studio-v6
+          (which ffmpeg || sudo apt-get install -y -q ffmpeg) >/dev/null
+          cd /tmp/wt && pip install -q -r requirements.txt pytest && python -m pytest -q
+      - name: Fusion dans main et publication
+        run: |
+          git config user.name "NOCTRA Studio"; git config user.email "studio@agencenoctra.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main && git checkout -q -f -B main origin/main && git reset -q --hard origin/main
+            git merge --squash -X ours studio-v6
+            git checkout origin/main -- .github/workflows
+            rm -f .github/workflows/pages.yml; git rm -q --cached --ignore-unmatch .github/workflows/pages.yml
+            git commit -q -m "Mise en production V7 (validée par Nathanael le 19/12/2026) — workflows mis à jour séparément"
+            git push origin main && exit 0
+            sleep 20
+          done
+          exit 1
