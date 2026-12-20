@@ -551,12 +551,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-19T07:40:19+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-19T07:55:22+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1269,6 +1263,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-20T11:23:02+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1373,6 +1373,10 @@
     {
       "date": "2026-12-20",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-20",
+      "msg": "Studio : réserve à 8 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1388,7 +1392,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 409
+    "requests": 415
   },
   "launch": {
     "done": {
@@ -1529,7 +1533,7 @@
   },
   "watchdog": {
     "date": "2026-12-20",
-    "at": "2026-12-20T11:07+00:00",
+    "at": "2026-12-20T11:23+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1568,6 +1572,27 @@
         "attempts": 1,
         "due": "2026-12-19T22:29:26.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4055886513519714244"
+      },
+      "ferrand": {
+        "buffer_id": "6b27ba95544619e16002d5d6",
+        "approuve": true,
+        "type": "reel",
+        "film": "ferrand",
+        "jour": "2026-12-20",
+        "due": "2026-12-20T11:26:01.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "ferrand-story": {
+        "buffer_id": "6b27ba96c7a6e541bd2ed061",
+        "approuve": true,
+        "type": "story",
+        "film": "ferrand",
+        "jour": "2026-12-20",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-20T15:23:02.000Z"
       }
     },
     "jours": {
@@ -1575,6 +1600,11 @@
         "film": "verane",
         "reel": "6b26cd05425e7504c4503a51",
         "story": "6b26cd06c7a6e541bddff499"
+      },
+      "2026-12-20": {
+        "film": "ferrand",
+        "reel": "6b27ba95544619e16002d5d6",
+        "story": "6b27ba96c7a6e541bd2ed061"
       }
     },
     "historique": [
@@ -1585,10 +1615,18 @@
         "famille": "montage éditorial de luxe",
         "secteur": "mode",
         "musique": "pixabay-354596"
+      },
+      {
+        "film": "ferrand",
+        "jour": "2026-12-20",
+        "format": "avant-apres",
+        "famille": "avant/après interactif",
+        "secteur": "artisanat",
+        "musique": "pixabay-613522"
       }
     ],
     "reserve": {
-      "jours": 9,
+      "jours": 8,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -1601,5 +1639,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "7d654967611f6d62ce5ada287a476a08fc347a01f17795c8b0ff20a9015870aa"
+  "_checksum": "2133a79dea4a68af06225d6b19ae307ef04191e62086699214493b3dfbcb909b"
 }

@@ -451,6 +451,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhI-1OSwhMl/",
       "metrics_at": "2026-12-19T22:27+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-ferrand",
+      "base_key": "studio-ferrand",
+      "theme": "avant-apres",
+      "sector": "artisanat",
+      "format": "reel",
+      "title": "Avant / après : boulangerie",
+      "text": "Voici comment nous moderniserions le site de votre commerce. 🥖\n\nAvant : un site daté, illisible sur mobile, des commandes uniquement par téléphone. Après : une vraie vitrine, la commande en ligne en t",
+      "fingerprint": "studio-ferrand",
+      "images": [
+        "docs/studio/noctra-ferrand-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-ferrand.mp4",
+      "date": "2026-12-20",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b27ba95544619e16002d5d6",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhKyuCwMODP/"
     }
   ],
   "simulations": [
@@ -550,12 +573,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-19T07:55:22+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
     {
       "at": "2026-12-19T08:10:25+00:00",
       "cmd": "watch",
@@ -1269,6 +1286,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-20T11:38:06+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1392,7 +1415,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 415
+    "requests": 417
   },
   "launch": {
     "done": {
@@ -1533,7 +1556,7 @@
   },
   "watchdog": {
     "date": "2026-12-20",
-    "at": "2026-12-20T11:23+00:00",
+    "at": "2026-12-20T11:38+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1580,9 +1603,9 @@
         "film": "ferrand",
         "jour": "2026-12-20",
         "due": "2026-12-20T11:26:01.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhKyuCwMODP/"
       },
       "ferrand-story": {
         "buffer_id": "6b27ba96c7a6e541bd2ed061",
@@ -1639,5 +1662,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "2133a79dea4a68af06225d6b19ae307ef04191e62086699214493b3dfbcb909b"
+  "_checksum": "647eb42c98d2078ae8c85d173ba5baf1d9586824512f12592e3857a06224c32e"
 }
