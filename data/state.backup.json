@@ -551,12 +551,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-19T02:23:13+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-19T02:38:16+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1269,6 +1263,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-20T06:05:36+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1369,6 +1369,10 @@
     {
       "date": "2026-12-19",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-20",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1384,7 +1388,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 387
+    "requests": 388
   },
   "launch": {
     "done": {
@@ -1525,7 +1529,7 @@
   },
   "watchdog": {
     "date": "2026-12-20",
-    "at": "2026-12-20T05:49+00:00",
+    "at": "2026-12-20T06:04+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1592,10 +1596,10 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-19",
-    "zone": "Waterloo",
+    "jour": "2026-12-20",
+    "zone": "Wavre",
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "fec94e220d6a2fedcafebe9c4ce8896fe425956dfdffef06f9a4daf914ce5e2b"
+  "_checksum": "1b079abf5f533c4682769be0565e6e31fa96ed2592bcec3c159b5db46077dc2d"
 }
