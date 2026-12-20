@@ -574,12 +574,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-19T11:42:15+00:00",
-      "cmd": "watch",
-      "calls": 0,
-      "published": 0
-    },
-    {
       "at": "2026-12-19T11:57:17+00:00",
       "cmd": "watch",
       "calls": 0,
@@ -1292,6 +1286,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-20T15:25:11+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1415,7 +1415,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 432
+    "requests": 434
   },
   "launch": {
     "done": {
@@ -1556,7 +1556,7 @@
   },
   "watchdog": {
     "date": "2026-12-20",
-    "at": "2026-12-20T15:10+00:00",
+    "at": "2026-12-20T15:25+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1613,9 +1613,10 @@
         "type": "story",
         "film": "ferrand",
         "jour": "2026-12-20",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-20T15:23:02.000Z"
+        "due": "2026-12-20T15:23:02.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4056396747279098316"
       }
     },
     "jours": {
@@ -1662,5 +1663,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "0db954837126aec98f2ac8cfa231fad723c73e1f763f7ef7b133ffd7ad8b8511"
+  "_checksum": "8d884adec141e7992e0fc8784b9db018a3964e93c67380ed236b0d7326bb26f8"
 }
