@@ -609,12 +609,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-20T08:07:12+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-20T08:22:16+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1327,6 +1321,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-21T12:48:17+00:00",
+      "cmd": "veille",
+      "calls": 0,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1740,5 +1740,112 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "e719008973b20bd94dac969852b0adf201079a125a0473c13148de4d8e8fae5c"
+  "veille": {
+    "date": "2026-12-21",
+    "sources": {
+      "google_trends_be": 10,
+      "news:site internet PME Belgique": 40,
+      "news:indépendants Wallonie numérique": 38,
+      "news:artisans clients en ligne": 40,
+      "news:commerce local Liège": 40,
+      "news:référencement local entreprise": 40
+    },
+    "errors": {},
+    "keywords": [
+      [
+        "liège",
+        32
+      ],
+      [
+        "artisans",
+        28
+      ],
+      [
+        "belgique",
+        24
+      ],
+      [
+        "google",
+        18
+      ],
+      [
+        "sudinfo",
+        16
+      ],
+      [
+        "commerces",
+        14
+      ],
+      [
+        "pme",
+        13
+      ],
+      [
+        "entreprises",
+        13
+      ],
+      [
+        "ligne",
+        13
+      ],
+      [
+        "commerce",
+        12
+      ]
+    ],
+    "competitor_keywords": [],
+    "hooks": [
+      {
+        "keyword": "black friday",
+        "theme": "commerce",
+        "title": "Périodes de promotions : un site clair vend mieux"
+      },
+      {
+        "keyword": "noël",
+        "theme": "saison",
+        "title": "Fêtes de fin d'année : vos horaires sont-ils à jour en ligne ?"
+      },
+      {
+        "keyword": "google",
+        "theme": "seo-local",
+        "title": "Être bien présenté quand on vous cherche en ligne"
+      },
+      {
+        "keyword": "avis",
+        "theme": "confiance",
+        "title": "Avis clients : comment les mettre en valeur honnêtement"
+      },
+      {
+        "keyword": "mobile",
+        "theme": "mobile",
+        "title": "Votre site sur téléphone : le vrai premier contact"
+      },
+      {
+        "keyword": "cybersécurité",
+        "theme": "technique",
+        "title": "Le petit cadenas qui rassure vos visiteurs"
+      },
+      {
+        "keyword": "indépendant",
+        "theme": "debuter",
+        "title": "Se lancer comme indépendant : le site, par où commencer ?"
+      }
+    ],
+    "added": [
+      "trend-no-l-202612",
+      "trend-google-202612",
+      "trend-avis-202612",
+      "trend-mobile-202612"
+    ],
+    "rejected": [
+      [
+        "trend-black-friday-202612",
+        [
+          "prix, devise ou promotion détecté(e) — interdit sur Instagram"
+        ]
+      ]
+    ],
+    "approved_total": 54
+  },
+  "_checksum": "e4427fa8c5283ed5431048b5a6049ac7a356fae6082eec7b9e18a6d713ee4ae2"
 }

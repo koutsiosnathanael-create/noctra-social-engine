@@ -4893,6 +4893,188 @@
       "qc": [
         "trop proche d'un sujet existant"
       ]
+    },
+    {
+      "key": "trend-black-friday-202612",
+      "theme": "commerce",
+      "sector": null,
+      "format": "carousel",
+      "title": "Périodes de promotions : un site clair vend mieux",
+      "slides": [
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Un bouton d'appel visible",
+          "En haut de chaque page, cliquable sur téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « black friday »",
+      "created": "2026-12-21",
+      "status": "rejected",
+      "qc": [
+        "prix, devise ou promotion détecté(e) — interdit sur Instagram"
+      ]
+    },
+    {
+      "key": "trend-no-l-202612",
+      "theme": "saison",
+      "sector": null,
+      "format": "carousel",
+      "title": "Fêtes de fin d'année : vos horaires sont-ils à jour en ligne ?",
+      "slides": [
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « noël »",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "trend-google-202612",
+      "theme": "seo-local",
+      "sector": null,
+      "format": "carousel",
+      "title": "Être bien présenté quand on vous cherche en ligne",
+      "slides": [
+        [
+          "Nommez vos communes",
+          "Citez les communes où vous travaillez, dans des phrases naturelles."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ],
+        [
+          "Une page par service",
+          "Chaque service mérite sa page, avec son propre titre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « google »",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "trend-avis-202612",
+      "theme": "confiance",
+      "sector": null,
+      "format": "carousel",
+      "title": "Avis clients : comment les mettre en valeur honnêtement",
+      "slides": [
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « avis »",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "trend-mobile-202612",
+      "theme": "mobile",
+      "sector": null,
+      "format": "carousel",
+      "title": "Votre site sur téléphone : le vrai premier contact",
+      "slides": [
+        [
+          "Testez avec le pouce",
+          "Tout doit se faire d'une main, sans zoomer."
+        ],
+        [
+          "Montrez une réalisation par mois",
+          "Un projet récent, quelques photos, deux phrases."
+        ],
+        [
+          "Un formulaire court",
+          "Nom, contact, besoin : le reste peut attendre l'appel."
+        ],
+        [
+          "Des horaires précis",
+          "On vous contacte plus facilement quand on sait quand vous joindre."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « mobile »",
+      "created": "2026-12-21",
+      "status": "approved",
+      "qc": []
     }
   ]
 }

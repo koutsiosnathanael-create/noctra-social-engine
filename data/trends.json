@@ -1,0 +1,152 @@
+{
+  "fetched_at": "2026-12-21T12:48+00:00",
+  "counts": {
+    "google_trends_be": 10,
+    "news:site internet PME Belgique": 40,
+    "news:indépendants Wallonie numérique": 38,
+    "news:artisans clients en ligne": 40,
+    "news:commerce local Liège": 40,
+    "news:référencement local entreprise": 40
+  },
+  "errors": {},
+  "keywords": [
+    [
+      "liège",
+      32
+    ],
+    [
+      "artisans",
+      28
+    ],
+    [
+      "belgique",
+      24
+    ],
+    [
+      "google",
+      18
+    ],
+    [
+      "sudinfo",
+      16
+    ],
+    [
+      "commerces",
+      14
+    ],
+    [
+      "pme",
+      13
+    ],
+    [
+      "entreprises",
+      13
+    ],
+    [
+      "ligne",
+      13
+    ],
+    [
+      "commerce",
+      12
+    ],
+    [
+      "local",
+      12
+    ],
+    [
+      "rtbf",
+      11
+    ],
+    [
+      "commerçants",
+      10
+    ],
+    [
+      "dhnet",
+      10
+    ],
+    [
+      "com",
+      9
+    ],
+    [
+      "ville",
+      9
+    ],
+    [
+      "belges",
+      8
+    ],
+    [
+      "wallonie",
+      8
+    ],
+    [
+      "economie",
+      8
+    ],
+    [
+      "aides",
+      8
+    ],
+    [
+      "clients",
+      8
+    ],
+    [
+      "fod",
+      7
+    ],
+    [
+      "newsroom",
+      7
+    ],
+    [
+      "fod economie",
+      7
+    ],
+    [
+      "echos",
+      7
+    ]
+  ],
+  "competitor_keywords": [],
+  "hooks": [
+    {
+      "keyword": "black friday",
+      "theme": "commerce",
+      "title": "Périodes de promotions : un site clair vend mieux"
+    },
+    {
+      "keyword": "noël",
+      "theme": "saison",
+      "title": "Fêtes de fin d'année : vos horaires sont-ils à jour en ligne ?"
+    },
+    {
+      "keyword": "google",
+      "theme": "seo-local",
+      "title": "Être bien présenté quand on vous cherche en ligne"
+    },
+    {
+      "keyword": "avis",
+      "theme": "confiance",
+      "title": "Avis clients : comment les mettre en valeur honnêtement"
+    },
+    {
+      "keyword": "mobile",
+      "theme": "mobile",
+      "title": "Votre site sur téléphone : le vrai premier contact"
+    },
+    {
+      "keyword": "cybersécurité",
+      "theme": "technique",
+      "title": "Le petit cadenas qui rassure vos visiteurs"
+    },
+    {
+      "keyword": "indépendant",
+      "theme": "debuter",
+      "title": "Se lancer comme indépendant : le site, par où commencer ?"
+    }
+  ]
+}
