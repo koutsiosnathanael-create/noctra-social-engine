@@ -586,12 +586,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-20T07:05:49+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-20T07:20:52+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1304,6 +1298,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-21T11:34:58+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1416,6 +1416,10 @@
     {
       "date": "2026-12-21",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-21",
+      "msg": "Studio : réserve à 7 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1431,7 +1435,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 520
+    "requests": 526
   },
   "launch": {
     "done": {
@@ -1572,7 +1576,7 @@
   },
   "watchdog": {
     "date": "2026-12-21",
-    "at": "2026-12-21T11:19+00:00",
+    "at": "2026-12-21T11:34+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1633,6 +1637,27 @@
         "attempts": 1,
         "due": "2026-12-20T15:23:02.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4056396747279098316"
+      },
+      "arden": {
+        "buffer_id": "6b290ee10490cf80815f3fb0",
+        "approuve": true,
+        "type": "reel",
+        "film": "arden",
+        "jour": "2026-12-21",
+        "due": "2026-12-21T11:37:57.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "arden-story": {
+        "buffer_id": "6b290ee2757db72e6df59164",
+        "approuve": true,
+        "type": "story",
+        "film": "arden",
+        "jour": "2026-12-21",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-21T15:34:58.000Z"
       }
     },
     "jours": {
@@ -1645,6 +1670,11 @@
         "film": "ferrand",
         "reel": "6b27ba95544619e16002d5d6",
         "story": "6b27ba96c7a6e541bd2ed061"
+      },
+      "2026-12-21": {
+        "film": "arden",
+        "reel": "6b290ee10490cf80815f3fb0",
+        "story": "6b290ee2757db72e6df59164"
       }
     },
     "historique": [
@@ -1663,10 +1693,18 @@
         "famille": "avant/après interactif",
         "secteur": "artisanat",
         "musique": "pixabay-613522"
+      },
+      {
+        "film": "arden",
+        "jour": "2026-12-21",
+        "format": "conseils",
+        "famille": "conseils professionnels (audit)",
+        "secteur": "automobile",
+        "musique": "pixabay-641560"
       }
     ],
     "reserve": {
-      "jours": 8,
+      "jours": 7,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -1679,5 +1717,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "3cda9e69e0064a411d45552ecf765dfb23d49fd99334fbe834326f6f82a355c0"
+  "_checksum": "c6bfec26805e58920592577f1a0f48058e099af2758f94cb7c53132ce2dcaeac"
 }
