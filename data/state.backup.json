@@ -486,6 +486,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhKyuCwMODP/",
       "metrics_at": "2026-12-20T22:39+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-arden",
+      "base_key": "studio-arden",
+      "theme": "conseils",
+      "sector": "automobile",
+      "format": "reel",
+      "title": "Garages : 3 détails qui font prendre rendez-vous",
+      "text": "Garages : 3 détails qui font prendre rendez-vous sur votre site. 🔧\n\n1. Un bouton de rendez-vous visible dès l'arrivée. 2. Des véhicules filtrables en un geste. 3. Un formulaire court, pensé pour le mo",
+      "fingerprint": "studio-arden",
+      "images": [
+        "docs/studio/noctra-arden-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-arden.mp4",
+      "date": "2026-12-21",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b290ee10490cf80815f3fb0",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhNY3GHgKgb/"
     }
   ],
   "simulations": [
@@ -585,12 +608,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-20T07:20:52+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-20T07:35:55+00:00",
       "cmd": "watch",
@@ -1304,6 +1321,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-21T11:50:02+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1435,7 +1458,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 526
+    "requests": 528
   },
   "launch": {
     "done": {
@@ -1576,7 +1599,7 @@
   },
   "watchdog": {
     "date": "2026-12-21",
-    "at": "2026-12-21T11:34+00:00",
+    "at": "2026-12-21T11:50+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1645,9 +1668,9 @@
         "film": "arden",
         "jour": "2026-12-21",
         "due": "2026-12-21T11:37:57.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhNY3GHgKgb/"
       },
       "arden-story": {
         "buffer_id": "6b290ee2757db72e6df59164",
@@ -1717,5 +1740,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "c6bfec26805e58920592577f1a0f48058e099af2758f94cb7c53132ce2dcaeac"
+  "_checksum": "d766aeb76c42ea3802a00e104dc3705f5ef0038ef827120f4b79768deaa3a327"
 }
