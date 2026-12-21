@@ -30,7 +30,7 @@
       "leads": 0,
       "buffer_status": "sent",
       "link": "https://www.instagram.com/stories/noctra.websolutions/4052183615006409614",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -65,7 +65,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg99RSuqgJ_/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -100,7 +100,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-Bii-BaxT/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -138,7 +138,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-Nk_oEdHW/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -177,7 +177,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-XGcpERzu/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -216,7 +216,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/Dg-jWqOFIi5/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -242,7 +242,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dg-z3X7tC-l/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -268,7 +268,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhAeWtBEUSg/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -307,7 +307,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhBIub7mwq6/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -341,7 +341,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhBYrCIlO7a/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -380,7 +380,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/p/DhDDOTFILrX/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -415,7 +415,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhDtJy6RThb/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -450,7 +450,7 @@
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhI-1OSwhMl/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -475,17 +475,17 @@
         "likes": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 2,
+        "views": 4,
         "shares": 0,
         "saved": 0,
-        "total_watch": 0.06,
-        "avg_watch": 3.62,
-        "reach": 1,
+        "total_watch": 0.77,
+        "avg_watch": 9.28,
+        "reach": 3,
         "buffer_status": "sent"
       },
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhKyuCwMODP/",
-      "metrics_at": "2026-12-20T22:39+00:00"
+      "metrics_at": "2026-12-21T20:38+00:00"
     },
     {
       "kind": "post",
@@ -506,9 +506,21 @@
       "platform": "instagram",
       "id": "6b290ee10490cf80815f3fb0",
       "dry_run": false,
-      "metrics": {},
+      "metrics": {
+        "likes": 0,
+        "comments": 0,
+        "engagementRate": 0,
+        "views": 16,
+        "shares": 0,
+        "saved": 0,
+        "total_watch": 0.71,
+        "avg_watch": 3.03,
+        "reach": 14,
+        "buffer_status": "sent"
+      },
       "leads": 0,
-      "link": "https://www.instagram.com/reel/DhNY3GHgKgb/"
+      "link": "https://www.instagram.com/reel/DhNY3GHgKgb/",
+      "metrics_at": "2026-12-21T20:38+00:00"
     }
   ],
   "simulations": [
@@ -608,12 +620,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-20T16:10:20+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-20T16:25:22+00:00",
       "cmd": "watch",
@@ -1327,6 +1333,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-21T20:38:43+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1458,7 +1470,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 564
+    "requests": 566
   },
   "launch": {
     "done": {
@@ -1599,7 +1611,7 @@
   },
   "watchdog": {
     "date": "2026-12-21",
-    "at": "2026-12-21T20:23+00:00",
+    "at": "2026-12-21T20:38+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1610,7 +1622,7 @@
   },
   "audit_day": "2026-12-21",
   "leads_status": "flux du site non configuré",
-  "report_day": "2026-12-20",
+  "report_day": "2026-12-21",
   "studio": {
     "file_buffer": {
       "controle": "ok",
@@ -1848,5 +1860,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "3986b3d5498cc66165607f23f6366b4cbc4fb7da85c5b8d8228ce28c63757ed0"
+  "_checksum": "9e8a782da834971919df91d92a1f4bfed1623bb09e47f055b552a9116a117d11"
 }
