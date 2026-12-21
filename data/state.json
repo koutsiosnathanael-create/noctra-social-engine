@@ -586,12 +586,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-20T02:02:50+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-20T02:17:53+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1304,6 +1298,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-21T06:32:52+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1431,7 +1431,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 499
+    "requests": 500
   },
   "launch": {
     "done": {
@@ -1572,7 +1572,7 @@
   },
   "watchdog": {
     "date": "2026-12-21",
-    "at": "2026-12-21T06:17+00:00",
+    "at": "2026-12-21T06:32+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1679,5 +1679,5 @@
     "retenus": 20,
     "erreur": null
   },
-  "_checksum": "ee43e4dc5be8cbab6bc7f27e2929f4af0b4990ca071b3681dde93a071afc699c"
+  "_checksum": "8845c89f7737976d10470732db067c53475a52c9136ab0ebd0dd968a563563a8"
 }
