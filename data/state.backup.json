@@ -609,12 +609,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-20T11:23:02+00:00",
-      "cmd": "watch",
-      "calls": 6,
-      "published": 0
-    },
-    {
       "at": "2026-12-20T11:38:06+00:00",
       "cmd": "watch",
       "calls": 2,
@@ -1327,6 +1321,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-21T15:37:27+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1458,7 +1458,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 543
+    "requests": 545
   },
   "launch": {
     "done": {
@@ -1599,7 +1599,7 @@
   },
   "watchdog": {
     "date": "2026-12-21",
-    "at": "2026-12-21T15:22+00:00",
+    "at": "2026-12-21T15:37+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1678,9 +1678,10 @@
         "type": "story",
         "film": "arden",
         "jour": "2026-12-21",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-21T15:34:58.000Z"
+        "due": "2026-12-21T15:34:58.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4057127526795219815"
       }
     },
     "jours": {
@@ -1847,5 +1848,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "7425e8b5b95bb5a193e6717c626fecb352b361109e4fa00505954da9aff4cd32"
+  "_checksum": "c36e3e4622bfde93dbe2d0971440983764e139a8f12fa0fecf005aa12e273a79"
 }
