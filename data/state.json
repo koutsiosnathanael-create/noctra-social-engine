@@ -621,12 +621,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-21T07:02:58+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-21T07:18:01+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1339,6 +1333,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-22T11:31:43+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1463,6 +1463,10 @@
     {
       "date": "2026-12-22",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-22",
+      "msg": "Studio : réserve à 6 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1478,7 +1482,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 629
+    "requests": 635
   },
   "launch": {
     "done": {
@@ -1619,7 +1623,7 @@
   },
   "watchdog": {
     "date": "2026-12-22",
-    "at": "2026-12-22T11:16+00:00",
+    "at": "2026-12-22T11:31+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1702,6 +1706,27 @@
         "attempts": 1,
         "due": "2026-12-21T15:34:58.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4057127526795219815"
+      },
+      "oree": {
+        "buffer_id": "6b2a5f9e706b0a798089c6cb",
+        "approuve": true,
+        "type": "reel",
+        "film": "oree",
+        "jour": "2026-12-22",
+        "due": "2026-12-22T11:34:42.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "oree-story": {
+        "buffer_id": "6b2a5f9fc25139f5a6ed1932",
+        "approuve": true,
+        "type": "story",
+        "film": "oree",
+        "jour": "2026-12-22",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-22T15:31:43.000Z"
       }
     },
     "jours": {
@@ -1719,6 +1744,11 @@
         "film": "arden",
         "reel": "6b290ee10490cf80815f3fb0",
         "story": "6b290ee2757db72e6df59164"
+      },
+      "2026-12-22": {
+        "film": "oree",
+        "reel": "6b2a5f9e706b0a798089c6cb",
+        "story": "6b2a5f9fc25139f5a6ed1932"
       }
     },
     "historique": [
@@ -1745,10 +1775,18 @@
         "famille": "conseils professionnels (audit)",
         "secteur": "automobile",
         "musique": "pixabay-641560"
+      },
+      {
+        "film": "oree",
+        "jour": "2026-12-22",
+        "format": "demonstration",
+        "famille": "démonstration de fonctionnalités",
+        "secteur": "gastronomie",
+        "musique": "pixabay-612507"
       }
     ],
     "reserve": {
-      "jours": 7,
+      "jours": 6,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -1868,5 +1906,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "38840fc859270ebeddb4af6174509e566708435361345c5b17a80fcfc57c8d46"
+  "_checksum": "8e5fb7fab4f4156fc2b398edc2e3e04f9c7ae3d9aaadcdd9a8a5067de0a5dbd8"
 }
