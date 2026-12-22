@@ -1,29 +1,15 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-22",
  "mode": "production",
  "paused": null,
  "kpis": {
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 72,
-  "posts_30d": 13
+  "views_30d": 90,
+  "posts_30d": 14
  },
  "series": [
-  {
-   "date": "2026-11-21",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
-  {
-   "date": "2026-11-22",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-11-23",
    "posts": 0,
@@ -218,17 +204,31 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 2
+   "views": 4
+  },
+  {
+   "date": "2026-12-21",
+   "posts": 1,
+   "leads": 0,
+   "profile": 0,
+   "views": 16
+  },
+  {
+   "date": "2026-12-22",
+   "posts": 0,
+   "leads": 0,
+   "profile": 0,
+   "views": 0
   }
  ],
  "formats": {
   "reel": {
-   "posts": 6,
-   "views": 35,
+   "posts": 7,
+   "views": 53,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 2.2
+   "score": 2.56
   },
   "carousel": {
    "posts": 7,
@@ -241,11 +241,23 @@
  },
  "recent": [
   {
+   "date": "2026-12-21",
+   "format": "reel",
+   "title": "Garages : 3 détails qui font prendre rendez-vous",
+   "slot": "studio",
+   "views": 16,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
    "date": "2026-12-20",
    "format": "reel",
    "title": "Avant / après : boulangerie",
    "slot": "studio",
-   "views": 2,
+   "views": 4,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -398,29 +410,70 @@
   }
  ],
  "weights": {
-  "reel": 0.438,
-  "carousel": 0.358,
+  "reel": 0.439,
+  "carousel": 0.359,
   "demo": 0.15,
   "single": 0.05
  },
  "veille": {
-  "date": null,
-  "keywords": null,
-  "competitor_keywords": null,
-  "approved_total": null
+  "date": "2026-12-21",
+  "keywords": [
+   [
+    "liège",
+    32
+   ],
+   [
+    "artisans",
+    28
+   ],
+   [
+    "belgique",
+    24
+   ],
+   [
+    "google",
+    18
+   ],
+   [
+    "sudinfo",
+    16
+   ],
+   [
+    "commerces",
+    14
+   ],
+   [
+    "pme",
+    13
+   ],
+   [
+    "entreprises",
+    13
+   ],
+   [
+    "ligne",
+    13
+   ],
+   [
+    "commerce",
+    12
+   ]
+  ],
+  "competitor_keywords": [],
+  "approved_total": 54
  },
  "token": {
   "refreshed_at": null,
   "expires_in_days": null
  },
  "alerts": [
-  "Arrêt d'urgence (commande stop) : 4 publication(s) programmée(s) supprimée(s) de Buffer.",
-  "Arrêt d'urgence (commande stop) : 9 publication(s) programmée(s) supprimée(s) de Buffer.",
   "Objectif du jour non atteint : 2/3 publications confirmées.",
   "Objectif du jour non atteint : 0/3 publications confirmées.",
   "Studio : réserve à 9 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : réserve à 8 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+  "Studio : réserve à 8 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : réserve à 7 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
  ]
 }
