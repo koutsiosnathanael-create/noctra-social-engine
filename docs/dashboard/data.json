@@ -1,22 +1,15 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "mode": "production",
  "paused": null,
  "kpis": {
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 90,
-  "posts_30d": 14
+  "views_30d": 194,
+  "posts_30d": 15
  },
  "series": [
-  {
-   "date": "2026-11-23",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-11-24",
    "posts": 0,
@@ -197,7 +190,7 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 25
+   "views": 26
   },
   {
    "date": "2026-12-20",
@@ -211,10 +204,17 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 16
+   "views": 20
   },
   {
    "date": "2026-12-22",
+   "posts": 1,
+   "leads": 0,
+   "profile": 0,
+   "views": 99
+  },
+  {
+   "date": "2026-12-23",
    "posts": 0,
    "leads": 0,
    "profile": 0,
@@ -223,12 +223,12 @@
  ],
  "formats": {
   "reel": {
-   "posts": 7,
-   "views": 53,
+   "posts": 8,
+   "views": 157,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 2.56
+   "score": 4.64
   },
   "carousel": {
    "posts": 7,
@@ -241,11 +241,23 @@
  },
  "recent": [
   {
+   "date": "2026-12-22",
+   "format": "reel",
+   "title": "Sites pour restaurants",
+   "slot": "studio",
+   "views": 99,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
    "date": "2026-12-21",
    "format": "reel",
    "title": "Garages : 3 détails qui font prendre rendez-vous",
    "slot": "studio",
-   "views": 16,
+   "views": 20,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -269,7 +281,7 @@
    "format": "reel",
    "title": "Sites pour marques de mode",
    "slot": "studio",
-   "views": 25,
+   "views": 26,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -410,8 +422,8 @@
   }
  ],
  "weights": {
-  "reel": 0.439,
-  "carousel": 0.359,
+  "reel": 0.51,
+  "carousel": 0.296,
   "demo": 0.15,
   "single": 0.05
  },
@@ -467,13 +479,13 @@
   "expires_in_days": null
  },
  "alerts": [
-  "Objectif du jour non atteint : 2/3 publications confirmées.",
-  "Objectif du jour non atteint : 0/3 publications confirmées.",
-  "Studio : réserve à 9 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : réserve à 8 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : réserve à 7 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+  "Studio : réserve à 7 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : réserve à 6 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
  ]
 }
