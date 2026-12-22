@@ -521,6 +521,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhNY3GHgKgb/",
       "metrics_at": "2026-12-22T01:43+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-oree",
+      "base_key": "studio-oree",
+      "theme": "demonstration",
+      "sector": "gastronomie",
+      "format": "reel",
+      "title": "Sites pour restaurants",
+      "text": "Votre restaurant mérite un site à la hauteur de votre cuisine. 🍽️\n\nUne photographie qui donne faim, un menu de la semaine modifiable en un instant et une réservation en trois gestes sur mobile : NOCTR",
+      "fingerprint": "studio-oree",
+      "images": [
+        "docs/studio/noctra-oree-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-oree.mp4",
+      "date": "2026-12-22",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b2a5f9e706b0a798089c6cb",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhP9VYEhgEn/"
     }
   ],
   "simulations": [
@@ -620,12 +643,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-21T07:18:01+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-21T07:33:05+00:00",
       "cmd": "watch",
@@ -1339,6 +1356,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-22T11:46:47+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1482,7 +1505,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 635
+    "requests": 637
   },
   "launch": {
     "done": {
@@ -1623,7 +1646,7 @@
   },
   "watchdog": {
     "date": "2026-12-22",
-    "at": "2026-12-22T11:31+00:00",
+    "at": "2026-12-22T11:46+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1714,9 +1737,9 @@
         "film": "oree",
         "jour": "2026-12-22",
         "due": "2026-12-22T11:34:42.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhP9VYEhgEn/"
       },
       "oree-story": {
         "buffer_id": "6b2a5f9fc25139f5a6ed1932",
@@ -1906,5 +1929,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "8e5fb7fab4f4156fc2b398edc2e3e04f9c7ae3d9aaadcdd9a8a5067de0a5dbd8"
+  "_checksum": "ffaeee50cebe9a12405cc49ee15fe181c671d650d041cba00e4ab669009b8abf"
 }
