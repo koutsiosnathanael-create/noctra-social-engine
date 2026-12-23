@@ -656,12 +656,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-22T01:43:29+00:00",
-      "cmd": "daily-report",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-22T01:56:40+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1374,6 +1368,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-23T06:11:03+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1502,6 +1502,14 @@
     {
       "date": "2026-12-22",
       "msg": "Studio : réserve à 6 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+    },
+    {
+      "date": "2026-12-23",
+      "msg": "Prospection : source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504"
+    },
+    {
+      "date": "2026-12-23",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1517,7 +1525,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 717
+    "requests": 718
   },
   "launch": {
     "done": {
@@ -1658,7 +1666,7 @@
   },
   "watchdog": {
     "date": "2026-12-23",
-    "at": "2026-12-23T05:55+00:00",
+    "at": "2026-12-23T06:11+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1830,8 +1838,8 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-22",
-    "zone": "Seraing",
+    "jour": "2026-12-23",
+    "zone": "Herve",
     "retenus": 0,
     "erreur": "source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504"
   },
@@ -1942,5 +1950,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "be08c93cc8d062f3ab3c20179f4e5fd5b11043b1bda1cb12af9cd54794974cdb"
+  "_checksum": "8fe2a61a36ef37fa15ffe32f8cb37e29f5e7bbce17de62343c50f78a680f3a29"
 }
