@@ -656,12 +656,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-22T06:58:56+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-22T07:14:00+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1374,6 +1368,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-23T11:28:14+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1510,6 +1510,10 @@
     {
       "date": "2026-12-23",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-23",
+      "msg": "Studio : réserve à 5 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1525,7 +1529,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 739
+    "requests": 745
   },
   "launch": {
     "done": {
@@ -1666,7 +1670,7 @@
   },
   "watchdog": {
     "date": "2026-12-23",
-    "at": "2026-12-23T11:13+00:00",
+    "at": "2026-12-23T11:28+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1771,6 +1775,27 @@
         "attempts": 1,
         "due": "2026-12-22T15:31:43.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4057851425975261485"
+      },
+      "noctra": {
+        "buffer_id": "6b2bb04db55a186b85652643",
+        "approuve": true,
+        "type": "reel",
+        "film": "noctra",
+        "jour": "2026-12-23",
+        "due": "2026-12-23T11:31:13.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "noctra-story": {
+        "buffer_id": "6b2bb04ee0a6947c4971ee7c",
+        "approuve": true,
+        "type": "story",
+        "film": "noctra",
+        "jour": "2026-12-23",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-23T15:28:14.000Z"
       }
     },
     "jours": {
@@ -1793,6 +1818,11 @@
         "film": "oree",
         "reel": "6b2a5f9e706b0a798089c6cb",
         "story": "6b2a5f9fc25139f5a6ed1932"
+      },
+      "2026-12-23": {
+        "film": "noctra",
+        "reel": "6b2bb04db55a186b85652643",
+        "story": "6b2bb04ee0a6947c4971ee7c"
       }
     },
     "historique": [
@@ -1827,10 +1857,18 @@
         "famille": "démonstration de fonctionnalités",
         "secteur": "gastronomie",
         "musique": "pixabay-612507"
+      },
+      {
+        "film": "noctra",
+        "jour": "2026-12-23",
+        "format": "offre",
+        "famille": "présentation minimaliste de l’offre",
+        "secteur": "agence",
+        "musique": "pixabay-600512"
       }
     ],
     "reserve": {
-      "jours": 6,
+      "jours": 5,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -1950,5 +1988,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "a7989a64c45a830e8e63f2ba25a04dfaf3613a66ab8f16b9b4bace6d02fdbab7"
+  "_checksum": "1293e2dfacc029836e3778b74232c2179626126b5f6e2fccc7acaf060aa93df8"
 }
