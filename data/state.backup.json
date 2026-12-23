@@ -679,12 +679,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-22T11:01:32+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-22T11:16:35+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1397,6 +1391,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-23T15:30:17+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1552,7 +1552,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 762
+    "requests": 764
   },
   "launch": {
     "done": {
@@ -1693,7 +1693,7 @@
   },
   "watchdog": {
     "date": "2026-12-23",
-    "at": "2026-12-23T15:15+00:00",
+    "at": "2026-12-23T15:30+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1816,9 +1816,10 @@
         "type": "story",
         "film": "noctra",
         "jour": "2026-12-23",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-23T15:28:14.000Z"
+        "due": "2026-12-23T15:28:14.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4058573601724527428"
       }
     },
     "jours": {
@@ -2011,5 +2012,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "f4cc5d90c8135ed9aab2f48a61406a4d4d3a9366c46fc408f36fb4a225d4685f"
+  "_checksum": "9b3a5b72265c47552e31e1618476c32714bdc7dcce161762ae046a433e6819f0"
 }
