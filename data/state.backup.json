@@ -556,6 +556,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhP9VYEhgEn/",
       "metrics_at": "2026-12-22T23:55+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-noctra",
+      "base_key": "studio-noctra",
+      "theme": "offre",
+      "sector": "agence",
+      "format": "reel",
+      "title": "Votre maquette offerte",
+      "text": "Découvrez votre futur site avant de vous engager. ✨\n\n1. Vous nous parlez de votre activité. 2. Nous concevons votre maquette, sur ordinateur et sur mobile. 3. Vous décidez, sans engagement. NOCTRA cré",
+      "fingerprint": "studio-noctra",
+      "images": [
+        "docs/studio/noctra-noctra-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-noctra.mp4",
+      "date": "2026-12-23",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b2bb04db55a186b85652643",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhSh_4HRuDF/"
     }
   ],
   "simulations": [
@@ -655,12 +678,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-22T07:14:00+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-22T07:15:30+00:00",
       "cmd": "watch",
@@ -1374,6 +1391,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-23T11:43:18+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1529,7 +1552,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 745
+    "requests": 747
   },
   "launch": {
     "done": {
@@ -1670,7 +1693,7 @@
   },
   "watchdog": {
     "date": "2026-12-23",
-    "at": "2026-12-23T11:28+00:00",
+    "at": "2026-12-23T11:43+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1783,9 +1806,9 @@
         "film": "noctra",
         "jour": "2026-12-23",
         "due": "2026-12-23T11:31:13.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhSh_4HRuDF/"
       },
       "noctra-story": {
         "buffer_id": "6b2bb04ee0a6947c4971ee7c",
@@ -1988,5 +2011,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "1293e2dfacc029836e3778b74232c2179626126b5f6e2fccc7acaf060aa93df8"
+  "_checksum": "36d3d096d9e61ebc9ed632d3e83e511c83223e25c405ad63897d8e5dfd41d7f0"
 }
