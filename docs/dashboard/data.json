@@ -1,29 +1,15 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-25",
  "mode": "production",
  "paused": null,
  "kpis": {
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 194,
-  "posts_30d": 15
+  "views_30d": 228,
+  "posts_30d": 17
  },
  "series": [
-  {
-   "date": "2026-11-24",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
-  {
-   "date": "2026-11-25",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-11-26",
    "posts": 0,
@@ -190,14 +176,14 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 26
+   "views": 28
   },
   {
    "date": "2026-12-20",
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 4
+   "views": 6
   },
   {
    "date": "2026-12-21",
@@ -211,10 +197,24 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 99
+   "views": 107
   },
   {
    "date": "2026-12-23",
+   "posts": 1,
+   "leads": 0,
+   "profile": 0,
+   "views": 18
+  },
+  {
+   "date": "2026-12-24",
+   "posts": 1,
+   "leads": 0,
+   "profile": 0,
+   "views": 4
+  },
+  {
+   "date": "2026-12-25",
    "posts": 0,
    "leads": 0,
    "profile": 0,
@@ -223,12 +223,12 @@
  ],
  "formats": {
   "reel": {
-   "posts": 8,
-   "views": 157,
+   "posts": 10,
+   "views": 191,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 4.64
+   "score": 6.32
   },
   "carousel": {
    "posts": 7,
@@ -241,11 +241,35 @@
  },
  "recent": [
   {
+   "date": "2026-12-24",
+   "format": "reel",
+   "title": "Sites pour l’immobilier de prestige",
+   "slot": "studio",
+   "views": 4,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
+   "date": "2026-12-23",
+   "format": "reel",
+   "title": "Votre maquette offerte",
+   "slot": "studio",
+   "views": 18,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
+  {
    "date": "2026-12-22",
    "format": "reel",
    "title": "Sites pour restaurants",
    "slot": "studio",
-   "views": 99,
+   "views": 107,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -269,7 +293,7 @@
    "format": "reel",
    "title": "Avant / après : boulangerie",
    "slot": "studio",
-   "views": 4,
+   "views": 6,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -281,7 +305,7 @@
    "format": "reel",
    "title": "Sites pour marques de mode",
    "slot": "studio",
-   "views": 26,
+   "views": 28,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -422,8 +446,8 @@
   }
  ],
  "weights": {
-  "reel": 0.51,
-  "carousel": 0.296,
+  "reel": 0.513,
+  "carousel": 0.28,
   "demo": 0.15,
   "single": 0.05
  },
@@ -479,13 +503,13 @@
   "expires_in_days": null
  },
  "alerts": [
-  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : réserve à 8 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
-  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : réserve à 7 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : réserve à 6 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+  "Studio : réserve à 6 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : réserve à 5 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : réserve à 4 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
  ]
 }
