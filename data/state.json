@@ -691,12 +691,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-23T06:26:06+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-23T06:41:09+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1409,6 +1403,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-24T11:25:09+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1553,6 +1553,10 @@
     {
       "date": "2026-12-24",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-24",
+      "msg": "Studio : réserve à 4 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1568,7 +1572,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 847
+    "requests": 853
   },
   "launch": {
     "done": {
@@ -1709,7 +1713,7 @@
   },
   "watchdog": {
     "date": "2026-12-24",
-    "at": "2026-12-24T11:09+00:00",
+    "at": "2026-12-24T11:25+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1836,6 +1840,27 @@
         "attempts": 1,
         "due": "2026-12-23T15:28:14.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4058573601724527428"
+      },
+      "aurelle": {
+        "buffer_id": "6b2d0113f4651c6202f374bb",
+        "approuve": true,
+        "type": "reel",
+        "film": "aurelle",
+        "jour": "2026-12-24",
+        "due": "2026-12-24T11:28:07.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "aurelle-story": {
+        "buffer_id": "6b2d011519ced2050aaf2ede",
+        "approuve": true,
+        "type": "story",
+        "film": "aurelle",
+        "jour": "2026-12-24",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-24T15:25:08.000Z"
       }
     },
     "jours": {
@@ -1863,6 +1888,11 @@
         "film": "noctra",
         "reel": "6b2bb04db55a186b85652643",
         "story": "6b2bb04ee0a6947c4971ee7c"
+      },
+      "2026-12-24": {
+        "film": "aurelle",
+        "reel": "6b2d0113f4651c6202f374bb",
+        "story": "6b2d011519ced2050aaf2ede"
       }
     },
     "historique": [
@@ -1905,10 +1935,18 @@
         "famille": "présentation minimaliste de l’offre",
         "secteur": "agence",
         "musique": "pixabay-600512"
+      },
+      {
+        "film": "aurelle",
+        "jour": "2026-12-24",
+        "format": "demonstration",
+        "famille": "expérience immersive",
+        "secteur": "immobilier",
+        "musique": "pixabay-625724"
       }
     ],
     "reserve": {
-      "jours": 5,
+      "jours": 4,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -2028,5 +2066,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "ab0d340f95e1d326d321cc5929e95cd26a31ece6d0437f2339a042093008cd6d"
+  "_checksum": "4c6754634695552766c295cc198a9ca5699e95b29dea5b5ccbbe124167515c77"
 }
