@@ -691,12 +691,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-23T01:08:49+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-23T01:23:53+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1409,6 +1403,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-24T06:07:24+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1549,6 +1549,10 @@
     {
       "date": "2026-12-23",
       "msg": "Studio : réserve à 5 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+    },
+    {
+      "date": "2026-12-24",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1564,7 +1568,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 825
+    "requests": 826
   },
   "launch": {
     "done": {
@@ -1705,7 +1709,7 @@
   },
   "watchdog": {
     "date": "2026-12-24",
-    "at": "2026-12-24T05:51+00:00",
+    "at": "2026-12-24T06:06+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1912,10 +1916,10 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-23",
-    "zone": "Herve",
-    "retenus": 0,
-    "erreur": "source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504"
+    "jour": "2026-12-24",
+    "zone": "Malmedy",
+    "retenus": 20,
+    "erreur": null
   },
   "veille": {
     "date": "2026-12-21",
@@ -2024,5 +2028,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "e2ed1fcf5d29ac1338568f4efca445e534a99da8040f6c9a40fd8997d6c4958d"
+  "_checksum": "3a1c5533f7e435d43c933eca0ac94018a677db6c5588960fe4e658d52ebf9a0b"
 }
