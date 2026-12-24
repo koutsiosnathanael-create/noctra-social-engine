@@ -591,6 +591,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhSh_4HRuDF/",
       "metrics_at": "2026-12-23T20:32+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-aurelle",
+      "base_key": "studio-aurelle",
+      "theme": "demonstration",
+      "sector": "immobilier",
+      "format": "reel",
+      "title": "Sites pour l’immobilier de prestige",
+      "text": "Et si vos biens immobiliers disposaient d'une vitrine d'exception ? 🏛️\n\nOuverture plein écran, recherche raffinée, galeries qui laissent respirer chaque pièce et réservation de visite privée sur mobil",
+      "fingerprint": "studio-aurelle",
+      "images": [
+        "docs/studio/noctra-aurelle-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-aurelle.mp4",
+      "date": "2026-12-24",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b2d0113f4651c6202f374bb",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhVGIRENYVt/"
     }
   ],
   "simulations": [
@@ -690,12 +713,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-23T06:41:09+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-23T06:56:12+00:00",
       "cmd": "watch",
@@ -1409,6 +1426,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-24T11:40:12+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1572,7 +1595,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 853
+    "requests": 855
   },
   "launch": {
     "done": {
@@ -1713,7 +1736,7 @@
   },
   "watchdog": {
     "date": "2026-12-24",
-    "at": "2026-12-24T11:25+00:00",
+    "at": "2026-12-24T11:40+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1848,9 +1871,9 @@
         "film": "aurelle",
         "jour": "2026-12-24",
         "due": "2026-12-24T11:28:07.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhVGIRENYVt/"
       },
       "aurelle-story": {
         "buffer_id": "6b2d011519ced2050aaf2ede",
@@ -2066,5 +2089,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "4c6754634695552766c295cc198a9ca5699e95b29dea5b5ccbbe124167515c77"
+  "_checksum": "8431bc95280d57b6aadcfa84b8c19045bee7deeabca71e9387b262bd2232935a"
 }
