@@ -726,12 +726,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-24T01:34:06+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-24T01:35:19+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1444,6 +1438,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-25T06:04:43+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1592,6 +1592,10 @@
     {
       "date": "2026-12-24",
       "msg": "Studio : réserve à 4 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+    },
+    {
+      "date": "2026-12-25",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1607,7 +1611,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 935
+    "requests": 936
   },
   "launch": {
     "done": {
@@ -1748,7 +1752,7 @@
   },
   "watchdog": {
     "date": "2026-12-25",
-    "at": "2026-12-25T05:49+00:00",
+    "at": "2026-12-25T06:04+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1990,8 +1994,8 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-24",
-    "zone": "Malmedy",
+    "jour": "2026-12-25",
+    "zone": "Arlon",
     "retenus": 20,
     "erreur": null
   },
@@ -2102,5 +2106,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "5babd37dc0af3f31328c4b37863cd8913619ac2898bb3ca24b1a27f57e40d336"
+  "_checksum": "fe457736f88a507c24ba30ebe4b48a817e74c08b37aebd46f9c019734985eb54"
 }
