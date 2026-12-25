@@ -726,12 +726,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-24T06:52:36+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-24T06:53:59+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1444,6 +1438,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-25T11:22:19+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1596,6 +1596,10 @@
     {
       "date": "2026-12-25",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-25",
+      "msg": "Studio : réserve à 3 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1611,7 +1615,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 957
+    "requests": 963
   },
   "launch": {
     "done": {
@@ -1752,7 +1756,7 @@
   },
   "watchdog": {
     "date": "2026-12-25",
-    "at": "2026-12-25T11:07+00:00",
+    "at": "2026-12-25T11:22+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1901,6 +1905,27 @@
         "attempts": 1,
         "due": "2026-12-24T15:25:08.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4059296857641299744"
+      },
+      "seve": {
+        "buffer_id": "6b2e51ea2b0a871074c87302",
+        "approuve": true,
+        "type": "reel",
+        "film": "seve",
+        "jour": "2026-12-25",
+        "due": "2026-12-25T11:25:18.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "seve-story": {
+        "buffer_id": "6b2e51eb6a8dfd2bf7be5a04",
+        "approuve": true,
+        "type": "story",
+        "film": "seve",
+        "jour": "2026-12-25",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-25T15:22:19.000Z"
       }
     },
     "jours": {
@@ -1933,6 +1958,11 @@
         "film": "aurelle",
         "reel": "6b2d0113f4651c6202f374bb",
         "story": "6b2d011519ced2050aaf2ede"
+      },
+      "2026-12-25": {
+        "film": "seve",
+        "reel": "6b2e51ea2b0a871074c87302",
+        "story": "6b2e51eb6a8dfd2bf7be5a04"
       }
     },
     "historique": [
@@ -1983,10 +2013,18 @@
         "famille": "expérience immersive",
         "secteur": "immobilier",
         "musique": "pixabay-625724"
+      },
+      {
+        "film": "seve",
+        "jour": "2026-12-25",
+        "format": "avant-apres",
+        "famille": "avant/après 3D + parcours client mobile",
+        "secteur": "beaute",
+        "musique": "pixabay-195554"
       }
     ],
     "reserve": {
-      "jours": 4,
+      "jours": 3,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -2106,5 +2144,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "d2e610e3a1098451c1ef061b7ff000f4143865332ebd71f9502165860656e728"
+  "_checksum": "33831d641b5a5babc0a9655a6bf74dfe5ad27a31b81832a307157e88c1d426ae"
 }
