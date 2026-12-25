@@ -749,12 +749,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-24T10:54:56+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-24T11:09:59+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1467,6 +1461,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-25T15:24:19+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1638,7 +1638,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 980
+    "requests": 982
   },
   "launch": {
     "done": {
@@ -1779,7 +1779,7 @@
   },
   "watchdog": {
     "date": "2026-12-25",
-    "at": "2026-12-25T15:09+00:00",
+    "at": "2026-12-25T15:24+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1946,9 +1946,10 @@
         "type": "story",
         "film": "seve",
         "jour": "2026-12-25",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-25T15:22:19.000Z"
+        "due": "2026-12-25T15:22:19.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4060020247834471159"
       }
     },
     "jours": {
@@ -2167,5 +2168,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "be40e350f8c9f05d0bcd7aa12583ca677acdd22f927c51a0142bc4f463995c90"
+  "_checksum": "846a37cb114d47685a107890b5394da4479b5cb73f9138017348cc4fa23d9da6"
 }
