@@ -626,6 +626,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhVGIRENYVt/",
       "metrics_at": "2026-12-24T23:40+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-seve",
+      "base_key": "studio-seve",
+      "theme": "avant-apres",
+      "sector": "beaute",
+      "format": "reel",
+      "title": "Avant / après : institut de beauté",
+      "text": "Vos soins sont raffinés. Votre site devrait l'être aussi. 🌿\n\nAvant : un site daté, une liste de soins et « appelez-nous ». Après : une vitrine apaisante et une réservation en trois gestes sur smartpho",
+      "fingerprint": "studio-seve",
+      "images": [
+        "docs/studio/noctra-seve-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-seve.mp4",
+      "date": "2026-12-25",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b2e51ea2b0a871074c87302",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhXqmw7B6c3/"
     }
   ],
   "simulations": [
@@ -725,12 +748,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-24T06:53:59+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-24T07:09:03+00:00",
       "cmd": "watch",
@@ -1444,6 +1461,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-25T11:37:22+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1615,7 +1638,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 963
+    "requests": 965
   },
   "launch": {
     "done": {
@@ -1756,7 +1779,7 @@
   },
   "watchdog": {
     "date": "2026-12-25",
-    "at": "2026-12-25T11:22+00:00",
+    "at": "2026-12-25T11:37+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1913,9 +1936,9 @@
         "film": "seve",
         "jour": "2026-12-25",
         "due": "2026-12-25T11:25:18.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhXqmw7B6c3/"
       },
       "seve-story": {
         "buffer_id": "6b2e51eb6a8dfd2bf7be5a04",
@@ -2144,5 +2167,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "33831d641b5a5babc0a9655a6bf74dfe5ad27a31b81832a307157e88c1d426ae"
+  "_checksum": "fba57231c7d434fc1a41a9070b8c63d34e5b5c036c60dffacb490455391e205d"
 }
