@@ -661,6 +661,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhXqmw7B6c3/",
       "metrics_at": "2026-12-25T23:30+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-halcyon",
+      "base_key": "studio-halcyon",
+      "theme": "demonstration",
+      "sector": "technologie",
+      "format": "reel",
+      "title": "Sites pour entreprises tech",
+      "text": "Votre logiciel mérite un site qui le rend évident. ⚡\n\nNOCTRA crée le site vitrine des entreprises tech et des éditeurs de logiciels : une page d'accueil qui démontre le produit, des fonctionnalités co",
+      "fingerprint": "studio-halcyon",
+      "images": [
+        "docs/studio/noctra-halcyon-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-halcyon.mp4",
+      "date": "2026-12-26",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b2fa5c51190b2fe8400875a",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhaQjIRIdr8/"
     }
   ],
   "simulations": [
@@ -760,12 +783,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-25T07:05:00+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-25T07:20:04+00:00",
       "cmd": "watch",
@@ -1479,6 +1496,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-26T11:47:25+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1662,7 +1685,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1073
+    "requests": 1075
   },
   "launch": {
     "done": {
@@ -1803,7 +1826,7 @@
   },
   "watchdog": {
     "date": "2026-12-26",
-    "at": "2026-12-26T11:32+00:00",
+    "at": "2026-12-26T11:47+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1982,9 +2005,9 @@
         "film": "halcyon",
         "jour": "2026-12-26",
         "due": "2026-12-26T11:35:21.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhaQjIRIdr8/"
       },
       "halcyon-story": {
         "buffer_id": "6b2fa5c63b7750b7eaf61071",
@@ -2226,5 +2249,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "2ee12fd4db0631d468fe3433714de982cd1f903b7e1eb0c3f475c3113566bdbf"
+  "_checksum": "317feb7df6ff87ae9697cbf93d31a02b9b5b361a67782c5252205774cb8f14aa"
 }

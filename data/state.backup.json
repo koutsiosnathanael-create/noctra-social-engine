@@ -761,12 +761,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-25T06:49:56+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-25T07:05:00+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1479,6 +1473,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-26T11:32:22+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1639,6 +1639,14 @@
     {
       "date": "2026-12-26",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-26",
+      "msg": "Studio : stock bas — 2 contenu(s) approuvé(s) restant(s) après aujourd'hui."
+    },
+    {
+      "date": "2026-12-26",
+      "msg": "Studio : réserve à 2 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1654,7 +1662,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1067
+    "requests": 1073
   },
   "launch": {
     "done": {
@@ -1795,7 +1803,7 @@
   },
   "watchdog": {
     "date": "2026-12-26",
-    "at": "2026-12-26T11:17+00:00",
+    "at": "2026-12-26T11:32+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -1966,6 +1974,27 @@
         "attempts": 1,
         "due": "2026-12-25T15:22:19.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4060020247834471159"
+      },
+      "halcyon": {
+        "buffer_id": "6b2fa5c51190b2fe8400875a",
+        "approuve": true,
+        "type": "reel",
+        "film": "halcyon",
+        "jour": "2026-12-26",
+        "due": "2026-12-26T11:35:21.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "halcyon-story": {
+        "buffer_id": "6b2fa5c63b7750b7eaf61071",
+        "approuve": true,
+        "type": "story",
+        "film": "halcyon",
+        "jour": "2026-12-26",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-26T15:32:22.000Z"
       }
     },
     "jours": {
@@ -2003,6 +2032,11 @@
         "film": "seve",
         "reel": "6b2e51ea2b0a871074c87302",
         "story": "6b2e51eb6a8dfd2bf7be5a04"
+      },
+      "2026-12-26": {
+        "film": "halcyon",
+        "reel": "6b2fa5c51190b2fe8400875a",
+        "story": "6b2fa5c63b7750b7eaf61071"
       }
     },
     "historique": [
@@ -2061,10 +2095,18 @@
         "famille": "avant/après 3D + parcours client mobile",
         "secteur": "beaute",
         "musique": "pixabay-195554"
+      },
+      {
+        "film": "halcyon",
+        "jour": "2026-12-26",
+        "format": "demonstration",
+        "famille": "film publicitaire cinématographique (clair)",
+        "secteur": "technologie",
+        "musique": "pixabay-641826"
       }
     ],
     "reserve": {
-      "jours": 3,
+      "jours": 2,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -2184,5 +2226,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "b71aaa0595828a2b2fa42c8970b39f1b67c80b520e136923a2ab10b16fbc0b83"
+  "_checksum": "2ee12fd4db0631d468fe3433714de982cd1f903b7e1eb0c3f475c3113566bdbf"
 }
