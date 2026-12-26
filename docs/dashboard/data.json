@@ -6,8 +6,8 @@
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 236,
-  "posts_30d": 18
+  "views_30d": 253,
+  "posts_30d": 19
  },
  "series": [
   {
@@ -169,7 +169,7 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 28
+   "views": 29
   },
   {
    "date": "2026-12-20",
@@ -215,20 +215,20 @@
   },
   {
    "date": "2026-12-26",
-   "posts": 0,
+   "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 0
+   "views": 16
   }
  ],
  "formats": {
   "reel": {
-   "posts": 11,
-   "views": 199,
+   "posts": 12,
+   "views": 216,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 6.48
+   "score": 7.320000000000001
   },
   "carousel": {
    "posts": 7,
@@ -240,6 +240,18 @@
   }
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "format": "reel",
+   "title": "Sites pour entreprises tech",
+   "slot": "studio",
+   "views": 16,
+   "shares": 0,
+   "saved": 0,
+   "profile": 0,
+   "leads": 0,
+   "simulation": false
+  },
   {
    "date": "2026-12-25",
    "format": "reel",
@@ -317,7 +329,7 @@
    "format": "reel",
    "title": "Sites pour marques de mode",
    "slot": "studio",
-   "views": 28,
+   "views": 29,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -459,7 +471,7 @@
  ],
  "weights": {
   "reel": 0.501,
-  "carousel": 0.288,
+  "carousel": 0.282,
   "demo": 0.15,
   "single": 0.05
  },
@@ -515,13 +527,13 @@
   "expires_in_days": null
  },
  "alerts": [
-  "Studio : réserve à 6 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
-  "Prospection : source OpenStreetMap indisponible : https://maps.mail.ru/osm/tools/overpass/api/interpreter → 504",
-  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : réserve à 5 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : réserve à 4 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : réserve à 3 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+  "Studio : réserve à 3 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : stock bas — 2 contenu(s) approuvé(s) restant(s) après aujourd'hui.",
+  "Studio : réserve à 2 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
  ]
 }
