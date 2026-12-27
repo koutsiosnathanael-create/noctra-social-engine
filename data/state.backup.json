@@ -819,12 +819,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-26T11:02:13+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-26T11:17:16+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1537,6 +1531,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-27T15:30:54+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1732,7 +1732,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1200
+    "requests": 1202
   },
   "launch": {
     "done": {
@@ -1873,7 +1873,7 @@
   },
   "watchdog": {
     "date": "2026-12-27",
-    "at": "2026-12-27T15:15+00:00",
+    "at": "2026-12-27T15:30+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2084,9 +2084,10 @@
         "type": "story",
         "film": "halde",
         "jour": "2026-12-27",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-27T15:28:57.000Z"
+        "due": "2026-12-27T15:28:57.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4061473091834574590"
       }
     },
     "jours": {
@@ -2331,5 +2332,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "7ae96db1ba2196a8fc61661179248b6199c56e95eb7a084cafa7091c4c04b8d8"
+  "_checksum": "acc5bf10bd3d0cdc307b7f509a9d36bb5ea7d38233dfa0080110cbd9cba71ad6"
 }
