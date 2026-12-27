@@ -796,12 +796,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-26T06:46:20+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-26T07:01:26+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1514,6 +1508,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-27T11:28:57+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1686,6 +1686,14 @@
     {
       "date": "2026-12-27",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-27",
+      "msg": "Studio : stock bas — 1 contenu(s) approuvé(s) restant(s) après aujourd'hui."
+    },
+    {
+      "date": "2026-12-27",
+      "msg": "Studio : réserve à 1 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1701,7 +1709,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1177
+    "requests": 1183
   },
   "launch": {
     "done": {
@@ -1842,7 +1850,7 @@
   },
   "watchdog": {
     "date": "2026-12-27",
-    "at": "2026-12-27T11:13+00:00",
+    "at": "2026-12-27T11:28+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2035,6 +2043,27 @@
         "attempts": 1,
         "due": "2026-12-26T15:32:22.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4060750504968017267"
+      },
+      "halde": {
+        "buffer_id": "6b30f679e1a66c0620b8ddf7",
+        "approuve": true,
+        "type": "reel",
+        "film": "halde",
+        "jour": "2026-12-27",
+        "due": "2026-12-27T11:31:56.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "halde-story": {
+        "buffer_id": "6b30f679099bea9d03fb8375",
+        "approuve": true,
+        "type": "story",
+        "film": "halde",
+        "jour": "2026-12-27",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-27T15:28:57.000Z"
       }
     },
     "jours": {
@@ -2077,6 +2106,11 @@
         "film": "halcyon",
         "reel": "6b2fa5c51190b2fe8400875a",
         "story": "6b2fa5c63b7750b7eaf61071"
+      },
+      "2026-12-27": {
+        "film": "halde",
+        "reel": "6b30f679e1a66c0620b8ddf7",
+        "story": "6b30f679099bea9d03fb8375"
       }
     },
     "historique": [
@@ -2143,10 +2177,18 @@
         "famille": "film publicitaire cinématographique (clair)",
         "secteur": "technologie",
         "musique": "pixabay-641826"
+      },
+      {
+        "film": "halde",
+        "jour": "2026-12-27",
+        "format": "conseils",
+        "famille": "coulisses de conception + présentation 3D",
+        "secteur": "architecture",
+        "musique": "pixabay-567719"
       }
     ],
     "reserve": {
-      "jours": 2,
+      "jours": 1,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -2266,5 +2308,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "2ef7e5a22f21dd49baa45949c05ebddf16465eba60fa61819c378c00da0b1604"
+  "_checksum": "cd02c4e6440dea0abd6ce5f40a008a84111d66d3f3c78be20f8ce460bc9c6581"
 }

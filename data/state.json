@@ -696,6 +696,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/DhaQjIRIdr8/",
       "metrics_at": "2026-12-26T22:56+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-halde",
+      "base_key": "studio-halde",
+      "theme": "conseils",
+      "sector": "architecture",
+      "format": "reel",
+      "title": "Coulisses : du plan au site final",
+      "text": "Coulisses : du premier plan au site final d'un architecte. 📐\n\nTout commence par un plan : structure, parcours, priorités. Viennent ensuite le design, les matières et les photographies, puis les tests ",
+      "fingerprint": "studio-halde",
+      "images": [
+        "docs/studio/noctra-halde-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-halde.mp4",
+      "date": "2026-12-27",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b30f679e1a66c0620b8ddf7",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/Dhc1N9khxFt/"
     }
   ],
   "simulations": [
@@ -795,12 +818,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-26T07:01:26+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-26T07:16:29+00:00",
       "cmd": "watch",
@@ -1514,6 +1531,12 @@
       "cmd": "watch",
       "calls": 6,
       "published": 0
+    },
+    {
+      "at": "2026-12-27T11:44:01+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1709,7 +1732,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1183
+    "requests": 1185
   },
   "launch": {
     "done": {
@@ -1850,7 +1873,7 @@
   },
   "watchdog": {
     "date": "2026-12-27",
-    "at": "2026-12-27T11:28+00:00",
+    "at": "2026-12-27T11:44+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2051,9 +2074,9 @@
         "film": "halde",
         "jour": "2026-12-27",
         "due": "2026-12-27T11:31:56.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/Dhc1N9khxFt/"
       },
       "halde-story": {
         "buffer_id": "6b30f679099bea9d03fb8375",
@@ -2308,5 +2331,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "cd02c4e6440dea0abd6ce5f40a008a84111d66d3f3c78be20f8ce460bc9c6581"
+  "_checksum": "70ca411d027d775ba100cf7fa97d822c746be338da87b836f07ff7bc571db54e"
 }
