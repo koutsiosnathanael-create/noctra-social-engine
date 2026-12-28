@@ -854,12 +854,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-27T10:58:49+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-27T11:13:52+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1572,6 +1566,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-28T15:27:09+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1779,7 +1779,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1309
+    "requests": 1311
   },
   "launch": {
     "done": {
@@ -1920,7 +1920,7 @@
   },
   "watchdog": {
     "date": "2026-12-28",
-    "at": "2026-12-28T15:12+00:00",
+    "at": "2026-12-28T15:27+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2153,9 +2153,10 @@
         "type": "story",
         "film": "valdor",
         "jour": "2026-12-28",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-28T15:24:35.000Z"
+        "due": "2026-12-28T15:24:35.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4062195705812715108"
       }
     },
     "jours": {
@@ -2418,5 +2419,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "947d325e2d9a88db6057cf74cedf29da8bad7e5b631773dc49c943aca9528798"
+  "_checksum": "ff6b75a8b3a8bf906aa98b2b35adfe51a682433665019da79410a548b4f3e42b"
 }
