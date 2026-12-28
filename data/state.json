@@ -831,12 +831,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-27T06:41:29+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-27T06:56:32+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1549,6 +1543,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-28T11:24:35+00:00",
+      "cmd": "watch",
+      "calls": 6,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1733,6 +1733,14 @@
     {
       "date": "2026-12-28",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-28",
+      "msg": "Studio : stock bas — 0 contenu(s) approuvé(s) restant(s) après aujourd'hui."
+    },
+    {
+      "date": "2026-12-28",
+      "msg": "Studio : réserve à 0 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
     }
   ],
   "days": {
@@ -1748,7 +1756,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1286
+    "requests": 1292
   },
   "launch": {
     "done": {
@@ -1889,7 +1897,7 @@
   },
   "watchdog": {
     "date": "2026-12-28",
-    "at": "2026-12-28T11:09+00:00",
+    "at": "2026-12-28T11:24+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2104,6 +2112,27 @@
         "attempts": 1,
         "due": "2026-12-27T15:28:57.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4061473091834574590"
+      },
+      "valdor": {
+        "buffer_id": "6b3246f271989f398817eeff",
+        "approuve": true,
+        "type": "reel",
+        "film": "valdor",
+        "jour": "2026-12-28",
+        "due": "2026-12-28T11:27:34.000Z",
+        "status": "scheduled",
+        "attempts": 1,
+        "link": null
+      },
+      "valdor-story": {
+        "buffer_id": "6b3246f3566862e1b5c65d1e",
+        "approuve": true,
+        "type": "story",
+        "film": "valdor",
+        "jour": "2026-12-28",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-28T15:24:35.000Z"
       }
     },
     "jours": {
@@ -2151,6 +2180,11 @@
         "film": "halde",
         "reel": "6b30f679e1a66c0620b8ddf7",
         "story": "6b30f679099bea9d03fb8375"
+      },
+      "2026-12-28": {
+        "film": "valdor",
+        "reel": "6b3246f271989f398817eeff",
+        "story": "6b3246f3566862e1b5c65d1e"
       }
     },
     "historique": [
@@ -2225,10 +2259,18 @@
         "famille": "coulisses de conception + présentation 3D",
         "secteur": "architecture",
         "musique": "pixabay-567719"
+      },
+      {
+        "film": "valdor",
+        "jour": "2026-12-28",
+        "format": "demonstration",
+        "famille": "parcours smartphone + multi-écrans",
+        "secteur": "hotellerie",
+        "musique": "pixabay-354596"
       }
     ],
     "reserve": {
-      "jours": 1,
+      "jours": 0,
       "cible": 30,
       "seuil": 21,
       "lot_demande": true,
@@ -2348,5 +2390,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "f3277df377734b8c146dfdc6ce5f5c111c84d071472c6230595a8e81b3017270"
+  "_checksum": "83d73a9bd06e0dcd5f7333b26a0633fd0c79059395f63f722dd83162e939f98f"
 }
