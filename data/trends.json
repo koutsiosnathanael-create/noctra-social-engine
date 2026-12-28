@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-21T12:48+00:00",
+  "fetched_at": "2026-12-28T13:59+00:00",
   "counts": {
     "google_trends_be": 10,
     "news:site internet PME Belgique": 40,
-    "news:indépendants Wallonie numérique": 38,
+    "news:indépendants Wallonie numérique": 40,
     "news:artisans clients en ligne": 40,
     "news:commerce local Liège": 40,
     "news:référencement local entreprise": 40
@@ -11,11 +11,11 @@
   "errors": {},
   "keywords": [
     [
-      "liège",
-      32
+      "artisans",
+      29
     ],
     [
-      "artisans",
+      "liège",
       28
     ],
     [
@@ -24,30 +24,34 @@
     ],
     [
       "google",
-      18
-    ],
-    [
-      "sudinfo",
-      16
+      19
     ],
     [
       "commerces",
-      14
+      16
+    ],
+    [
+      "entreprises",
+      15
+    ],
+    [
+      "sudinfo",
+      15
     ],
     [
       "pme",
       13
     ],
     [
-      "entreprises",
-      13
+      "rtbf",
+      12
     ],
     [
-      "ligne",
-      13
+      "commerçants",
+      12
     ],
     [
-      "commerce",
+      "dhnet",
       12
     ],
     [
@@ -55,39 +59,35 @@
       12
     ],
     [
-      "rtbf",
+      "ligne",
       11
     ],
     [
-      "commerçants",
-      10
-    ],
-    [
-      "dhnet",
-      10
-    ],
-    [
-      "com",
-      9
-    ],
-    [
-      "ville",
-      9
-    ],
-    [
-      "belges",
-      8
+      "commerce",
+      11
     ],
     [
       "wallonie",
-      8
+      10
     ],
     [
-      "economie",
-      8
+      "belges",
+      9
+    ],
+    [
+      "echos",
+      9
     ],
     [
       "aides",
+      9
+    ],
+    [
+      "financières",
+      8
+    ],
+    [
+      "aides financières",
       8
     ],
     [
@@ -95,20 +95,20 @@
       8
     ],
     [
-      "fod",
+      "seo",
+      8
+    ],
+    [
+      "com",
       7
     ],
     [
-      "newsroom",
+      "liégeois",
       7
     ],
     [
-      "fod economie",
-      7
-    ],
-    [
-      "echos",
-      7
+      "données",
+      6
     ]
   ],
   "competitor_keywords": [],
@@ -122,6 +122,11 @@
       "keyword": "noël",
       "theme": "saison",
       "title": "Fêtes de fin d'année : vos horaires sont-ils à jour en ligne ?"
+    },
+    {
+      "keyword": "rénovation",
+      "theme": "contenu",
+      "title": "Rénovation : montrez vos chantiers sur votre site"
     },
     {
       "keyword": "google",

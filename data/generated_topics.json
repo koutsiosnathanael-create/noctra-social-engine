@@ -5075,6 +5075,184 @@
       "created": "2026-12-21",
       "status": "approved",
       "qc": []
+    },
+    {
+      "key": "trend-r-novation-202612",
+      "theme": "contenu",
+      "sector": null,
+      "format": "carousel",
+      "title": "Rénovation : montrez vos chantiers sur votre site",
+      "slides": [
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Des mots simples",
+          "Ceux que vos clients utilisent, pas ceux du métier."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « rénovation »",
+      "created": "2026-12-28",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "trend-cybers-curit--202612",
+      "theme": "technique",
+      "sector": null,
+      "format": "carousel",
+      "title": "Le petit cadenas qui rassure vos visiteurs",
+      "slides": [
+        [
+          "Répondez aux questions fréquentes",
+          "Celles qu'on vous pose chaque semaine au téléphone."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « cybersécurité »",
+      "created": "2026-12-28",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "trend-ind-pendant-202612",
+      "theme": "debuter",
+      "sector": null,
+      "format": "carousel",
+      "title": "Se lancer comme indépendant : le site, par où commencer ?",
+      "slides": [
+        [
+          "Une action par page",
+          "Chaque page se termine par une invitation claire."
+        ],
+        [
+          "Une réponse annoncée",
+          "Indiquez quand vous rappelez : cela rassure."
+        ],
+        [
+          "Une phrase d'accueil claire",
+          "Qui vous êtes, ce que vous faites, où."
+        ],
+        [
+          "Parlez de vos clients",
+          "De leurs besoins avant de vos services."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "tendance « indépendant »",
+      "created": "2026-12-28",
+      "status": "approved",
+      "qc": []
+    },
+    {
+      "key": "gen-serrurier-confiance-ad482c",
+      "theme": "confiance",
+      "sector": "serrurier",
+      "format": "carousel",
+      "title": "3 idées pour que les serruriers soient contactés plus facilement",
+      "slides": [
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Vos garanties expliquées",
+          "Ce que vous assurez, simplement et sans jargon."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-28",
+      "status": "rejected",
+      "qc": [
+        "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
+      ]
+    },
+    {
+      "key": "gen-coiffure-confiance-f8f950",
+      "theme": "confiance",
+      "sector": "coiffure",
+      "format": "carousel",
+      "title": "Fin d'année : 4 réglages simples pour le site des salons de coiffure",
+      "slides": [
+        [
+          "De vraies photos",
+          "Votre équipe, votre atelier, vos réalisations."
+        ],
+        [
+          "Des coordonnées complètes",
+          "Adresse, numéro d'entreprise, contact : tout doit être visible."
+        ],
+        [
+          "Des avis réels",
+          "Reprenez de vrais avis, avec leur source, sans les modifier."
+        ],
+        [
+          "Une page « Qui sommes-nous »",
+          "Votre histoire en quelques lignes, avec un visage."
+        ]
+      ],
+      "hashtags": [
+        "#NOCTRA",
+        "#SiteInternet",
+        "#PME",
+        "#Indépendants",
+        "#Belgique"
+      ],
+      "origin": "combinatoire",
+      "created": "2026-12-28",
+      "status": "approved",
+      "qc": []
     }
   ]
 }
