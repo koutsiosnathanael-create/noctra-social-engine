@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "method": "POST",
+    "url": "https://api.buffer.com",
+    "params": {},
+    "status": 200
+  }
+]

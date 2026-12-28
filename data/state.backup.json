@@ -854,12 +854,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-27T09:28:32+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-27T09:43:35+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1571,6 +1565,12 @@
       "at": "2026-12-28T13:56:47+00:00",
       "cmd": "watch",
       "calls": 1,
+      "published": 0
+    },
+    {
+      "at": "2026-12-28T13:59:57+00:00",
+      "cmd": "veille",
+      "calls": 0,
       "published": 0
     }
   ],
@@ -2307,11 +2307,11 @@
     "erreur": null
   },
   "veille": {
-    "date": "2026-12-21",
+    "date": "2026-12-28",
     "sources": {
       "google_trends_be": 10,
       "news:site internet PME Belgique": 40,
-      "news:indépendants Wallonie numérique": 38,
+      "news:indépendants Wallonie numérique": 40,
       "news:artisans clients en ligne": 40,
       "news:commerce local Liège": 40,
       "news:référencement local entreprise": 40
@@ -2319,11 +2319,11 @@
     "errors": {},
     "keywords": [
       [
-        "liège",
-        32
+        "artisans",
+        29
       ],
       [
-        "artisans",
+        "liège",
         28
       ],
       [
@@ -2332,30 +2332,30 @@
       ],
       [
         "google",
-        18
-      ],
-      [
-        "sudinfo",
-        16
+        19
       ],
       [
         "commerces",
-        14
+        16
+      ],
+      [
+        "entreprises",
+        15
+      ],
+      [
+        "sudinfo",
+        15
       ],
       [
         "pme",
         13
       ],
       [
-        "entreprises",
-        13
+        "rtbf",
+        12
       ],
       [
-        "ligne",
-        13
-      ],
-      [
-        "commerce",
+        "commerçants",
         12
       ]
     ],
@@ -2370,6 +2370,11 @@
         "keyword": "noël",
         "theme": "saison",
         "title": "Fêtes de fin d'année : vos horaires sont-ils à jour en ligne ?"
+      },
+      {
+        "keyword": "rénovation",
+        "theme": "contenu",
+        "title": "Rénovation : montrez vos chantiers sur votre site"
       },
       {
         "keyword": "google",
@@ -2398,20 +2403,20 @@
       }
     ],
     "added": [
-      "trend-no-l-202612",
-      "trend-google-202612",
-      "trend-avis-202612",
-      "trend-mobile-202612"
+      "trend-r-novation-202612",
+      "trend-cybers-curit--202612",
+      "trend-ind-pendant-202612",
+      "gen-coiffure-confiance-f8f950"
     ],
     "rejected": [
       [
-        "trend-black-friday-202612",
+        "gen-serrurier-confiance-ad482c",
         [
-          "prix, devise ou promotion détecté(e) — interdit sur Instagram"
+          "mot interdit (IA, promesse, faux chiffre ou faux témoignage)"
         ]
       ]
     ],
-    "approved_total": 54
+    "approved_total": 58
   },
-  "_checksum": "7858a1f103056ac2882373b289d3c3a0cad71d6143b5006af0f9ebbba7b54c05"
+  "_checksum": "a8658e4eee5def3e87e08cc864852e68d39499a7b98d8112db6f576d79aaadb3"
 }
