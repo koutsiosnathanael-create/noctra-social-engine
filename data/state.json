@@ -731,6 +731,29 @@
       "leads": 0,
       "link": "https://www.instagram.com/reel/Dhc1N9khxFt/",
       "metrics_at": "2026-12-27T23:06+00:00"
+    },
+    {
+      "kind": "post",
+      "key": "studio-valdor",
+      "base_key": "studio-valdor",
+      "theme": "demonstration",
+      "sector": "hotellerie",
+      "format": "reel",
+      "title": "Sites pour hôtels et maisons d’hôtes",
+      "text": "Votre maison d'hôtes est un refuge. Votre site doit donner envie d'y dormir. 🌙\n\nDes photos qui font voyager, des chambres que l'on découvre d'un geste et une demande de séjour en quelques secondes, su",
+      "fingerprint": "studio-valdor",
+      "images": [
+        "docs/studio/noctra-valdor-couverture.jpg"
+      ],
+      "video": "docs/studio/noctra-valdor.mp4",
+      "date": "2026-12-28",
+      "slot": "studio",
+      "platform": "instagram",
+      "id": "6b3246f271989f398817eeff",
+      "dry_run": false,
+      "metrics": {},
+      "leads": 0,
+      "link": "https://www.instagram.com/reel/DhfZQD8AhCd/"
     }
   ],
   "simulations": [
@@ -830,12 +853,6 @@
     }
   ],
   "runs": [
-    {
-      "at": "2026-12-27T07:11:35+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
     {
       "at": "2026-12-27T07:26:38+00:00",
       "cmd": "watch",
@@ -1549,6 +1566,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-28T11:41:10+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1756,7 +1779,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1293
+    "requests": 1295
   },
   "launch": {
     "done": {
@@ -1897,7 +1920,7 @@
   },
   "watchdog": {
     "date": "2026-12-28",
-    "at": "2026-12-28T11:26+00:00",
+    "at": "2026-12-28T11:41+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2120,9 +2143,9 @@
         "film": "valdor",
         "jour": "2026-12-28",
         "due": "2026-12-28T11:27:34.000Z",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "link": null
+        "link": "https://www.instagram.com/reel/DhfZQD8AhCd/"
       },
       "valdor-story": {
         "buffer_id": "6b3246f3566862e1b5c65d1e",
@@ -2390,5 +2413,5 @@
     ],
     "approved_total": 54
   },
-  "_checksum": "6343a674a7823876f96f7480228f23e5c531d0051986a6408beae407869c15de"
+  "_checksum": "20e6125e155b7f32ed49dcf3bd22a8fe19706d9213c86050b72985ad6631b1a7"
 }
