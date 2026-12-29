@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-28T06:53:34+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-28T07:08:38+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-29T11:22:26+00:00",
+      "cmd": "watch",
+      "calls": 3,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1780,6 +1780,10 @@
     {
       "date": "2026-12-29",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-29",
+      "msg": "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
     }
   ],
   "days": {
@@ -1795,7 +1799,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1396
+    "requests": 1399
   },
   "launch": {
     "done": {
@@ -1936,7 +1940,7 @@
   },
   "watchdog": {
     "date": "2026-12-29",
-    "at": "2026-12-29T11:07+00:00",
+    "at": "2026-12-29T11:22+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2173,6 +2177,16 @@
         "attempts": 1,
         "due": "2026-12-28T15:24:35.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4062195705812715108"
+      },
+      "verane-story-2026-12-29": {
+        "buffer_id": "6b3397f23dd7e557e415065d",
+        "approuve": true,
+        "type": "story",
+        "film": "verane",
+        "jour": "2026-12-29",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-29T11:25:26.000Z"
       }
     },
     "jours": {
@@ -2225,6 +2239,11 @@
         "film": "valdor",
         "reel": "6b3246f271989f398817eeff",
         "story": "6b3246f3566862e1b5c65d1e"
+      },
+      "2026-12-29": {
+        "film": null,
+        "raison": "stock vide",
+        "story_rediffusion": "verane"
       }
     },
     "historique": [
@@ -2315,6 +2334,9 @@
       "seuil": 21,
       "lot_demande": true,
       "a_produire": 10
+    },
+    "rediffusions": {
+      "verane": "2026-12-29"
     }
   },
   "prospection": {
@@ -2435,5 +2457,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "07b174255a6236ed7a6f5886ed286423c0ea735b8c67b4c6fd55340bb7a5c8a8"
+  "_checksum": "c22fc12d144fc64a645a2bc93b21a62b54b9de95f1c1e1119a44e5e26abb7c72"
 }
