@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-28T01:35:53+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-28T01:50:57+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-29T06:05:08+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1776,6 +1776,10 @@
     {
       "date": "2026-12-28",
       "msg": "Studio : réserve à 0 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+    },
+    {
+      "date": "2026-12-29",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1791,7 +1795,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1374
+    "requests": 1375
   },
   "launch": {
     "done": {
@@ -1932,7 +1936,7 @@
   },
   "watchdog": {
     "date": "2026-12-29",
-    "at": "2026-12-29T05:49+00:00",
+    "at": "2026-12-29T06:05+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2314,8 +2318,8 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-28",
-    "zone": "Tournai",
+    "jour": "2026-12-29",
+    "zone": "Nivelles",
     "retenus": 20,
     "erreur": null
   },
@@ -2431,5 +2435,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "06c8ea5a6a2983f258b9b1967d0734d3b44b657550d605cb24cb2dc1328e10b5"
+  "_checksum": "84ec4e07a5123e57bbfd1ba83263db77bf11b246269b7f71eb760a0f879fa789"
 }
