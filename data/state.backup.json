@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-28T07:08:38+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-28T07:23:40+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 3,
       "published": 0
+    },
+    {
+      "at": "2026-12-29T11:37:30+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1799,7 +1799,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1399
+    "requests": 1401
   },
   "launch": {
     "done": {
@@ -1940,7 +1940,7 @@
   },
   "watchdog": {
     "date": "2026-12-29",
-    "at": "2026-12-29T11:22+00:00",
+    "at": "2026-12-29T11:37+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2184,9 +2184,10 @@
         "type": "story",
         "film": "verane",
         "jour": "2026-12-29",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2026-12-29T11:25:26.000Z"
+        "due": "2026-12-29T11:25:26.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4062800064854478594"
       }
     },
     "jours": {
@@ -2457,5 +2458,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "c22fc12d144fc64a645a2bc93b21a62b54b9de95f1c1e1119a44e5e26abb7c72"
+  "_checksum": "aef4a96054ae21b9ec540f314debce8047a4cb5e4bd50dd84f7913b79b2d20f5"
 }
