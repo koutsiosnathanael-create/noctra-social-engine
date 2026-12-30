@@ -1,22 +1,15 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "mode": "production",
  "paused": null,
  "kpis": {
   "leads_30d": 0,
   "profile_30d": 0,
   "clicks_30d": 0,
-  "views_30d": 290,
+  "views_30d": 294,
   "posts_30d": 21
  },
  "series": [
-  {
-   "date": "2026-11-30",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-12-01",
    "posts": 0,
@@ -211,10 +204,17 @@
    "posts": 1,
    "leads": 0,
    "profile": 0,
-   "views": 0
+   "views": 4
   },
   {
    "date": "2026-12-29",
+   "posts": 0,
+   "leads": 0,
+   "profile": 0,
+   "views": 0
+  },
+  {
+   "date": "2026-12-30",
    "posts": 0,
    "leads": 0,
    "profile": 0,
@@ -224,11 +224,11 @@
  "formats": {
   "reel": {
    "posts": 14,
-   "views": 253,
+   "views": 257,
    "shares": 0,
    "saved": 0,
    "leads": 0,
-   "score": 8.06
+   "score": 8.14
   },
   "carousel": {
    "posts": 7,
@@ -245,7 +245,7 @@
    "format": "reel",
    "title": "Sites pour hôtels et maisons d’hôtes",
    "slot": "studio",
-   "views": 0,
+   "views": 4,
    "shares": 0,
    "saved": 0,
    "profile": 0,
@@ -494,8 +494,8 @@
   }
  ],
  "weights": {
-  "reel": 0.49,
-  "carousel": 0.287,
+  "reel": 0.491,
+  "carousel": 0.286,
   "demo": 0.15,
   "single": 0.05
  },
@@ -551,13 +551,13 @@
   "expires_in_days": null
  },
  "alerts": [
-  "Studio : stock bas — 2 contenu(s) approuvé(s) restant(s) après aujourd'hui.",
-  "Studio : réserve à 2 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : stock bas — 1 contenu(s) approuvé(s) restant(s) après aujourd'hui.",
   "Studio : réserve à 1 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : stock bas — 0 contenu(s) approuvé(s) restant(s) après aujourd'hui.",
-  "Studio : réserve à 0 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider."
+  "Studio : réserve à 0 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
  ]
 }
