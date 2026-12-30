@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-29T07:05:23+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-29T07:20:27+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-30T11:35:04+00:00",
+      "cmd": "watch",
+      "calls": 3,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1788,6 +1788,10 @@
     {
       "date": "2026-12-30",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-30",
+      "msg": "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
     }
   ],
   "days": {
@@ -1803,7 +1807,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1503
+    "requests": 1506
   },
   "launch": {
     "done": {
@@ -1944,7 +1948,7 @@
   },
   "watchdog": {
     "date": "2026-12-30",
-    "at": "2026-12-30T11:19+00:00",
+    "at": "2026-12-30T11:35+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2192,6 +2196,16 @@
         "attempts": 1,
         "due": "2026-12-29T11:25:26.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4062800064854478594"
+      },
+      "ferrand-story-2026-12-30": {
+        "buffer_id": "6b34ec680ddb17bb3ed1e8af",
+        "approuve": true,
+        "type": "story",
+        "film": "ferrand",
+        "jour": "2026-12-30",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-30T11:38:03.000Z"
       }
     },
     "jours": {
@@ -2249,6 +2263,11 @@
         "film": null,
         "raison": "stock vide",
         "story_rediffusion": "verane"
+      },
+      "2026-12-30": {
+        "film": null,
+        "raison": "stock vide",
+        "story_rediffusion": "ferrand"
       }
     },
     "historique": [
@@ -2341,7 +2360,8 @@
       "a_produire": 10
     },
     "rediffusions": {
-      "verane": "2026-12-29"
+      "verane": "2026-12-29",
+      "ferrand": "2026-12-30"
     }
   },
   "prospection": {
@@ -2462,5 +2482,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "8fe35a4888b7e8bd3c8031084d5ba1542e4bb7b2a16007d0c0a7c5012a1d60b1"
+  "_checksum": "c2261e30b0a16e9a0fdd2d6b377fa656b806df58c3d02a1964f1a26a6336c74c"
 }
