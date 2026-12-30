@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-29T01:47:42+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-29T02:02:45+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-30T06:02:31+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1784,6 +1784,10 @@
     {
       "date": "2026-12-29",
       "msg": "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
+    },
+    {
+      "date": "2026-12-30",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1799,7 +1803,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1480
+    "requests": 1481
   },
   "launch": {
     "done": {
@@ -1940,7 +1944,7 @@
   },
   "watchdog": {
     "date": "2026-12-30",
-    "at": "2026-12-30T05:47+00:00",
+    "at": "2026-12-30T06:02+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2341,8 +2345,8 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-29",
-    "zone": "Nivelles",
+    "jour": "2026-12-30",
+    "zone": "Liège",
     "retenus": 20,
     "erreur": null
   },
@@ -2458,5 +2462,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "e886c3a09665e108c4f56b85454f453a8d39d761c72e5147923be204656bc3fc"
+  "_checksum": "e347ef952e26a4ac6643af70cb7f8f7604a33a084b55f58b01e4a2a17d6369e4"
 }
