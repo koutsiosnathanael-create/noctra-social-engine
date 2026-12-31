@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "mode": "production",
  "paused": null,
  "kpis": {
@@ -10,13 +10,6 @@
   "posts_30d": 21
  },
  "series": [
-  {
-   "date": "2026-12-01",
-   "posts": 0,
-   "leads": 0,
-   "profile": 0,
-   "views": 0
-  },
   {
    "date": "2026-12-02",
    "posts": 0,
@@ -215,6 +208,13 @@
   },
   {
    "date": "2026-12-30",
+   "posts": 0,
+   "leads": 0,
+   "profile": 0,
+   "views": 0
+  },
+  {
+   "date": "2026-12-31",
    "posts": 0,
    "leads": 0,
    "profile": 0,
@@ -551,12 +551,12 @@
   "expires_in_days": null
  },
  "alerts": [
-  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
-  "Studio : stock bas — 1 contenu(s) approuvé(s) restant(s) après aujourd'hui.",
   "Studio : réserve à 1 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : stock bas — 0 contenu(s) approuvé(s) restant(s) après aujourd'hui.",
   "Studio : réserve à 0 jour(s) (objectif 30) — prochain lot de 10 contenus à produire et valider.",
+  "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
+  "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael.",
   "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public).",
   "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
  ]
