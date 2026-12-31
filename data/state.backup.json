@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-30T06:47:42+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-30T07:02:46+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2026-12-31T11:31:27+00:00",
+      "cmd": "watch",
+      "calls": 3,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1796,6 +1796,10 @@
     {
       "date": "2026-12-31",
       "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
+    },
+    {
+      "date": "2026-12-31",
+      "msg": "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
     }
   ],
   "days": {
@@ -1811,7 +1815,7 @@
   },
   "buffer_budget": {
     "month": "2026-12",
-    "requests": 1608
+    "requests": 1611
   },
   "launch": {
     "done": {
@@ -1952,7 +1956,7 @@
   },
   "watchdog": {
     "date": "2026-12-31",
-    "at": "2026-12-31T11:16+00:00",
+    "at": "2026-12-31T11:31+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2211,6 +2215,16 @@
         "attempts": 1,
         "due": "2026-12-30T11:38:03.000Z",
         "link": "https://www.instagram.com/stories/noctra.websolutions/4063531258047372839"
+      },
+      "arden-story-2026-12-31": {
+        "buffer_id": "6b363d0f897ea2906607d012",
+        "approuve": true,
+        "type": "story",
+        "film": "arden",
+        "jour": "2026-12-31",
+        "status": "scheduled",
+        "attempts": 1,
+        "due": "2026-12-31T11:34:26.000Z"
       }
     },
     "jours": {
@@ -2273,6 +2287,11 @@
         "film": null,
         "raison": "stock vide",
         "story_rediffusion": "ferrand"
+      },
+      "2026-12-31": {
+        "film": null,
+        "raison": "stock vide",
+        "story_rediffusion": "arden"
       }
     },
     "historique": [
@@ -2366,7 +2385,8 @@
     },
     "rediffusions": {
       "verane": "2026-12-29",
-      "ferrand": "2026-12-30"
+      "ferrand": "2026-12-30",
+      "arden": "2026-12-31"
     }
   },
   "prospection": {
@@ -2487,5 +2507,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "104fa28a60eff9d13b87a724781c2e235e4d1e0b59c8da6d4e407237ed363f7b"
+  "_checksum": "c0a216dd6e40582588bae07380790f4364b6c78b0c23940a6b266766a1a70598"
 }
