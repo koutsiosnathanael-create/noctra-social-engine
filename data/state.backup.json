@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-31T01:26:26+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-31T01:41:29+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 1,
       "published": 0
+    },
+    {
+      "at": "2027-01-01T06:10:38+00:00",
+      "cmd": "watch",
+      "calls": 1,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1800,6 +1800,10 @@
     {
       "date": "2026-12-31",
       "msg": "Studio : plus aucun Reel approuvé en stock — aucun nouveau Reel aujourd'hui. De nouveaux contenus doivent être validés par Nathanael."
+    },
+    {
+      "date": "2027-01-01",
+      "msg": "Prospection : secret NOCTRA_CRM_KEY absent, résultats non enregistrés (dépôt public)."
     }
   ],
   "days": {
@@ -1815,7 +1819,7 @@
   },
   "buffer_budget": {
     "month": "2027-01",
-    "requests": 26
+    "requests": 27
   },
   "launch": {
     "done": {
@@ -1956,7 +1960,7 @@
   },
   "watchdog": {
     "date": "2027-01-01",
-    "at": "2027-01-01T05:55+00:00",
+    "at": "2027-01-01T06:10+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2391,8 +2395,8 @@
     }
   },
   "prospection": {
-    "jour": "2026-12-31",
-    "zone": "Namur",
+    "jour": "2027-01-01",
+    "zone": "Verviers",
     "retenus": 20,
     "erreur": null
   },
@@ -2508,5 +2512,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "6c0655d766db1814b0f7532a6f4f7248306ee86a436dbc551f4777c9794bd653"
+  "_checksum": "6c6469d1109d59fd0d64af676a5eac33f866b4d953dbbec70e651dc1d57de6b6"
 }
