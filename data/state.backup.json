@@ -866,12 +866,6 @@
   ],
   "runs": [
     {
-      "at": "2026-12-31T06:59:09+00:00",
-      "cmd": "watch",
-      "calls": 1,
-      "published": 0
-    },
-    {
       "at": "2026-12-31T07:14:12+00:00",
       "cmd": "watch",
       "calls": 1,
@@ -1584,6 +1578,12 @@
       "cmd": "watch",
       "calls": 3,
       "published": 0
+    },
+    {
+      "at": "2027-01-01T11:49:58+00:00",
+      "cmd": "watch",
+      "calls": 2,
+      "published": 0
     }
   ],
   "doctor": {
@@ -1823,7 +1823,7 @@
   },
   "buffer_budget": {
     "month": "2027-01",
-    "requests": 51
+    "requests": 53
   },
   "launch": {
     "done": {
@@ -1964,7 +1964,7 @@
   },
   "watchdog": {
     "date": "2027-01-01",
-    "at": "2027-01-01T11:34+00:00",
+    "at": "2027-01-01T11:49+00:00",
     "confirmed": [],
     "pending": [],
     "failed": []
@@ -2241,9 +2241,10 @@
         "type": "story",
         "film": "oree",
         "jour": "2027-01-01",
-        "status": "scheduled",
+        "status": "sent",
         "attempts": 1,
-        "due": "2027-01-01T11:37:54.000Z"
+        "due": "2027-01-01T11:37:54.000Z",
+        "link": "https://www.instagram.com/stories/noctra.websolutions/4064980687295671815"
       }
     },
     "jours": {
@@ -2532,5 +2533,5 @@
     ],
     "approved_total": 58
   },
-  "_checksum": "c74d95eb830e16cbf52f91c0b622955497484157beded618db223ba7e69bd44d"
+  "_checksum": "dde827e74ce29be5fc3d09879f5b5542ae7de5a2c362b2252d476f1ad45c1a14"
 }
